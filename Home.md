@@ -61,7 +61,7 @@ In this case it should indicate successful detection of Illumina standard adapto
 `Standard Illumina TruSeq Adaptor 1 and 2 detected: AGATCGGAAG, AGATCGGAAG`  
 
 9. Once the reference build is complete and sample fastq files are downloaded, run IRFinder to analyse this paired-end experiment. We recommend unzipping the .fastq files first.  
-`$ bin/IRFinder -r REF/Human-hg38-release81 -d SRR900288_irfinder \`  
+`$ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \`  
     `SRR900288_1.fastq SRR900288_2.fastq`  
 
 Results will be in the new folder "SRR900288_irfinder".
