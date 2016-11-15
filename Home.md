@@ -23,49 +23,58 @@ Additional software required:
 
 1. Log in to a suitable bioinformatics server or cluster. Minimum RAM is 32GB for the human genome. IRFinder is optimised for great speed on server grade machines. Use of IRFinder on low memory machines is possible if analysing a BAM rather than FastQ files (IRFinder -m BAM).
 
-2. Check you have a suitable version of STAR installed:
-`$ STAR --version`
+2. Check you have a suitable version of STAR installed:  
+`$ STAR --version`  
 `STAR_2.4.0h1`
 
 2.4.0h or higher is required. The error "EXITING because of fatal input ERROR..." indicates STAR is installed, but the version you are running is too old.
 
-3. Check bedtools is installed:
-`$ bedtools --version`
-`bedtools v2.20.1`
-`# the version of bedtools is not important.`
+3. Check bedtools is installed:  
+`$ bedtools --version`  
+`bedtools v2.20.1`  
+`# the version of bedtools is not important.`  
 
 4. Download the IRFinder package
 
-5. Run IRFinder with no parameters to read the available options:
+5. Run IRFinder with no parameters to read the available options:  
 `$ bin/IRFinder`
 
 6. Build a reference - this is quick for you, but slow for the computer.
-eg: for Human GRCh37 (hg19): [For other species and genomes click here]
-
-`$ bin/IRFinder -m BuildRef -r REF/Human-hg19-release75 \
-    '-e REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz \
-    '-b REF/extra-input-files/Human_hg19_wgEncodeDacMapabilityConsensusExcludable.bed.gz \
-    '-R REF/extra-input-files/Human_hg19_nonPolyA_ROI.bed \
-    'ftp://ftp.ensembl.org/pub/release-75/gtf/homo_sapiens/Homo_sapiens.GRCh37.75.gtf.gz
+eg: for Human GRCh37 (hg19): [For other species and genomes click [here](http://mimirna.centenary.org.au/irfinder/genomes.html)]  
+`$ bin/IRFinder -m BuildRef -r REF/Human-hg19-release75 \`  
+    `-e REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz \`  
+    `-b REF/extra-input-files/Human_hg19_wgEncodeDacMapabilityConsensusExcludable.bed.gz \`  
+    `-R REF/extra-input-files/Human_hg19_nonPolyA_ROI.bed \`  
+    `ftp://ftp.ensembl.org/pub/release-75/gtf/homo_sapiens/Homo_sapiens.GRCh37.75.gtf.gz`  
 
 This will build a reference for IRFinder in REF/Human-hg19-release75, based on GRCh37 (hg19) and the Ensembl release 75 gene annotations.
 
-7. While this process occurs, you may wish to download some sample RNA-Seq files from a public database. eg:
-
-`$ wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR900/SRR900288/SRR900288_1.fastq.gz`
+7. While this process occurs, you may wish to download some sample RNA-Seq files from a public database. eg:  
+`$ wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR900/SRR900288/SRR900288_1.fastq.gz`  
 `$ wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR900/SRR900288/SRR900288_2.fastq.gz`
 
-8. Try the adaptor auto detection:
-`$ bin/AdaptorDetect.pl SRR900288_1.fastq.gz SRR900288_2.fastq.gz`
-
+8. Try the adaptor auto detection:  
+`$ bin/AdaptorDetect.pl SRR900288_1.fastq.gz SRR900288_2.fastq.gz`  
 In this case it should indicate successful detection of Illumina standard adaptors: AGATCGGAAG, AGATCGGAAG.
 
-`===SUMMARY===`
-`Standard Illumina TruSeq Adaptor 1 and 2 detected: AGATCGGAAG, AGATCGGAAG`
+`===SUMMARY===`  
+`Standard Illumina TruSeq Adaptor 1 and 2 detected: AGATCGGAAG, AGATCGGAAG`  
 
-9. Once the reference build is complete and sample fastq files are downloaded, run IRFinder to analyse this paired-end experiment. We recommend unzipping the .fastq files first.
-
-`$ bin/IRFinder -r REF/Human-hg38-release81 -d SRR900288_irfinder \`
-    `SRR900288_1.fastq SRR900288_2.fastq`
+9. Once the reference build is complete and sample fastq files are downloaded, run IRFinder to analyse this paired-end experiment. We recommend unzipping the .fastq files first.  
+`$ bin/IRFinder -r REF/Human-hg38-release81 -d SRR900288_irfinder \`  
+    `SRR900288_1.fastq SRR900288_2.fastq`  
 
 Results will be in the new folder "SRR900288_irfinder".
+
+## What are the files in the output folder?
+
+* WARNINGS  
+this contains a list of any issues found with your input file: eg - suspected library preparation problems, or if it appears the data was not RNA-Seq at all. While not all issues can be detected, a variety of auto-detections help catch problems early.
+* IRFinder-IR-nondir.txt  
+the main output file listing metrics for all measured introns. This is always output whether the data be directional or non-directional RNA-Seq.
+* IRFinder-IR-dir.txt  
+the equivalent main output file, only output for directional RNA-Seq, with analysis completed using strand-specific detail. There is no need to tell IRFinder if your data is non-directional / first-strand / second-strand - it decides automatically and outputs the relevant analysis.
+
+## Contact  
+Please feel free to ask for technical assistance, to discuss the meaning of results, or to offer suggestions for improvement.    The IRFinder tool is intended to accurately identify differential intron-retention in both small experiments and in large data processing settings. While the initial reference build may take towards 2 hours on a typical Linux server, subsequent processing of fastq files is very fast.    
+Emails are welcome at: w.ritchie@centenary.org.au
