@@ -16,7 +16,7 @@ Example commands and output are provided as a template for a common use case and
 
 Additional software required:
 * STAR for aligning RNA-Seq reads to the genome. Version 2.4.0h or higher.
-* Bedtools for the initial reference build (bedtools manual).
+* Bedtools for the initial reference build ([bedtools manual](http://bedtools.readthedocs.org/en/latest/)).
 * Standard Linux utilities also required: awk, bash, cat, cut, perl, grep, gzip, sort, wget.
 
 **Getting started**
@@ -25,9 +25,9 @@ Additional software required:
 
 2. Check you have a suitable version of STAR installed:  
 `$ STAR --version`  
-`STAR_2.4.0h1`
-
-2.4.0h or higher is required. The error "EXITING because of fatal input ERROR..." indicates STAR is installed, but the version you are running is too old.
+`STAR_2.4.0h1`  
+`# 2.4.0h or higher is required. The error "EXITING because of fatal input ERROR..." indicates STAR is  installed,`  
+`# but the version you are running is too old.`  
 
 3. Check bedtools is installed:  
 `$ bedtools --version`  
