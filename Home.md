@@ -75,20 +75,23 @@ the main output file listing metrics for all measured introns. This is always ou
 * IRFinder-IR-dir.txt  
 the equivalent main output file, only output for directional RNA-Seq, with analysis completed using strand-specific detail. There is no need to tell IRFinder if your data is non-directional / first-strand / second-strand - it decides automatically and outputs the relevant analysis.
 
-
 ## What do the columns in the main output files mean ?
+
+The most important columns are the IRratio that measures the ratio of transcripts with retained introns and Warnings.
+
 **ExclBases**
 This is the number of bases within the intronic region that have been excluded from the calculation of intronic coverage because of overlapping features or mapping issues.
     
 **Coverage**        
-This is the median coverage of the intronic region without the excluded regions. It is used to calculate the IRratio.
-Excluded regions comprise ExclBases and the top and bottom 30% of intronic coverage.
+Ratio of bases with mapped reads.
 
 **IntronDepth**
-IntronDepth is the intronic reads count normalized by intron size minus the excluded bases.
+Depth is the number of reads that map over a given bp. IntronDepth is the median depth of the intronic region without the excluded regions. It is used to calculate the IRratio.
+Excluded regions comprise ExclBases and bases with the top and bottom 30% of intronic depth.
+
 
 **Intron25/50/75Percentile**
-25th/50th/75th percentile of intronic coverage.
+25th/50th/75th percentile of intronic depth.
 
 **ExonToIntronReadsLeft**   
 This is the number of reads that overlap the 5' flanking exon and the intron.
@@ -97,7 +100,7 @@ This is the number of reads that overlap the 5' flanking exon and the intron.
 This is the number of reads that overlap the 3' flanking exon and the intron.
 
 **IntronDepthFirst/Last50bp**
-This stat is used to intron reads that overlap the first and last 50bp of the intron. 
+This is the depth of intron reads in the first and last 50bp of the intron. 
   
 **SplicesLeft**  
 This is the number of reads that map the 5' flanking exon surrounding the intron and to another exon within the same gene.
@@ -109,7 +112,7 @@ This is the number of reads that map the 3' flanking exon surrounding the intron
 This is the number of reads that map across the 3' and 5' flanking exons.
 
 **IRratio** 
-IRratio = Coverage / (max(splices right , splices left) + coverage)
+IRratio = IntronDepth / (max(splices right , splices left) + IntronDepth)
 
 **Warnings**
 These warn the user of potential biases to the IR calculation. Low coverage, non uniform coverage of the intron...
