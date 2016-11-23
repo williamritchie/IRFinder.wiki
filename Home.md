@@ -117,7 +117,6 @@ IRratio = IntronDepth / (max(splices right , splices left) + IntronDepth)
 **Warnings**
 These warn the user of potential biases to the IR calculation. Low coverage, non uniform coverage of the intron...
 
-
 ## Contact  
 Please feel free to ask for technical assistance, to discuss the meaning of results, or to offer suggestions for improvement.    The IRFinder tool is intended to accurately identify differential intron-retention in both small experiments and in large data processing settings. While the initial reference build may take towards 2 hours on a typical Linux server, subsequent processing of fastq files is very fast.    
 Emails are welcome at: william.ritchie@igf.cnrs.fr
