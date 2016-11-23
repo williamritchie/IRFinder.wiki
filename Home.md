@@ -66,32 +66,46 @@ In this case it should indicate successful detection of Illumina standard adapto
 
 Results will be in the new folder "SRR900288_irfinder".
 
-## What are the files in the output folder?
+## What are the columns in the main output?
 
 **ExclBases**
 This is the number of bases within the intronic region that have been excluded from the calculation of intronic coverage because of overlapping features or mapping issues.
     
-*Coverage        
+**Coverage**        
 This is the median coverage of the intronic region without the excluded regions. It is used to calculate the IRratio.
 Excluded regions comprise ExclBases and the top and bottom 30% of intronic coverage.
 
-*IntronDepth
+**IntronDepth**
 IntronDepth is the intronic reads count normalized by intron size minus the excluded bases.
 
-*Intron25/50/75Percentile
+**Intron25/50/75Percentile**
 25th/50th/75th percentile of intronic coverage.
 
-*ExonToIntronReadsLeft   
+**ExonToIntronReadsLeft**   
+This is the number of reads that overlap the 5' flanking exon and the intron.
 
-*ExonToIntronReadsRight  
-*IntronDepthFirst50bp    
-*IntronDepthLast50bp     
-*SplicesLeft     
-*SplicesRight    
-*SplicesExact    
-*IRratio 
-*Warnings
+**ExonToIntronReadsRight**
+This is the number of reads that overlap the 3' flanking exon and the intron.
 
+**IntronDepthFirst/Last50bp**
+This stat is used to intron reads that overlap the first and last 50bp of the intron. 
+  
+**SplicesLeft**  
+This is the number of reads that map the 5' flanking exon surrounding the intron and to another exon within the same gene.
+
+**SplicesRight**  
+This is the number of reads that map the 3' flanking exon surrounding the intron and to another exon within the same gene.
+
+**SplicesExact**    
+This is the number of reads that map across the 3' and 5' flanking exons.
+
+**IRratio** 
+IRratio = Coverage / (max(splices right , splices left) + coverage)
+
+**Warnings**
+These warn the user of potential biases to the IR calculation. Low coverage, non uniform coverage of the intron...
+
+## What are the files in the output folder?
 * WARNINGS  
 this contains a list of any issues found with your input file: eg - suspected library preparation problems, or if it appears the data was not RNA-Seq at all. While not all issues can be detected, a variety of auto-detections help catch problems early.
 * IRFinder-IR-nondir.txt  
