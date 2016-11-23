@@ -75,6 +75,10 @@ the main output file listing metrics for all measured introns. This is always ou
 * IRFinder-IR-dir.txt  
 the equivalent main output file, only output for directional RNA-Seq, with analysis completed using strand-specific detail. There is no need to tell IRFinder if your data is non-directional / first-strand / second-strand - it decides automatically and outputs the relevant analysis.
 
+
+## What do the columns in the main output files mean ?
+
+
 ## Contact  
 Please feel free to ask for technical assistance, to discuss the meaning of results, or to offer suggestions for improvement.    The IRFinder tool is intended to accurately identify differential intron-retention in both small experiments and in large data processing settings. While the initial reference build may take towards 2 hours on a typical Linux server, subsequent processing of fastq files is very fast.    
 Emails are welcome at: william.ritchie@igf.cnrs.fr
