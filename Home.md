@@ -66,8 +66,17 @@ In this case it should indicate successful detection of Illumina standard adapto
 
 Results will be in the new folder "SRR900288_irfinder".
 
-## What are the columns in the main output?
 
+## What are the files in the output folder?
+* WARNINGS  
+this contains a list of any issues found with your input file: eg - suspected library preparation problems, or if it appears the data was not RNA-Seq at all. While not all issues can be detected, a variety of auto-detections help catch problems early.
+* IRFinder-IR-nondir.txt  
+the main output file listing metrics for all measured introns. This is always output whether the data be directional or non-directional RNA-Seq.
+* IRFinder-IR-dir.txt  
+the equivalent main output file, only output for directional RNA-Seq, with analysis completed using strand-specific detail. There is no need to tell IRFinder if your data is non-directional / first-strand / second-strand - it decides automatically and outputs the relevant analysis.
+
+
+## What do the columns in the main output files mean ?
 **ExclBases**
 This is the number of bases within the intronic region that have been excluded from the calculation of intronic coverage because of overlapping features or mapping issues.
     
@@ -104,17 +113,6 @@ IRratio = Coverage / (max(splices right , splices left) + coverage)
 
 **Warnings**
 These warn the user of potential biases to the IR calculation. Low coverage, non uniform coverage of the intron...
-
-## What are the files in the output folder?
-* WARNINGS  
-this contains a list of any issues found with your input file: eg - suspected library preparation problems, or if it appears the data was not RNA-Seq at all. While not all issues can be detected, a variety of auto-detections help catch problems early.
-* IRFinder-IR-nondir.txt  
-the main output file listing metrics for all measured introns. This is always output whether the data be directional or non-directional RNA-Seq.
-* IRFinder-IR-dir.txt  
-the equivalent main output file, only output for directional RNA-Seq, with analysis completed using strand-specific detail. There is no need to tell IRFinder if your data is non-directional / first-strand / second-strand - it decides automatically and outputs the relevant analysis.
-
-
-## What do the columns in the main output files mean ?
 
 
 ## Contact  
