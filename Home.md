@@ -68,7 +68,7 @@ Results will be in the new folder "SRR900288_irfinder".
 
 ## What are the files in the output folder?
 
-*ExclBases
+**ExclBases**
 This is the number of bases within the intronic region that have been excluded from the calculation of intronic coverage because of overlapping features or mapping issues.
     
 *Coverage        
