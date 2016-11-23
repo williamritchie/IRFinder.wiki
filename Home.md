@@ -68,6 +68,30 @@ Results will be in the new folder "SRR900288_irfinder".
 
 ## What are the files in the output folder?
 
+*ExclBases
+This is the number of bases within the intronic region that have been excluded from the calculation of intronic coverage because of overlapping features or mapping issues.
+    
+*Coverage        
+This is the median coverage of the intronic region without the excluded regions. It is used to calculate the IRratio.
+Excluded regions comprise ExclBases and the top and bottom 30% of intronic coverage.
+
+*IntronDepth
+IntronDepth is the intronic reads count normalized by intron size minus the excluded bases.
+
+*Intron25/50/75Percentile
+25th/50th/75th percentile of intronic coverage.
+
+*ExonToIntronReadsLeft   
+
+*ExonToIntronReadsRight  
+*IntronDepthFirst50bp    
+*IntronDepthLast50bp     
+*SplicesLeft     
+*SplicesRight    
+*SplicesExact    
+*IRratio 
+*Warnings
+
 * WARNINGS  
 this contains a list of any issues found with your input file: eg - suspected library preparation problems, or if it appears the data was not RNA-Seq at all. While not all issues can be detected, a variety of auto-detections help catch problems early.
 * IRFinder-IR-nondir.txt  
