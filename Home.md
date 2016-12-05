@@ -4,7 +4,7 @@ Access the database [here](http://mimirna.centenary.org.au/irfinder/database/)
 
 ## Detecting intron retention from RNA-Seq experiments.
 
-**Examples**
+### Examples
 
 Example commands and output are provided as a template for a common use case and to assist in understanding IRFinder results.
 
@@ -12,16 +12,15 @@ Example commands and output are provided as a template for a common use case and
 * [Example 2](http://mimirna.centenary.org.au/irfinder/example2.html): a file incorrectly labelled as RNA-Seq. IRFinder identifies this and warns the user.
 
 
-## Quick install
+### Getting started
 
-Additional software required:
-* STAR for aligning RNA-Seq reads to the genome. Version 2.4.0h or higher.
-* Bedtools for the initial reference build ([bedtools manual](http://bedtools.readthedocs.org/en/latest/)).
-* Standard Linux utilities also required: awk, bash, cat, cut, perl, grep, gzip, sort, wget.
 
-**Getting started**
+Additional software required:  
+* STAR for aligning RNA-Seq reads to the genome. Version 2.4.0h or higher.  
+* Bedtools for the initial reference build ([bedtools manual](http://bedtools.readthedocs.org/en/latest/)).  
+* Standard Linux utilities also required: awk, bash, cat, cut, perl, grep, gzip, sort, wget.  
 
-1. Log in to a suitable bioinformatics server or cluster. If the reads have not been aligned, the minimum RAM is 50GB for the human genome. IRFinder is optimised for great speed on server grade machines. Use of IRFinder on low memory machines is possible if analysing a BAM rather than FastQ files (IRFinder -m BAM).
+1. Log in to a suitable bioinformatics server or cluster. On non-aligned data, the minimum RAM is 48GB for the human genome. IRFinder is optimised for great speed on server grade machines. Use of IRFinder on low memory machines is possible if analysing a BAM rather than FastQ files (IRFinder -m BAM).
 
 2. Check you have a suitable version of STAR installed:  
 `$ STAR --version`  
@@ -34,7 +33,7 @@ Additional software required:
 `bedtools v2.20.1`  
 `# the version of bedtools is not important.`  
 
-4. Download the IRFinder package
+4. Download the IRFinder package  
 
 5. Run IRFinder with no parameters to read the available options:  
 `$ bin/IRFinder`
@@ -47,7 +46,14 @@ eg: for Human GRCh37 (hg19): [For other species and genomes click [here](http://
     `-R REF/extra-input-files/Human_hg19_nonPolyA_ROI.bed \`  
     `ftp://ftp.ensembl.org/pub/release-75/gtf/homo_sapiens/Homo_sapiens.GRCh37.75.gtf.gz`  
 
-This will build a reference for IRFinder in REF/Human-hg19-release75, based on GRCh37 (hg19) and the Ensembl release 75 gene annotations.
+This will build a reference for IRFinder in REF/Human-hg19-release75, based on GRCh37 (hg19) and the Ensembl release 75 gene annotations. 
+
+````
+All potential introns are extracted from the GTF, being the region between two exons in any transcript. 
+Regions covered by a gtf feature within each intron are then excluded as they are likely to confound accurate measurement of true intron level.  
+For directional sequencing, only features on the same strand as the intron are excluded. For non-directional sequencing, exclusions are omnidirectional.  
+Regions of poor unique mappability are determined by mapping synthetic reads to the genome. Synthetic reads are 70bp single end, stepped at 10bp across the entire reference genome. Reads uniquely mapping to the correct location are tallied. Any 70bp stretch without at least 5 unique reads is considered poorly mappable and excluded from the measurable intron area regardless of strand/direction.
+````
 
 7. While this process occurs, you may wish to download some sample RNA-Seq files from a public database. eg:  
 `$ wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR900/SRR900288/SRR900288_1.fastq.gz`  
@@ -58,16 +64,50 @@ This will build a reference for IRFinder in REF/Human-hg19-release75, based on G
 In this case it should indicate successful detection of Illumina standard adaptors: AGATCGGAAG, AGATCGGAAG.
 
 `===SUMMARY===`  
-`Standard Illumina TruSeq Adaptor 1 and 2 detected: AGATCGGAAG, AGATCGGAAG`  
+`Standard Illumina TruSeq Adaptor 1 and 2 detected: AGATCGGAAG, AGATCGGAAG` 
 
-9. Once the reference build is complete and sample fastq files are downloaded, run IRFinder to analyse this paired-end experiment. We recommend unzipping the .fastq files first.  
+9. Once the reference build is complete and sample fastq files are downloaded, you can choose IRFinder to trim and align the sequences, or to do it separately.  
+If IRFinder is used for alignements the memory consumption may exceed 32G of memory and cause errors during execution.
+
+In case you want IRFinder to align the sequences, please skip the steps 10-12 and go directly to step 13
+
+10. First trim the sequences that have been observed at step 8:  
+`$ bin/util/trim SRR900288_1.fastq SRR900288_2.fastq trimmed_SRR900288_1.fastq trimmed_SRR900288_2.fastq AGATCGGAAG AGATCGGAAG`
+
+11. You can align your sequences with STAR using the reference made at step 6:  
+`STAR --genomeLoad NoSharedMemory \`  
+                        `--genomeDir "REF/Human-hg19-release75/STAR" \`  
+                        `--outFilterMultimapNmax 1 \`  
+                        `--outSAMstrandField intronMotif \`  
+                        `--outFileNamePrefix "Human_hg19_release75/" \`  
+                        `--outSAMunmapped None --outSAMmode NoQS \`  
+                        `--outSAMtype BAM Unsorted \`  
+                        `--readFilesIn "trimmed_SRR900288_1.fastq" "trimmed_SRR900288_2.fastq"`  
+````
+You may want to use more than a single CPU to speed the alignment. To do so, please add the option --runThreadN N  
+where N is the number of desired cpu.
+````
+
+12. Then run IRFinder to analyze the experiment:  
+
+`bin/IRFinder -m BAM -r REF/Human-hg19-release75 -d SRR900288_irfinder Human_hg19_release75/Aligned.out.bam `
+
+13. In case you want to use IRFinder to carry out the trimming and alignment, we recommend unzipping th .fastq files first.  
+
 `$ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \`  
     `SRR900288_1.fastq SRR900288_2.fastq`  
+
+````
+By default if yo use IRFinder for alignment, the sequences are trimmed. It's equivalent to the option -a AGATCGGAAG in single end and -a AGATCGGAAG AGATCGGAAG
+You need to specify -a off at IRFinder call if you don't want any trimming.
+````
+
+
 
 Results will be in the new folder "SRR900288_irfinder".
 
 
-## What are the files in the output folder?
+### What are the files in the output folder?
 * WARNINGS  
 this contains a list of any issues found with your input file: eg - suspected library preparation problems, or if it appears the data was not RNA-Seq at all. While not all issues can be detected, a variety of auto-detections help catch problems early.
 * IRFinder-IR-nondir.txt  
@@ -75,7 +115,7 @@ the main output file listing metrics for all measured introns. This is always ou
 * IRFinder-IR-dir.txt  
 the equivalent main output file, only output for directional RNA-Seq, with analysis completed using strand-specific detail. There is no need to tell IRFinder if your data is non-directional / first-strand / second-strand - it decides automatically and outputs the relevant analysis.
 
-## What do the columns in the main output files mean ?
+### What do the columns in the main output files mean ?
 
 The most important columns are the IRratio that measures the ratio of transcripts with retained introns and Warnings.
 
@@ -117,6 +157,12 @@ IRratio = IntronDepth / (max(splices right , splices left) + IntronDepth)
 **Warnings**
 These warn the user of potential biases to the IR calculation. Low coverage, non uniform coverage of the intron...
 
-## Contact  
+
+
+### Sample analysis 
+
+
+
+### Contact  
 Please feel free to ask for technical assistance, to discuss the meaning of results, or to offer suggestions for improvement.    The IRFinder tool is intended to accurately identify differential intron-retention in both small experiments and in large data processing settings. While the initial reference build may take towards 2 hours on a typical Linux server, subsequent processing of fastq files is very fast.    
 Emails are welcome at: william.ritchie@igf.cnrs.fr
