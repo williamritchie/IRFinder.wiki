@@ -21,7 +21,7 @@ Additional software required:
 
 **Getting started**
 
-1. Log in to a suitable bioinformatics server or cluster. Minimum RAM is 32GB for the human genome. IRFinder is optimised for great speed on server grade machines. Use of IRFinder on low memory machines is possible if analysing a BAM rather than FastQ files (IRFinder -m BAM).
+1. Log in to a suitable bioinformatics server or cluster. If the reads have not been aligned, the minimum RAM is 50GB for the human genome. IRFinder is optimised for great speed on server grade machines. Use of IRFinder on low memory machines is possible if analysing a BAM rather than FastQ files (IRFinder -m BAM).
 
 2. Check you have a suitable version of STAR installed:  
 `$ STAR --version`  
