@@ -171,7 +171,7 @@ Similarly, another built-in script can take a small amount of replicates into ac
     `$ bin/IRFinder -m BAM  -r IRFINDER_REFERENCE -d pooled_KO <(samtools cat KO_replicate1/Unsorted.bam KO_replicaet2/Unsorted.bam)`  
 
 After measure the pooled IR of each condition, we can call the comparison script:  
-    `$ bin/analysisWithLowReplicates.pl -A pooled_KO/IRFinder-IR-dir.txt KO_replicate1/IRFinder-IR-dir.txt KO_replicate2/IRFinder-IR-dir.txt -B pooled_WT/IRFinder-IR-dir.txt WT_replicate1/IRFinder-IR-dir.txt WT_replicate2/IRFinder-IR-dir.txt > KO-vs-WT.txt`  
+    ```$ bin/analysisWithLowReplicates.pl -A pooled_KO/IRFinder-IR-dir.txt KO_replicate1/IRFinder-IR-dir.txt KO_replicate2/IRFinder-IR-dir.txt -B pooled_WT/IRFinder-IR-dir.txt WT_replicate1/IRFinder-IR-dir.txt WT_replicate2/IRFinder-IR-dir.txt > KO-vs-WT.txt``` 
 
 **Differential IR analysis with replicates via GLM-based method**
 Another way to investigate differential IR between two conditions can be achieved through fitting a model of generalize linear (GLM) regression. In this way, biological replicates of each condition are REQUIRED. IRFinder carries out GLM-based analysis by passing the result to DESeq2.
