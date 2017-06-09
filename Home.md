@@ -159,13 +159,15 @@ These warn the user of potential biases to the IR calculation. Low coverage, non
 
 
 
-### Differential IR Analysis between Conditions
-**Differential IR analysis without replicates**  
+### Differential IR Analysis between Conditions  
+There are various ways to do downstream analysis from IRFinder result. In terms of differential IR comparisons, some of them are introduced here.  
+ 
+**1. Differential IR analysis without replicates**  
 Differential IR comparison between two samples/conditions without replicate can be done using the built-in script which applies Audic and Claverie test ([paper](https://www.ncbi.nlm.nih.gov/pubmed/9331369?dopt=Abstract)).  
 `$ bin/analysisWithNoReplicates.pl -A KO/IRFinder-IR-dir.txt -B WT/IRFinder-IR-dir.txt > KO-vs-WT.txt`
   
 
-**Differential IR analysis with small replicates (no more than 3) via built-in script**  
+**2. Differential IR analysis with small replicates (no more than 3) via built-in script**  
 Similarly, another built-in script can take a small amount of replicates into account when applying Audic and Claverie test. Before calling the test, we need to pooled all replicates of the same condition together and measure that pooled IR. 
 `Unsorted.bam` files can be found in the IRFinder output folder of each sample/replicate.  
 `$ bin/IRFinder -m BAM  -r IRFINDER_REFERENCE -d pooled_WT <(samtools cat WT_replicate1/Unsorted.bam WT_replicate2/Unsorted.bam)`  
@@ -174,7 +176,7 @@ Similarly, another built-in script can take a small amount of replicates into ac
 After measure the pooled IR of each condition, we can call the comparison script:  
 `$ bin/analysisWithLowReplicates.pl -A pooled_KO/IRFinder-IR-dir.txt KO_replicate1/IRFinder-IR-dir.txt KO_replicate2/IRFinder-IR-dir.txt -B pooled_WT/IRFinder-IR-dir.txt WT_replicate1/IRFinder-IR-dir.txt WT_replicate2/IRFinder-IR-dir.txt > KO-vs-WT.txt` 
 
-**Differential IR analysis with replicates via GLM-based method**  
+**3. Differential IR analysis with replicates via GLM-based method**  
 Another way to investigate differential IR between two conditions can be achieved through fitting a model of generalize linear (GLM) regression. In this way, biological replicates of each condition are REQUIRED. IRFinder carries out GLM-based analysis by passing the result to DESeq2.
 
 Before passing the result, we need to create TWO files: 
