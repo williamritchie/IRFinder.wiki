@@ -187,11 +187,39 @@ Before passing the result, we need to create TWO files:
 
 2) A file describe the condition and/or other design of each sample, say “experiment.txt”. The first column MUST be sample names. And the order of the sample names MUST MATCH the order in “filePath.txt”. The other columns can be any information, usually those ones used to build GLM model. A file header is optional. The file structure looks like:
 ````
-sampleNames	Condition  
+SampleNames	Condition  
 Sample1	WT  
 Sample2	WT  
 Sample3	KO  
 Sample4	KO  
+````
+
+NOTE: The following process will pair the lines in the above two files. So please make sure each line in the second file describes the same line in the first file.
+
+After generating these two files, using “filePaths.txt” and “experiment.txt” as an example, we can passing IRFinder result to DESeq2 in R interface:
+
+````
+library(DESeq2)
+source(“/SOME_PATH/IRFinder/bin/DESeq2Constructor.R”)  #Load IRFinder-related function
+
+results=read.table(“filePaths.txt”)
+paths=results$V1                                #file names must be saved in a vector
+experiment=read.table(“experiment.txt”,header=T)
+
+metaList=DESeqDataSetFromIRFinder(filePaths=paths, designMatrix=experiment, designFormula=~1)
+# The above line generate a meta list contains three slots
+# First slot is a DESeq2 Object that can be directly pass to DESeq2 analysis. 
+# Please be aware that normalization factors have already been estimated. 
+# Re-estimation of normalization factors is NOT recommended, except for experienced user.
+# Second slot is a matrix for trimmed mean of intron depth
+# Third slot  is a matrix for correct splicing depth flanking introns
+# We build a “null” regression model on the interception only. 
+# A “real” model can be assigned either here directly, or in the downstream step. See below
+
+dds = metaList$DESeq2Object          # Extract DESeq2 Object with normalization factors ready
+design(dds) = ~Condition             # Build a formula of GLM. Can also be given when building the meta list
+dds = DESeq(dds)                     # estimate parameters and fit to model
+result(dds)                          # read DESeq2 manual for more details
 ````
 
 ### Contact  
