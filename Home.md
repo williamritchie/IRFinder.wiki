@@ -160,7 +160,7 @@ These warn the user of potential biases to the IR calculation. Low coverage, non
 
 
 ### Differential IR Analysis between Conditions  
-There are various ways to do downstream analysis from IRFinder result. In terms of differential IR comparisons, some of them are introduced here.  
+There are various ways to do downstream analysis. IRFinder comes with several built-in functions to achieve differential IR analysis between conditions:  
  
 **1. Differential IR analysis without replicates**  
 Differential IR comparison between two samples/conditions without replicate can be done using the built-in script which applies Audic and Claverie test ([paper](https://www.ncbi.nlm.nih.gov/pubmed/9331369?dopt=Abstract)).  
