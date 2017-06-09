@@ -169,18 +169,19 @@ Similarly, another built-in script can take a small amount of replicates into ac
     `Unsorted.bam` files can be found in the IRFinder output folder of each sample/replicate.  
     `$ bin/IRFinder -m BAM  -r IRFINDER_REFERENCE -d pooled_WT <(samtools cat WT_replicate1/Unsorted.bam WT_replicate2/Unsorted.bam)`  
     `$ bin/IRFinder -m BAM  -r IRFINDER_REFERENCE -d pooled_KO <(samtools cat KO_replicate1/Unsorted.bam KO_replicaet2/Unsorted.bam)`  
-After measure the pooled IR of each condition, we can call the comparison script:
+
+After measure the pooled IR of each condition, we can call the comparison script:  
     `$ bin/analysisWithLowReplicates.pl -A pooled_KO/IRFinder-IR-dir.txt KO_replicate1/IRFinder-IR-dir.txt KO_replicate2/IRFinder-IR-dir.txt -B pooled_WT/IRFinder-IR-dir.txt WT_replicate1/IRFinder-IR-dir.txt WT_replicate2/IRFinder-IR-dir.txt > KO-vs-WT.txt`  
 
 **Differential IR analysis with replicates via GLM-based method**
 Another way to investigate differential IR between two conditions can be achieved through fitting a model of generalize linear (GLM) regression. In this way, biological replicates of each condition are REQUIRED. IRFinder carries out GLM-based analysis by passing the result to DESeq2.
 
 Before passing the result, we need to create TWO files: 
-1) A file contains paths of all the IRFinder results, say “filePaths.txt”. Each line MUST be a FULL path of a IRFinder result. The file structure looks like:
+1) A file contains paths of all the IRFinder results, say “filePaths.txt”. Each line MUST be a FULL path of a IRFinder result. The file structure looks like:    
 `/…/…/Sample1/IRFinder-IR-dir.txt`  
-/…/…/Sample2/IRFinder-IR-dir.txt`  
-/…/…/Sample3/IRFinder-IR-dir.txt`  
-/…/…/Sample4/IRFinder-IR-dir.txt`  
+`/…/…/Sample2/IRFinder-IR-dir.txt`  
+`/…/…/Sample3/IRFinder-IR-dir.txt`  
+`/…/…/Sample4/IRFinder-IR-dir.txt`  
 
 
 ### Contact  
