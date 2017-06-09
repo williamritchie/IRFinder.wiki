@@ -178,11 +178,21 @@ Another way to investigate differential IR between two conditions can be achieve
 
 Before passing the result, we need to create TWO files: 
 1) A file contains paths of all the IRFinder results, say “filePaths.txt”. Each line MUST be a FULL path of a IRFinder result. The file structure looks like:    
-`/…/…/Sample1/IRFinder-IR-dir.txt`  
-`/…/…/Sample2/IRFinder-IR-dir.txt`  
-`/…/…/Sample3/IRFinder-IR-dir.txt`  
-`/…/…/Sample4/IRFinder-IR-dir.txt`  
+````
+/…/…/Sample1/IRFinder-IR-dir.txt  
+/…/…/Sample2/IRFinder-IR-dir.txt  
+/…/…/Sample3/IRFinder-IR-dir.txt  
+/…/…/Sample4/IRFinder-IR-dir.txt  
+````
 
+2) A file describe the condition and/or other design of each sample, say “experiment.txt”. The first column MUST be sample names. And the order of the sample names MUST MATCH the order in “filePath.txt”. The other columns can be any information, usually those ones used to build GLM model. A file header is optional. The file structure looks like:
+````
+sampleNames	Condition  
+Sample1	WT  
+Sample2	WT  
+Sample3	KO  
+Sample4	KO  
+````
 
 ### Contact  
 Please feel free to ask for technical assistance, to discuss the meaning of results, or to offer suggestions for improvement.    The IRFinder tool is intended to accurately identify differential intron-retention in both small experiments and in large data processing settings. While the initial reference build may take towards 2 hours on a typical Linux server, subsequent processing of fastq files is very fast.    
