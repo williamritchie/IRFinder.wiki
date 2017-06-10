@@ -137,13 +137,13 @@ This column is not used. Retained to maintain the first 6 columns as BED format.
 **6th: Strand**  
 Strand of the intron.  
 
-**7th: ExclBases**
+**7th: ExclBases**  
 This is the number of bases within the intronic region that have been excluded from the calculation of intronic coverage because of overlapping features or mapping issues.
     
 **8th: Coverage**        
 Ratio of bases with mapped reads.
 
-**9th: IntronDepth**
+**9th: IntronDepth**  
 Depth is the number of reads that map over a given bp. IntronDepth is the median depth of the intronic region without the excluded regions. It is used to calculate the IRratio.
 Excluded regions comprise ExclBases and bases with the top and bottom 30% of intronic depth.
 
@@ -154,10 +154,10 @@ Excluded regions comprise ExclBases and bases with the top and bottom 30% of int
 **13th: ExonToIntronReadsLeft**   
 This is the number of reads that overlap the 5' flanking exon and the intron.
 
-**14th: ExonToIntronReadsRight**
+**14th: ExonToIntronReadsRight**  
 This is the number of reads that overlap the 3' flanking exon and the intron.
 
-**15-16th: IntronDepthFirst/Last50bp**
+**15-16th: IntronDepthFirst/Last50bp**  
 This is the depth of intron reads in the first and last 50bp of the intron. 
   
 **17th: SplicesLeft**  
@@ -169,10 +169,10 @@ This is the number of reads that map the 3' flanking exon surrounding the intron
 **19th: SplicesExact**    
 This is the number of reads that map across the 3' and 5' flanking exons.
 
-**20th: IRratio** 
+**20th: IRratio**  
 IRratio = IntronDepth / (max(splices right , splices left) + IntronDepth)
 
-**21st: Warnings**
+**21st: Warnings**  
 These warn the user of potential biases to the IR calculation. Low coverage, non uniform coverage of the intron...
 
 
