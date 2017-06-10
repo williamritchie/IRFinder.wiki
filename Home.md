@@ -40,7 +40,7 @@ Additional software required:
 
 6. Before running IR analysis, a IRFinder reference is required. It can be build in either of the following ways:  
 
-Build a reference from Ensembl FTP site - this is quick for you, but slow for the computer.
+6a. **Build a reference from Ensembl FTP site** - this is quick for you, but slow for the computer.
 e.g.: for Human GRCh37 (hg19): [For other species and genomes click [here](http://mimirna.centenary.org.au/irfinder/genomes.html)]  
 `$ bin/IRFinder -m BuildRef -r REF/Human-hg19-release75 \`  
     `-e REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz \`  
@@ -48,6 +48,7 @@ e.g.: for Human GRCh37 (hg19): [For other species and genomes click [here](http:
     `-R REF/extra-input-files/Human_hg19_nonPolyA_ROI.bed \`  
     `ftp://ftp.ensembl.org/pub/release-75/gtf/homo_sapiens/Homo_sapiens.GRCh37.75.gtf.gz`  
 
+6b. **Build a reference from local files**
 Otherwise, one can build reference from local files if the genome fasta file and transcriptome gtf file have already been downloaded and unzipped:
 e.g.: for `downloads/Homo_sapiens.GRCh37.75.fasta` and `downloads/Homo_sapiens.GRCh37.75.gtf`
 ````
