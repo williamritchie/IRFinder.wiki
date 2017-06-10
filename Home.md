@@ -243,8 +243,8 @@ dds = DESeq(dds)                     # estimate parameters and fit to model
 result(dds)                          # read DESeq2 manual for more details
 ````
 
-**4. Differential IR analysis with large replicates via t test**  
-When replicate size in each condition is large enough, the IR ratio (log transformed) distribution in each condition follows an approximate normal distribution. In that case, t test can be applied to compare the difference of log-transformed IR ratio between two conditions.
+**4. Differential IR analysis with large replicates via _t_ test**  
+When replicate size in each condition is large enough, the IR ratio (log transformed) distribution in each condition follows an approximate normal distribution. In that case, _t_ test can be applied to compare the difference of log-transformed IR ratio between two conditions.
 
 
 ### Contact  
