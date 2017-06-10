@@ -128,7 +128,8 @@ Chromosome of the intron
 **3rd: End**  
 1-indexed end position of the intron  
 
-**4th: Gene Symbol/Ensembl ID/Static Warning** 
+**4th: Gene Symbol/Ensembl ID/Static Warning**  
+In which gene the intron locates. Static warning indicates if an annotated intron is overlapped with other features such as an alternative exon.  
 
 **5th: Empty**  
 This column is not used. Retained to maintain the first 6 columns as BED format.
