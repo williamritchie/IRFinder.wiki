@@ -50,7 +50,7 @@ e.g.: for Human GRCh37 (hg19): [For other species and genomes click [here](http:
 
 > This will build a reference for IRFinder in REF/Human-hg19-release75, based on GRCh37 (hg19) and the Ensembl release 75 gene annotations. 
 
-> ````
+````
 All potential introns are extracted from the GTF, being the region between two exons in any transcript. 
 Regions covered by a gtf feature within each intron are then excluded as they are likely to confound accurate measurement of true intron level.  
 For directional sequencing, only features on the same strand as the intron are excluded. For non-directional sequencing, exclusions are omnidirectional.  
