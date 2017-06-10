@@ -120,13 +120,13 @@ the equivalent main output file, only output for directional RNA-Seq, with analy
 The most important columns are the IRratio that measures the ratio of transcripts with retained introns and Warnings.cContent of each column is listed below:   
 
 **1st: Chromosome**  
-Chromosome of the intron  
+Chromosome of the intron.  
 
 **2nd: Start**  
-1-indexed start position of the intron  
+1-indexed start position of the intron.  
 
 **3rd: End**  
-1-indexed end position of the intron  
+1-indexed end position of the intron.  
 
 **4th: Gene Symbol/Ensembl ID/Static Warning**  
 In which gene the intron locates. Static warning indicates if an annotated intron is overlapped with other features such as an alternative exon.  
@@ -135,7 +135,7 @@ In which gene the intron locates. Static warning indicates if an annotated intro
 This column is not used. Retained to maintain the first 6 columns as BED format.
 
 **6th: Strand**  
-Strand of the intron
+Strand of the intron.  
 
 **7th: ExclBases**
 This is the number of bases within the intronic region that have been excluded from the calculation of intronic coverage because of overlapping features or mapping issues.
@@ -148,7 +148,7 @@ Depth is the number of reads that map over a given bp. IntronDepth is the median
 Excluded regions comprise ExclBases and bases with the top and bottom 30% of intronic depth.
 
 
-**10-12th: Intron25/50/75Percentile**
+**10-12th: Intron25/50/75Percentile**  
 25th/50th/75th percentile of intronic depth.
 
 **13th: ExonToIntronReadsLeft**   
