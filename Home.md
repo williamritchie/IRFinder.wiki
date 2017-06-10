@@ -38,13 +38,24 @@ Additional software required:
 5. Run IRFinder with no parameters to read the available options:  
 `$ bin/IRFinder`
 
-6. Build a reference - this is quick for you, but slow for the computer.
-eg: for Human GRCh37 (hg19): [For other species and genomes click [here](http://mimirna.centenary.org.au/irfinder/genomes.html)]  
+6. Before running IR analysis, a IRFinder reference is required. It can be build in either of the following ways:  
+
+Build a reference from Ensembl FTP site - this is quick for you, but slow for the computer.
+e.g.: for Human GRCh37 (hg19): [For other species and genomes click [here](http://mimirna.centenary.org.au/irfinder/genomes.html)]  
 `$ bin/IRFinder -m BuildRef -r REF/Human-hg19-release75 \`  
     `-e REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz \`  
     `-b REF/extra-input-files/Human_hg19_wgEncodeDacMapabilityConsensusExcludable.bed.gz \`  
     `-R REF/extra-input-files/Human_hg19_nonPolyA_ROI.bed \`  
     `ftp://ftp.ensembl.org/pub/release-75/gtf/homo_sapiens/Homo_sapiens.GRCh37.75.gtf.gz`  
+
+Otherwise, one can build reference from local files if the genome fasta file and transcriptome gtf file have already been downloaded and unzipped:
+e.g.: for `downloads/Homo_sapiens.GRCh37.75.fasta` and `downloads/Homo_sapiens.GRCh37.75.gtf`
+````
+$mkdir REF/Human-hg19-release75                                    #This must be a new/clean folder
+$ln -s downloads/Homo_sapiens.GRCh37.75.fasta REF/genome.fa        #File name MUST be genome.fa. Case-sensitive
+$ln -s downloads/Homo_sapiens.GRCh37.75.fasta REF/transcripts.gtf  #File name MUST be transcripts.gtf. Case-sensitive
+$bin/IRFinder -m BuildRefProcess -r REF/Human-hg19-release75 -e ... -b ... -R ...  #Build reference under BuildRefProcess mode
+````
 
 This will build a reference for IRFinder in REF/Human-hg19-release75, based on GRCh37 (hg19) and the Ensembl release 75 gene annotations. 
 
