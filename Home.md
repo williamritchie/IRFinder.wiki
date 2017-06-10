@@ -47,8 +47,7 @@ e.g.: for Human GRCh37 (hg19): [For other species and genomes click [here](http:
     `-b REF/extra-input-files/Human_hg19_wgEncodeDacMapabilityConsensusExcludable.bed.gz \`  
     `-R REF/extra-input-files/Human_hg19_nonPolyA_ROI.bed \`  
     `ftp://ftp.ensembl.org/pub/release-75/gtf/homo_sapiens/Homo_sapiens.GRCh37.75.gtf.gz`  
-
-> This will build a reference for IRFinder in REF/Human-hg19-release75, based on GRCh37 (hg19) and the Ensembl release 75 gene annotations. 
+This will build a reference for IRFinder in REF/Human-hg19-release75, based on GRCh37 (hg19) and the Ensembl release 75 gene annotations. 
 
 ````
 All potential introns are extracted from the GTF, being the region between two exons in any transcript. 
