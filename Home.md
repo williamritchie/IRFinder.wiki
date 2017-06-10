@@ -259,6 +259,6 @@ result(dds)                          # read DESeq2 manual for more details
 When replicate size in each condition is large enough, the IR ratio (log transformed) distribution in each condition follows an approximate normal distribution. In that case, _t_ test can be applied to compare the difference of log-transformed IR ratio between two conditions.
 
 
-### Contact  
+## Contact  
 Please feel free to ask for technical assistance, to discuss the meaning of results, or to offer suggestions for improvement.    The IRFinder tool is intended to accurately identify differential intron-retention in both small experiments and in large data processing settings. While the initial reference build may take towards 2 hours on a typical Linux server, subsequent processing of fastq files is very fast.    
 Emails are welcome to Dadi Gao at: dgao2@mgh.harvard.edu
