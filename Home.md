@@ -2,7 +2,7 @@
 
 Access the database [here](http://mimirna.centenary.org.au/irfinder/database/)
 
-## Detecting intron retention from RNA-Seq experiments.
+## Detecting intron retention from RNA-Seq experiments
 
 ### Examples
 
