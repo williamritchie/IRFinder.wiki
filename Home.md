@@ -61,10 +61,10 @@ Regions of poor unique mappability are determined by mapping synthetic reads to 
 Otherwise, one can build reference from local files if the genome fasta file and transcriptome gtf file have already been downloaded and unzipped:
 e.g.: for `downloads/Homo_sapiens.GRCh37.75.fasta` and `downloads/Homo_sapiens.GRCh37.75.gtf`
 ````
-$mkdir REF/Human-hg19-release75                                    #This must be a new/clean folder
+$mkdir REF/Human-hg19-release75                                                         #This must be a new/clean folder
 $ln -s downloads/Homo_sapiens.GRCh37.75.fasta REF/Human-hg19-release75/genome.fa        #File name MUST be "genome.fa". Case-sensitive
 $ln -s downloads/Homo_sapiens.GRCh37.75.fasta REF/Human-hg19-release75/transcripts.gtf  #File name MUST be "transcripts.gtf". Case-sensitive
-$bin/IRFinder -m BuildRefProcess -r REF/Human-hg19-release75 -e ... -b ... -R ...  #Build reference under BuildRefProcess mode
+$bin/IRFinder -m BuildRefProcess -r REF/Human-hg19-release75 -e ... -b ... -R ...       #Build reference under BuildRefProcess mode
 ````
 
 7. While this process occurs, you may wish to download some sample RNA-Seq files from a public database. eg:  
