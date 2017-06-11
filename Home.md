@@ -127,7 +127,7 @@ the main output file listing metrics for all measured introns. This is always ou
 * IRFinder-IR-dir.txt  
 the equivalent main output file, only output for directional RNA-Seq, with analysis completed using strand-specific detail. There is no need to tell IRFinder if your data is non-directional / first-strand / second-strand - it decides automatically and outputs the relevant analysis.
 
-### What do the columns in the main output files mean ?
+### What do the columns in the main output files mean?
 
 The most important columns are the IRratio that measures the ratio of transcripts with retained introns and Warnings. Content of each column is listed below:   
 
