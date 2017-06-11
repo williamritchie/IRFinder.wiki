@@ -62,8 +62,8 @@ Otherwise, one can build reference from local files if the genome fasta file and
 e.g.: for `downloads/Homo_sapiens.GRCh37.75.fasta` and `downloads/Homo_sapiens.GRCh37.75.gtf`
 ````
 $mkdir REF/Human-hg19-release75                                    #This must be a new/clean folder
-$ln -s downloads/Homo_sapiens.GRCh37.75.fasta REF/genome.fa        #File name MUST be genome.fa. Case-sensitive
-$ln -s downloads/Homo_sapiens.GRCh37.75.fasta REF/transcripts.gtf  #File name MUST be transcripts.gtf. Case-sensitive
+$ln -s downloads/Homo_sapiens.GRCh37.75.fasta REF/Human-hg19-release75/genome.fa        #File name MUST be "genome.fa". Case-sensitive
+$ln -s downloads/Homo_sapiens.GRCh37.75.fasta REF/Human-hg19-release75/transcripts.gtf  #File name MUST be "transcripts.gtf". Case-sensitive
 $bin/IRFinder -m BuildRefProcess -r REF/Human-hg19-release75 -e ... -b ... -R ...  #Build reference under BuildRefProcess mode
 ````
 
