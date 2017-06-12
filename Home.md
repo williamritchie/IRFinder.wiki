@@ -190,7 +190,7 @@ These warn the user of potential biases to the IR calculation. Low coverage, non
 
 
 ## Differential IR Analysis between Conditions  
-There are various ways to do downstream analysis. IRFinder provides various built-in methods to achieve differential IR comparisons between conditions. They are introduced below:  
+There are various ways to do downstream analysis. IRFinder provides several statistical methods to achieve differential IR comparisons between conditions. They are introduced below:  
  
 **1. Differential IR analysis without replicates via Audic and Claverie test**  
 Differential IR comparison between two samples/conditions without replicate can be done using the built-in script which applies Audic and Claverie test ([paper](https://www.ncbi.nlm.nih.gov/pubmed/9331369?dopt=Abstract)).  
@@ -207,7 +207,7 @@ After measure the pooled IR of each condition, we can call the comparison script
 `$ bin/analysisWithLowReplicates.pl -A pooled_KO/IRFinder-IR-dir.txt KO_replicate1/IRFinder-IR-dir.txt KO_replicate2/IRFinder-IR-dir.txt -B pooled_WT/IRFinder-IR-dir.txt WT_replicate1/IRFinder-IR-dir.txt WT_replicate2/IRFinder-IR-dir.txt > KO-vs-WT.txt` 
 
 **3. Differential IR analysis with replicates via GLM-based method**  
-Another way to investigate differential IR between two conditions can be achieved through fitting a model of generalize linear (GLM) regression. In this way, biological replicates of each condition are REQUIRED. IRFinder carries out GLM-based analysis by passing the result to DESeq2.
+Another way to investigate differential IR between two conditions with replicates can be achieved through fitting a model of generalize linear (GLM) regression. In this way, biological replicates of each condition are REQUIRED. IRFinder carries out GLM-based analysis by passing the result to DESeq2.
 
 Before passing the result, we need to create TWO files: 
 1) A file contains paths of all the IRFinder results, say “filePaths.txt”. Each line MUST be a FULL path of a IRFinder result. The file structure looks like:    
