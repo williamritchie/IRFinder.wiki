@@ -218,7 +218,7 @@ Before passing the result, we need to create TWO files:
 /…/…/Sample4/IRFinder-IR-dir.txt  
 ````
 
-2) A file describe the condition and/or other design of each sample, say “experiment.txt”. The first column MUST be sample names. And the order of the sample names MUST MATCH the order in “filePath.txt”. The other columns can be any information, usually those ones used to build GLM model. A file header is optional. The file structure looks like:
+2) A file describe the condition and/or other design of each sample, say “experiment.txt”. The first column MUST be sample names. And the order of the sample names MUST MATCH the order in “filePath.txt”. The other columns can be any information, usually those ones used to build GLM model. A file header is optional, but strongly recommended. The file structure looks like:
 ````
 SampleNames	Condition  
 Sample1	WT  
