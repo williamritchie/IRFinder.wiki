@@ -1,6 +1,6 @@
 # IRFinder
 
-Access Intron Retention Database [here](http://mimirna.centenary.org.au/irfinder/database/)
+Access **Intron Retention Database** [here](http://mimirna.centenary.org.au/irfinder/database/)
 
 ## Detecting intron retention from RNA-Seq experiments
 
