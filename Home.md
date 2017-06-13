@@ -33,7 +33,8 @@ Additional software required:
 `bedtools v2.20.1`  
 `# the version of bedtools is not important.`  
 
-4. Download the IRFinder package  
+4. Download the IRFinder package and initiate  
+`$chmod -R a+x IRFinder/bin`  
 
 5. Run IRFinder with no parameters to read the available options:  
 `$ bin/IRFinder`
