@@ -25,8 +25,9 @@ Additional software required:
 2. Check you have a suitable version of STAR installed:  
 `$ STAR --version`  
 `STAR_2.4.0h1`  
-`# 2.4.0h or higher is required. The error "EXITING because of fatal input ERROR..." indicates STAR is  installed,`  
-`# but the version you are running is too old.`  
+````
+STAR_2.4.0h or higher is required. The error "EXITING because of fatal input ERROR..." indicates STAR is installed, but the version you are running is too old.
+````  
 
 3. Check bedtools is installed:  
 `$ bedtools --version`  
