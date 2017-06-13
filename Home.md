@@ -26,7 +26,7 @@ Additional software required:
 `$ STAR --version`  
 `STAR_2.4.0h1`  
 ````
-STAR_2.4.0h or higher is required. The error "EXITING because of fatal input ERROR..." indicates STAR is installed, but the version you are running is too old.
+***WARNING*** STAR_2.4.0h or higher is required. The error "EXITING because of fatal input ERROR..." indicates STAR is installed, but the version you are running is too old.
 ````  
 
 3. Check bedtools is installed:  
@@ -39,8 +39,8 @@ STAR_2.4.0h or higher is required. The error "EXITING because of fatal input ERR
 $wget https://github.com/williamritchie/IRFinder/archive/v1.2.0.tar.gz
 $tar -zxvf v1.2.0.tar.gz
 $chmod -R a+x IRFinder-1.2.0/bin
+***WARNING*** make sure everything under IRFinder folder `bin` and `bin/util` is executable.   
 ````
-**WARNING:** make sure everything under IRFinder folder `bin` and `bin/util` is executable.   
 
 5. Run IRFinder with no parameters to read the available options:  
 `$ bin/IRFinder`
