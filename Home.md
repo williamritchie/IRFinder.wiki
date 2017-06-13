@@ -82,8 +82,10 @@ $bin/IRFinder -m BuildRefProcess -r REF/Human-hg19-release75 -e ... -b ... -R ..
 `$ bin/AdaptorDetect.pl SRR900288_1.fastq.gz SRR900288_2.fastq.gz`  
 In this case it should indicate successful detection of Illumina standard adaptors: AGATCGGAAG, AGATCGGAAG.
 
-`===SUMMARY===`  
-`Standard Illumina TruSeq Adaptor 1 and 2 detected: AGATCGGAAG, AGATCGGAAG` 
+````
+===SUMMARY===  
+Standard Illumina TruSeq Adaptor 1 and 2 detected: AGATCGGAAG, AGATCGGAAG
+````
 
 9. Once the reference build is complete and sample fastq files are downloaded, you can choose IRFinder to trim and align the sequences, or to do it separately.  
 If IRFinder is used for alignements the memory consumption may exceed 32G of memory and cause errors during execution.
