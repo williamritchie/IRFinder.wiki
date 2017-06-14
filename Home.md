@@ -39,9 +39,9 @@ bedtools v2.20.1
 
 4. Download and initiate IRFinder  
 ````
-$wget https://github.com/williamritchie/IRFinder/archive/v1.2.0.tar.gz
-$tar -zxvf v1.2.0.tar.gz
-$chmod -R a+x IRFinder-1.2.0/bin
+$wget https://github.com/williamritchie/IRFinder/archive/VERSION.tar.gz
+$tar -zxvf VERSION.tar.gz
+$chmod -R a+x IRFinder-VERSION/bin
 
 ***WARNING*** make sure everything under IRFinder folder `bin` and `bin/util` is executable.   
 ````
