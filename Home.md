@@ -20,7 +20,7 @@ Additional software required:
 * Bedtools for the initial reference build ([bedtools manual](http://bedtools.readthedocs.org/en/latest/)).  
 * Standard Linux utilities also required: awk, bash, cat, cut, perl, grep, gzip, sort, wget.  
 
-1. Log in to a suitable bioinformatics server or cluster. On non-aligned data, the minimum RAM is 48GB for the human genome. IRFinder is optimised for great speed on server grade machines. Use of IRFinder on low memory machines is possible if analysing a BAM rather than FastQ files (IRFinder -m BAM).
+1. Log in to a suitable bioinformatics server or cluster. On non-aligned data, the minimum RAM is 48GB for the human genome. IRFinder is optimised for great speed on server grade machines. Use of IRFinder on low memory machines is possible if analysing a BAM rather than FastQ files (IRFinder -m BAM). Please note in this BAM mode, an IRFinder reference is required as well.
 
 2. Check you have a suitable version of STAR installed:  
 ````
