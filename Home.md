@@ -224,7 +224,7 @@ After measure the pooled IR of each condition, we can call the comparison script
 Another way to investigate differential IR between two conditions with replicates can be achieved through fitting a model of generalize linear (GLM) regression. In this way, biological replicates of each condition are REQUIRED. IRFinder carries out GLM-based analysis by passing the result to DESeq2.
 
 Before passing the result, we need to create TWO files: 
-1) A file contains paths of all the IRFinder results, say “filePaths.txt”. Each line MUST be a FULL path of a IRFinder result. The file structure looks like:    
+1) A file contains paths of all the IRFinder results, say `filePaths.txt`. Each line MUST be a FULL path of a IRFinder result. The file structure looks like:    
 ````
 /…/…/Sample1/IRFinder-IR-dir.txt  
 /…/…/Sample2/IRFinder-IR-dir.txt  
@@ -232,7 +232,7 @@ Before passing the result, we need to create TWO files:
 /…/…/Sample4/IRFinder-IR-dir.txt  
 ````
 
-2) A file describe the condition and/or other design of each sample, say “experiment.txt”. The first column MUST be sample names. And the order of the sample names MUST MATCH the order in “filePath.txt”. The other columns can be any information, usually those ones used to build GLM model. A file header is optional, but strongly recommended. The file structure looks like:
+2) A file describe the condition and/or other design of each sample, say `experiment.txt`. The first column MUST be sample names. And the order of the sample names MUST MATCH the order in “filePath.txt”. The other columns can be any information, usually those ones used to build GLM model. A file header is optional, but strongly recommended. The file structure looks like:
 ````
 SampleNames	Condition  
 Sample1	WT  
@@ -243,7 +243,7 @@ Sample4	KO
 
 NOTE: The following process will pair the lines in the above two files. So please make sure each line in the second file describes the same line in the first file.
 
-After generating these two files, using “filePaths.txt” and “experiment.txt” as an example, we can passing IRFinder result to DESeq2 in R interface:
+After generating these two files, using `filePaths.txt` and `experiment.txt` as an example, we can passing IRFinder result to DESeq2 in R interface:
 
 ````
 library(DESeq2)
