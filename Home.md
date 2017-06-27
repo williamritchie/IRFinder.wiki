@@ -250,7 +250,7 @@ library(DESeq2)
 source("/SOME_PATH/IRFinder/bin/DESeq2Constructor.R")  #Load IRFinder-related function
 
 results=read.table("filePaths.txt")
-paths=results$V1                                #file names must be saved in a vector
+paths=as.vector(results$V1)                            #file names must be saved in a vector
 experiment=read.table("experiment.txt",header=T)
 
 metaList=DESeqDataSetFromIRFinder(filePaths=paths, designMatrix=experiment, designFormula=~1)
