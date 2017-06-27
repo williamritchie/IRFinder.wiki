@@ -256,8 +256,8 @@ experiment=read.table("experiment.txt",header=T)
 metaList=DESeqDataSetFromIRFinder(filePaths=paths, designMatrix=experiment, designFormula=~1)
 # The above line generate a meta list contains three slots
 # First slot is a DESeq2 Object that can be directly pass to DESeq2 analysis. 
-# Please be aware that normalization factors have already been estimated. 
-# Re-estimation of normalization factors is NOT recommended, except for experienced user.
+# Please be aware that size factors have been set to 1 for all samples. Re-estimation of size factors is NOT recommended and is going to bias the result.
+# This is because we measure IR as a ratio where size factor is the same for denominator (total splicing) and numerator (intron depth) and has been consequently cancelled out.
 # Second slot is a matrix for trimmed mean of intron depth
 # Third slot  is a matrix for correct splicing depth flanking introns
 # We build a “null” regression model on the interception only. 
