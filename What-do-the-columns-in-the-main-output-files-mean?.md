@@ -57,12 +57,3 @@ IRratio = IntronDepth / (max(splices right , splices left) + IntronDepth)
 
 **21st: Warnings**  
 These warn the user of potential biases to the IR calculation. Low coverage, non uniform coverage of the intron...
-
-
-
-## Differential IR Analysis between Conditions  
-There are various ways to do downstream analysis. IRFinder provides several statistical methods to achieve differential IR comparisons between conditions. They are introduced below:  
- 
-### Differential IR analysis without replicates via Audic and Claverie test  
-Differential IR comparison between two samples/conditions without replicate can be done using the built-in script which applies Audic and Claverie test ([paper](https://www.ncbi.nlm.nih.gov/pubmed/9331369?dopt=Abstract)).  
-`$ bin/analysisWithNoReplicates.pl -A KO/IRFinder-IR-dir.txt -B WT/IRFinder-IR-dir.txt > KO-vs-WT.txt`
