@@ -63,5 +63,5 @@ metaList=DESeqDataSetFromIRFinder(filePaths=paths, designMatrix=experiment, desi
 dds = metaList$DESeq2Object                       # Extract DESeq2 Object with normalization factors ready
 design(dds) = ~Condition + Condition:IRFinder     # Build a formula of GLM. 
 dds = DESeq(dds)                                  # estimate parameters and fit to model
-res.diff = results(dds, contrast=list("ConditionXDP.IRFinderIR","ConditionControl.IRFinderIR"))  #Differential IR analysis for all introns
+res.diff = results(dds, contrast=list("ConditionXDP.IRFinderIR","ConditionControl.IRFinderIR"))     #Differential IR analysis for all introns
 ````
