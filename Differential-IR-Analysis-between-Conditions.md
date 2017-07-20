@@ -1,11 +1,11 @@
 There are various ways to do downstream analysis. IRFinder provides several statistical methods to achieve differential IR comparisons between conditions. They are introduced below:  
 
-### Differential IR analysis without replicates via Audic and Claverie test  
+### No replicates via Audic and Claverie test  
 Differential IR comparison between two samples/conditions without replicate can be done using the built-in script which applies Audic and Claverie test ([paper](https://www.ncbi.nlm.nih.gov/pubmed/9331369?dopt=Abstract)).  
 `$ bin/analysisWithNoReplicates.pl -A KO/IRFinder-IR-dir.txt -B WT/IRFinder-IR-dir.txt > KO-vs-WT.txt`
   
 
-### Differential IR analysis with small replicates (no more than 3) via Audic and Claverie test  
+### Small replicate size (no more than 3) via Audic and Claverie test  
 Similarly, another built-in script can take a small amount of replicates into account when applying Audic and Claverie test. Before calling the test, we need to pooled all replicates of the same condition together and measure that pooled IR. 
 `Unsorted.bam` files can be found in the IRFinder output folder of each sample/replicate.  
 `$ bin/IRFinder -m BAM  -r IRFINDER_REFERENCE -d pooled_WT <(samtools cat WT_replicate1/Unsorted.bam WT_replicate2/Unsorted.bam)`  
@@ -14,7 +14,10 @@ Similarly, another built-in script can take a small amount of replicates into ac
 After measure the pooled IR of each condition, we can call the comparison script:  
 `$ bin/analysisWithLowReplicates.pl -A pooled_KO/IRFinder-IR-dir.txt KO_replicate1/IRFinder-IR-dir.txt KO_replicate2/IRFinder-IR-dir.txt -B pooled_WT/IRFinder-IR-dir.txt WT_replicate1/IRFinder-IR-dir.txt WT_replicate2/IRFinder-IR-dir.txt > KO-vs-WT.txt` 
 
-### Differential IR analysis with replicates via GLM-based method  
+### Large replicate size via _t_ test  
+When replicate size in each condition is large enough, the IR ratio (log transformed) distribution in each condition follows an approximate normal distribution. In that case, _t_ test can be applied to compare the difference of log-transformed IR ratio between two conditions.    
+
+### GLM-based modeling with replicates   
 Another way to investigate differential IR between two conditions with replicates can be achieved through fitting a model of generalize linear (GLM) regression. In this way, biological replicates of each condition are REQUIRED. IRFinder carries out GLM-based analysis by passing the result to DESeq2.
 
 Before passing the result, we need to create TWO files: 
@@ -62,6 +65,3 @@ design(dds) = ~Condition             # Build a formula of GLM. Can also be given
 dds = DESeq(dds)                     # estimate parameters and fit to model
 result(dds)                          # read DESeq2 manual for more details
 ````
-
-### Differential IR analysis with large replicates via _t_ test  
-When replicate size in each condition is large enough, the IR ratio (log transformed) distribution in each condition follows an approximate normal distribution. In that case, _t_ test can be applied to compare the difference of log-transformed IR ratio between two conditions.
