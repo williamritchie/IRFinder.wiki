@@ -46,9 +46,9 @@ After generating these two files, using `filePaths.txt` and `experiment.txt` as 
 library(DESeq2)
 source("/SOME_PATH/IRFinder/bin/DESeq2Constructor.R")  #Load IRFinder-related function
 
-results=read.table("filePaths.txt")
-paths=as.vector(results$V1)                            #file names must be saved in a vector
-experiment=read.table("experiment.txt",header=T)
+results = read.table("filePaths.txt")
+paths = as.vector(results$V1)                            #file names must be saved in a vector
+experiment = read.table("experiment.txt",header=T)
 
 metaList=DESeqDataSetFromIRFinder(filePaths=paths, designMatrix=experiment, designFormula=~1)
 # The above line generate a meta list contains three slots
@@ -63,5 +63,5 @@ metaList=DESeqDataSetFromIRFinder(filePaths=paths, designMatrix=experiment, desi
 dds = metaList$DESeq2Object                       # Extract DESeq2 Object with normalization factors ready
 design(dds) = ~Condition + Condition:IRFinder     # Build a formula of GLM. 
 dds = DESeq(dds)                                  # estimate parameters and fit to model
-res.diff <- results(dds, contrast=list("ConditionXDP.IRFinderIR","ConditionControl.IRFinderIR"))                                       # read DESeq2 manual and [here](http://rpubs.com/mikelove/ase) for more details
+res.diff = results(dds, contrast=list("ConditionXDP.IRFinderIR","ConditionControl.IRFinderIR"))  #Differential IR analysis for all introns
 ````
