@@ -1,5 +1,3 @@
-### What do the columns in the main output files mean?
-
 The most important columns are the IRratio that measures the ratio of transcripts with retained introns and Warnings. Content of each column is listed below:   
 
 **1st: Chromosome**  
