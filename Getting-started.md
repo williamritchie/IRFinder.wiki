@@ -1,6 +1,3 @@
-### Getting started
-
-
 Additional software required:  
 * STAR for aligning RNA-Seq reads to the genome. Version 2.4.0h or higher.  
 * Bedtools for the initial reference build ([bedtools manual](http://bedtools.readthedocs.org/en/latest/)).  
