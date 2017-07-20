@@ -74,7 +74,7 @@ DataFrame with 8 rows and 3 columns
 7   Sample3               KO          Splice
 8   Sample4               KO          Splice
 
-# Please note that sample sized has been doubled and one additional column "IRFinder" has been added.
+# Please note that sample size has been doubled and one additional column "IRFinder" has been added.
 # This is because IRFinder considers each sample has two sets of counts: one for reads inside intronic region and one for the sum of reads in the intronic region and reads at splice site, indicating by "IR" and "Splice" respectively.
 # "IRFinder" is considered as an additional variable in the GLM model.
 # Please also be aware that size factors have been set to 1 for all samples. Re-estimation of size factors is NOT recommended and is going to bias the result.
