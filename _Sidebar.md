@@ -6,7 +6,7 @@
     * [No replicates](https://github.com/williamritchie/IRFinder/wiki/Differential-IR-Analysis-between-Conditions#differential-ir-analysis-without-replicates-via-audic-and-claverie-test)  
     * [Small replicates via Audic and Claverie test](https://github.com/williamritchie/IRFinder/wiki/Differential-IR-Analysis-between-Conditions#differential-ir-analysis-with-small-replicates-no-more-than-3-via-audic-and-claverie-test)  
     * [Many replicates via t test](https://github.com/williamritchie/IRFinder/wiki/Differential-IR-Analysis-between-Conditions#differential-ir-analysis-with-large-replicates-via-t-test)
-    * [GLM-based modelling with replicates](https://github.com/williamritchie/IRFinder/wiki/Differential-IR-Analysis-between-Conditions#differential-ir-analysis-with-replicates-via-glm-based-method)  
+    * [GLM-based modeling with replicates](https://github.com/williamritchie/IRFinder/wiki/Differential-IR-Analysis-between-Conditions#differential-ir-analysis-with-replicates-via-glm-based-method)  
     
 
 
