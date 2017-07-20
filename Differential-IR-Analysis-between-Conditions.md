@@ -60,8 +60,8 @@ metaList=DESeqDataSetFromIRFinder(filePaths=paths, designMatrix=experiment, desi
 # We build a “null” regression model on the interception only. 
 # A “real” model can be assigned either here directly, or in the downstream step. See below
 
-dds = metaList$DESeq2Object          # Extract DESeq2 Object with normalization factors ready
-design(dds) = ~Condition             # Build a formula of GLM. Can also be given when building the meta list
-dds = DESeq(dds)                     # estimate parameters and fit to model
-result(dds)                          # read DESeq2 manual for more details
+dds = metaList$DESeq2Object                       # Extract DESeq2 Object with normalization factors ready
+design(dds) = ~Condition + Condition:IRFinder     # Build a formula of GLM. 
+dds = DESeq(dds)                                  # estimate parameters and fit to model
+res.diff <- results(dds, contrast=list("ConditionXDP.IRFinderIR","ConditionControl.IRFinderIR"))                                       # read DESeq2 manual and [here](http://rpubs.com/mikelove/ase) for more details
 ````
