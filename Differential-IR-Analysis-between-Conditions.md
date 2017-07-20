@@ -96,8 +96,7 @@ testIR.WT = results(dds, name = "ConditionWT.IRFinderIR")
 IRratio.WT = 2^testIR.WT$log2FoldChange    
 
 testIR.KO = results(dds, name = "ConditionKO.IRFinderIR")
-IRratio.KO = 2^testIR.KO$log2FoldChange    
-#Similarly, we can get IR ratio in the KO samples
+IRratio.KO = 2^testIR.KO$log2FoldChange                         # Similarly, we can get IR ratio in the KO samples
 
 res.diff = results(dds, contrast=list("ConditionXDP.IRFinderIR","ConditionControl.IRFinderIR"))     
 # This actually returns the Wald test result of each intron for differential IR analysis.
