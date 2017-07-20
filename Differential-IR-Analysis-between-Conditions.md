@@ -47,21 +47,60 @@ library(DESeq2)
 source("/SOME_PATH/IRFinder/bin/DESeq2Constructor.R")  #Load IRFinder-related function
 
 results = read.table("filePaths.txt")
-paths = as.vector(results$V1)                            #file names must be saved in a vector
+paths = as.vector(results$V1)                                            # File names must be saved in a vector
 experiment = read.table("experiment.txt",header=T)
+experiment$Condition=factor(experiment$Condition,levels=c("WT","KO"))    # Set WT as the baseline in the analysis
 
 metaList=DESeqDataSetFromIRFinder(filePaths=paths, designMatrix=experiment, designFormula=~1)
 # The above line generate a meta list contains three slots
-# First slot is a DESeq2 Object that can be directly pass to DESeq2 analysis. 
-# Please be aware that size factors have been set to 1 for all samples. Re-estimation of size factors is NOT recommended and is going to bias the result.
-# This is because we measure IR as a ratio where size factor is the same for denominator (total splicing) and numerator (intron depth) and has been consequently cancelled out.
+# First slot is a DESeq2 Object that can be directly pass to DESeq2 analysis.  
 # Second slot is a matrix for trimmed mean of intron depth
 # Third slot  is a matrix for correct splicing depth flanking introns
 # We build a “null” regression model on the interception only. 
 # A “real” model can be assigned either here directly, or in the downstream step. See below
 
 dds = metaList$DESeq2Object                       # Extract DESeq2 Object with normalization factors ready
-design(dds) = ~Condition + Condition:IRFinder     # Build a formula of GLM. 
-dds = DESeq(dds)                                  # estimate parameters and fit to model
-res.diff = results(dds, contrast=list("ConditionXDP.IRFinderIR","ConditionControl.IRFinderIR"))     #Differential IR analysis for all introns
+colData(dds)                                      # Check design of matrix
+
+DataFrame with 8 rows and 3 columns
+    SampleNames    Condition    IRFinder
+    <factor>        <factor>    <factor>
+1   Sample1               WT          IR
+2   Sample2               WT          IR
+3   Sample3               KO          IR
+4   Sample4               KO          IR
+5   Sample1               WT          Splice
+6   Sample2               WT          Splice
+7   Sample3               KO          Splice
+8   Sample4               KO          Splice
+
+# Please note that sample sized has been doubled and one additional column "IRFinder" has been added.
+# This is because IRFinder considers each sample has two sets of counts: one for reads inside intronic region and one for the sum of reads in the intronic region and reads at splice site, indicating by "IR" and "Splice" respectively.
+# "IRFinder" is considered as an additional variable in the GLM model.
+# Please also be aware that size factors have been set to 1 for all samples. Re-estimation of size factors is NOT recommended and is going to bias the result.
+# More details at the end of the instruction.
+
+design(dds) = ~Condition + Condition:IRFinder     # Build a formula of GLM. Read below for more details. 
+dds = DESeq(dds)                                  # Estimate parameters and fit to model
+resultsNames(dds)                                 # Check the actual variable name assigned by DESeq2
+
+[1] "Intercept"                   "Condition_KO_vs_WT"   
+[3] "ConditionWT.IRFinderIR" "ConditionKO.IRFinderIR" 
+
+testIR.WT = results(dds, name = "ConditionWT.IRFinderIR")
+# This tests if the number of IR reads are significantly different from the sum of normal spliced reads and intronic reads, in the WT samples.
+# We might only be interested in the "log2FoldChange" column, instead of the significance.
+# This is because "log2FoldChange" represents log2(number of intronic reads/the sum of normal spliced reads and intronic reads).
+# It actually equals log2(IR ratio) in the WT samples.
+# So the IR ratio for each intron in WT samples can be easily extracted by the following line
+IRratio.WT = 2^testIR.WT$log2FoldChange    
+
+testIR.KO = results(dds, name = "ConditionKO.IRFinderIR")
+IRratio.KO = 2^testIR.KO$log2FoldChange    
+#Similarly, we can get IR ratio in the KO samples
+
+res.diff = results(dds, contrast=list("ConditionXDP.IRFinderIR","ConditionControl.IRFinderIR"))     
+# This actually returns the Wald test result of each intron for differential IR analysis.
+# This is because it is testing for if the two log2-transformed fold changes are different from each other of not.
+# It equals to test if the log2(IRratio.WT) is the same as log2(IRratio.KO), which actually compares the IR ratio in two conditions.
 ````
