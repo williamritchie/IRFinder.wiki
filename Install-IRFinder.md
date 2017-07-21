@@ -30,4 +30,6 @@ $chmod -R a+x IRFinder-VERSION/bin
 ````
 
 5. Run IRFinder with no parameters to read the available options:  
-`$ bin/IRFinder`
+```
+$ bin/IRFinder
+```
