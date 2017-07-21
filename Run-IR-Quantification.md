@@ -1,8 +1,9 @@
 Either FASTQ files or BAM files can be used by IRFinder to quantify IR.
 
 ### FASTQ Mode  
-`$ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \`  
-    `SRR900288_1.fastq SRR900288_2.fastq`  
+```
+$ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder SRR900288_1.fastq SRR900288_2.fastq
+```  
 
 In case you want to use IRFinder to carry out the adaptor trimming and alignment, we recommend unzipping `.fastq.gz` files first.    
 An example for aligning paired-end RNA-seq with adaptor trimming:
