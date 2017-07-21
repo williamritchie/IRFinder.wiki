@@ -18,6 +18,8 @@ $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder -a AGATCGGAAG S
 
 
 ### BAM Mode
-`bin/IRFinder -m BAM -r REF/Human-hg19-release75 -d SRR900288_irfinder Human_hg19_release75/Aligned.out.bam `
+```
+bin/IRFinder -m BAM -r REF/Human-hg19-release75 -d SRR900288_irfinder Human_hg19_release75/Aligned.out.bam
+```
 
 The above results will be saved in the new folder `SRR900288_irfinder`, indicating by `-d` option.
