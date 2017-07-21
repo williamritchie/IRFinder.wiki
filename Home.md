@@ -1,9 +1,10 @@
 # IRFinder
 
-## Intro to IRFinder
+## Introduction to IRFinder
+IRFinder, developed at the University of Sydney, Harvard Medical School and CNRS, implements an end-to-end analysis of intron retention (IR) from mRNA sequencing data in multiple species. It includes alignment via the STAR algorithm, quality controls on the sample analyzed, IR detection, and quantification and statistics for comparing IR levels between multiple samples. On pre-aligned sequencing data, IRFinder can run on a desktop computer with less than 2 GB of memory and takes approximately 10 minutes to detect IR events. Because we use STAR to align reads, our end-to-end analysis with raw reads requires at least 48 GB of memory and depends mainly on STAR runtime. IRFinder was capable of estimating IR events with low coverage or low mappability as confirmed by RT-qPCR.
 
-
-
+## Intron Retention Database: IRBase
+A database of IR in over 2000 human samples is built by IRFinder and is available at [IRBase](http://mimirna.centenary.org.au/irfinder/database/)
 
 ## Contact Us
 Please feel free to ask for technical assistance, to discuss the meaning of results, or to offer suggestions for improvement.    The IRFinder tool is intended to accurately identify differential intron-retention in both small experiments and in large data processing settings. While the initial reference build may take towards 2 hours on a typical Linux server, subsequent processing of fastq files is very fast.    
