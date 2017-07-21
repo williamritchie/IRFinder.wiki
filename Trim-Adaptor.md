@@ -1,8 +1,10 @@
+Trim adaptor is optional. If you're going to directly apply IRFinder on FASTQ files, IRFinder will automatically trim Illumina universal adaptors as a default mode. In the case that users want to figure out what adaptor was used during library preparation or users want to trim specific adaptors other than the universal ones, the following approach can be used:
+
 You may wish to download some sample RNA-Seq files from a public database. eg:  
 `$ wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR900/SRR900288/SRR900288_1.fastq.gz`  
 `$ wget ftp://ftp.sra.ebi.ac.uk/vol1/fastq/SRR900/SRR900288/SRR900288_2.fastq.gz`
 
-Try the adaptor auto detection:  
+### Adaptor Auto Detection:  
 `$ bin/AdaptorDetect.pl SRR900288_1.fastq.gz SRR900288_2.fastq.gz`  
 In this case it should indicate successful detection of Illumina standard adaptors: AGATCGGAAG, AGATCGGAAG.
 
