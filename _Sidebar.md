@@ -4,8 +4,8 @@
     * [Build IRFinder reference](https://github.com/williamritchie/IRFinder/wiki/Build-IRFinder-Reference)
     * [Trim adaptor (optional)](https://github.com/williamritchie/IRFinder/wiki/Adaptor-Trimming)
     * [Run IRFinder for IR quantification](https://github.com/williamritchie/IRFinder/wiki/Run-IRFinder-for-IR-Quantification)
-    * [Output folder](https://github.com/williamritchie/IRFinder/wiki/About-output-folder)  
-    * [Main output file](https://github.com/williamritchie/IRFinder/wiki/What-do-the-columns-in-the-main-output-files-mean%3F#what-do-the-columns-in-the-main-output-files-mean)  
+    * [Output folder](https://github.com/williamritchie/IRFinder/wiki/Output-folder)  
+    * [Main output file](https://github.com/williamritchie/IRFinder/wiki/Main-output-file)  
 * Differential IR Analysis:  
     * [No replicates](https://github.com/williamritchie/IRFinder/wiki/Differential-IR-Analysis-between-Conditions#no-replicates-via-audic-and-claverie-test)  
     * [Small replicates via Audic and Claverie test](https://github.com/williamritchie/IRFinder/wiki/Differential-IR-Analysis-between-Conditions#small-replicate-size-no-more-than-3-via-audic-and-claverie-test)  
