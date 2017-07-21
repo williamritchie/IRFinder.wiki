@@ -1,7 +1,7 @@
 * [IRFinder Wiki Home](https://github.com/williamritchie/IRFinder/wiki)   
 * [Install IRFinder](https://github.com/williamritchie/IRFinder/wiki/Install-IRFinder) 
 * Quantification of IR:
-    * [Build IRFinder feference](https://github.com/williamritchie/IRFinder/wiki/Build-IRFinder-Reference)
+    * [Build IRFinder reference](https://github.com/williamritchie/IRFinder/wiki/Build-IRFinder-Reference)
     * [Trim adaptor (optional)](https://github.com/williamritchie/IRFinder/wiki/Adaptor-Trimming)
     * [Run IRFinder for IR quantification](https://github.com/williamritchie/IRFinder/wiki/Run-IRFinder-for-IR-Quantification)
     * [What are the files in the output folder?](https://github.com/williamritchie/IRFinder/wiki/What-are-the-files-in-the-output-folder%3F#what-are-the-files-in-the-output-folder)  
