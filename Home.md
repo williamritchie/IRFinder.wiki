@@ -1,13 +1,8 @@
 # IRFinder
 
-## Detecting intron retention from RNA-Seq experiments
+## Intro to IRFinder
 
-### Examples
 
-Example commands and output are provided as a template for a common use case and to assist in understanding IRFinder results.
-
-* [Example 1](http://mimirna.centenary.org.au/irfinder/example1.html): a knock-down experiment with a small number of replicates. IRFinder identifies differential intron retention.
-* [Example 2](http://mimirna.centenary.org.au/irfinder/example2.html): a file incorrectly labelled as RNA-Seq. IRFinder identifies this and warns the user.
 
 
 ## Contact Us
