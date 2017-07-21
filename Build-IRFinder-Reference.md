@@ -2,11 +2,13 @@ Before running IR analysis, a IRFinder reference is required. It can be build in
 
 * **Build a reference from Ensembl FTP site**  
 e.g.: for Human GRCh37 (hg19): [For other species and genomes click [here](http://mimirna.centenary.org.au/irfinder/genomes.html)]  
-`$ bin/IRFinder -m BuildRef -r REF/Human-hg19-release75 \`  
-    `-e REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz \`  
-    `-b REF/extra-input-files/Human_hg19_wgEncodeDacMapabilityConsensusExcludable.bed.gz \`  
-    `-R REF/extra-input-files/Human_hg19_nonPolyA_ROI.bed \`  
-    `ftp://ftp.ensembl.org/pub/release-75/gtf/homo_sapiens/Homo_sapiens.GRCh37.75.gtf.gz`  
+```
+$ bin/IRFinder -m BuildRef -r REF/Human-hg19-release75 \      
+    -e REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz \      
+    -b REF/extra-input-files/Human_hg19_wgEncodeDacMapabilityConsensusExcludable.bed.gz \      
+    -R REF/extra-input-files/Human_hg19_nonPolyA_ROI.bed \      
+    ftp://ftp.ensembl.org/pub/release-75/gtf/homo_sapiens/Homo_sapiens.GRCh37.75.gtf.gz
+``` 
 This will build a reference for IRFinder in REF/Human-hg19-release75, based on GRCh37 (hg19) and the Ensembl release 75 gene annotations. 
 
 ````
