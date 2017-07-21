@@ -1,4 +1,6 @@
-Similar to test without replicate, another built-in script can take a small amount of replicates (**no more than 3**) into account when applying Audic and Claverie test ([paper](https://www.ncbi.nlm.nih.gov/pubmed/9331369?dopt=Abstract)). Before calling the test, we need to pooled all replicates of the same condition together and measure that pooled IR. 
+Similar to test without replicate, another built-in script can take a small amount of replicates (**no more than 3**) into account when applying Audic and Claverie test ([paper](https://www.ncbi.nlm.nih.gov/pubmed/9331369?dopt=Abstract)).   
+ 
+Before calling the test, we need to pooled all replicates of the same condition together and measure that pooled IR. 
 `Unsorted.bam` files can be found in the IRFinder output folder of each sample/replicate.  
 ```
 $ bin/IRFinder -m BAM  -r IRFINDER_REFERENCE -d pooled_WT \    
