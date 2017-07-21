@@ -1,6 +1,6 @@
 Either FASTQ files or BAM files can be used by IRFinder to quantify IR.
 
-### FASTQ Mode  
+### FASTQ Mode (default) 
 ```
 $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \    
   SRR900288_1.fastq SRR900288_2.fastq
