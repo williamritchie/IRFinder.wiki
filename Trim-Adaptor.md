@@ -19,5 +19,7 @@ Standard Illumina TruSeq Adaptor 1 and 2 detected: AGATCGGAAG, AGATCGGAAG
 Adaptor sequences can be trimmed before FASTQ files are sent to IRFinder. Alternatively, adaptor sequences can be used as a parameter if raw FASTQ files are sent to IRFinder (see next page). IRFinder also comes with a built-in script to trim adaptors. An example to trim the adaptors detected above is shown here:
 
 ```
-$ bin/util/trim SRR900288_1.fastq SRR900288_2.fastq trimmed_SRR900288_1.fastq trimmed_SRR900288_2.fastq AGATCGGAAG AGATCGGAAG
+$ bin/util/trim SRR900288_1.fastq SRR900288_2.fastq \    
+  trimmed_SRR900288_1.fastq trimmed_SRR900288_2.fastq \    
+  AGATCGGAAG AGATCGGAAG
 ```
