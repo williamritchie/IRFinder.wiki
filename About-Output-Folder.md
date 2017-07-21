@@ -1,3 +1,7 @@
+IRFinder reports both STAR alignment results and IRFinder-specific results.
+
+### IRFinder Specific Result Files
+
 * `WARNINGS`  
 this contains a list of any issues found with your input file: eg - suspected library preparation problems, or if it appears the data was not RNA-Seq at all. While not all issues can be detected, a variety of auto-detections help catch problems early.
 * `IRFinder-IR-nondir.txt`  
