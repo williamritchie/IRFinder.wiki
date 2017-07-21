@@ -16,8 +16,7 @@ STAR_2.4.0h1
 3. Check bedtools is installed:  
 ````
 $ bedtools --version 
-bedtools v2.20.1 
-# the version of bedtools is not important.
+bedtools v2.2.0
 ````
 
 4. Download and initiate IRFinder  
