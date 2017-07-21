@@ -11,6 +11,7 @@
     * [Small replicates via Audic and Claverie test](https://github.com/williamritchie/IRFinder/wiki/Small-Amounts-of-Replicates-via-Audic-and-Claverie-Test)  
     * [Many replicates via t test](https://github.com/williamritchie/IRFinder/wiki/Large-Amounts-of-Replicates-via-t-Test)
     * [GLM-based modeling with replicates](https://github.com/williamritchie/IRFinder/wiki/Generalized-Linear-Model-with-Replicates)  
+* [IR Database: IRBase](http://mimirna.centenary.org.au/irfinder/database/) 
     
 
 
