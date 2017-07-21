@@ -11,5 +11,5 @@ IRFinder can be reference as:
 Middleton R, Gao D, Thomas A, Singh B, Au A, Wong JJ, Bomane A, Cosson B, Eyras E, Rasko JE, Ritchie W. [Genome Biol. 2017 Mar 15;18(1):51](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-017-1184-4). doi: 10.1186/s13059-017-1184-4. [PubMed PMID: 28298237](https://www-ncbi-nlm-nih-gov.ezp-prod1.hul.harvard.edu/pubmed/28298237).
 
 ## Contact Us
-Please join [discussion on GitHub](https://github.com/williamritchie/IRFinder/issues) to ask for technical assistance, to explore the meaning of results, or to offer suggestions for improvement.   
+Please join the [discussion on GitHub](https://github.com/williamritchie/IRFinder/issues) to ask for technical assistance, to explore the meaning of results, or to offer suggestions for improvement.   
 Direct emails can be sent to _Dadi_ _Gao_ at: dgao2@mgh.harvard.edu    
