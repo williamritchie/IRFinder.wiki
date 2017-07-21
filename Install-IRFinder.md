@@ -33,7 +33,7 @@ $chmod -R a+x IRFinder-VERSION/bin
 $ bin/IRFinder
 ```
 
-### Quick Guides for the Impatients
+### Quick Examples for the Impatients
 
 Example commands and output are provided as a template for a common use case and to assist in understanding IRFinder results.
 
