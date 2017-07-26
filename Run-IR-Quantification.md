@@ -23,7 +23,7 @@ $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \
 
 
 ### BAM Mode
-**WARNING:** the BAM file input under BAM mode must be **UNSORTED**.
+**WARNING:** input under BAM mode must be an **UNSORTED** BAM file.
 
 ```
 $ bin/IRFinder -m BAM -r REF/Human-hg19-release75 -d SRR900288_irfinder \    
