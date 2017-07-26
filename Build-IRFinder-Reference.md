@@ -1,4 +1,11 @@
-Before running IR analysis, a IRFinder reference is required. It can be build in either of the following ways:  
+Before running IR analysis, a IRFinder reference is required. 
+
+This details of the process is described as following:    
+All potential introns are extracted from the GTF, being the region between two exons in any transcript. Regions covered by a gtf feature within each intron are then excluded as they are likely to confound accurate measurement of true intron level. 
+For directional sequencing, only features on the same strand as the intron are excluded. For non-directional sequencing, exclusions are omnidirectional.    
+Regions of poor unique mappability are determined by mapping synthetic reads to the genome. Synthetic reads are 70bp single end, stepped at 10bp across the entire reference genome. Reads uniquely mapping to the correct location are tallied. Any 70bp stretch without at least 5 unique reads is considered poorly mappable and excluded from the measurable intron area regardless of strand/direction.
+
+Building IRFinder reference can be done in either of the following ways:  
 
 * **Build a reference from Ensembl FTP site**  
 e.g.: for Human GRCh37 (hg19): [For other species and genomes click [here](http://mimirna.centenary.org.au/irfinder/genomes.html)]  
@@ -9,13 +16,7 @@ $ bin/IRFinder -m BuildRef -r REF/Human-hg19-release75 \
     -R REF/extra-input-files/Human_hg19_nonPolyA_ROI.bed \      
     ftp://ftp.ensembl.org/pub/release-75/gtf/homo_sapiens/Homo_sapiens.GRCh37.75.gtf.gz
 ``` 
-This will build a reference for IRFinder in REF/Human-hg19-release75, based on GRCh37 (hg19) and the Ensembl release 75 gene annotations. 
-
-**TIPS:** All potential introns are extracted from the GTF, being the region between two exons in any transcript. 
-Regions covered by a gtf feature within each intron are then excluded as they are likely to confound accurate measurement of true intron level.  
-For directional sequencing, only features on the same strand as the intron are excluded. For non-directional sequencing, exclusions are omnidirectional.    
-Regions of poor unique mappability are determined by mapping synthetic reads to the genome. Synthetic reads are 70bp single end, stepped at 10bp across the entire reference genome. Reads uniquely mapping to the correct location are tallied. Any 70bp stretch without at least 5 unique reads is considered poorly mappable and excluded from the measurable intron area regardless of strand/direction.
-
+This will build a reference for IRFinder in REF/Human-hg19-release75, based on GRCh37 (hg19) and the Ensembl release 75 gene annotations.   
 
 * **Build a reference from local files**  
 Otherwise, one can build reference from local files if the genome fasta file and transcriptome gtf file have already been downloaded and unzipped:
