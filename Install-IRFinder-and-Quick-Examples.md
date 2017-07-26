@@ -5,13 +5,12 @@
 
 1. Log in to a suitable bioinformatics server or cluster. On non-aligned data, the minimum RAM is 48GB for the human genome. IRFinder is optimised for great speed on server grade machines. Use of IRFinder on low memory machines is possible if analysing a BAM rather than FastQ files (IRFinder -m BAM). Please note in this BAM mode, an IRFinder reference is required as well.
 
-2. Check you have a suitable version of STAR installed:  
+2. Check you have a suitable version of STAR installed:   
 ````
 $ STAR --version  
 STAR_2.4.0h1 
-
-***WARNING*** STAR_2.4.0h or higher is required. The error "EXITING because of fatal input ERROR..." indicates STAR is installed, but the version you are running is too old.
 ````  
+**WARNING:** STAR_2.4.0h or higher is required. The error "EXITING because of fatal input ERROR..." indicates STAR is installed, but the version you are running is too old.
 
 3. Check bedtools is installed:  
 ````
@@ -25,7 +24,7 @@ $wget https://github.com/williamritchie/IRFinder/archive/VERSION.tar.gz
 $tar -zxvf VERSION.tar.gz
 $chmod -R a+x IRFinder-VERSION/bin
 ````
-***WARNING*** make sure everything under IRFinder folder `bin` and `bin/util` is executable.   
+**WARNING:** make sure everything under IRFinder folder `bin` and `bin/util` is executable.   
 
 5. Run IRFinder with no parameters to read the available options:  
 ```
