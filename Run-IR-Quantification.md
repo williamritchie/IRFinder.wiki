@@ -23,9 +23,11 @@ $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \
 
 
 ### BAM Mode
+**WARNING:** the BAM file input in BAM mode must be **UNSORTED**.
+
 ```
 $ bin/IRFinder -m BAM -r REF/Human-hg19-release75 -d SRR900288_irfinder \    
-  Aligned.out.bam
+  Unsorted.bam
 ```
 
 The above results will be saved in the new folder `SRR900288_irfinder`, indicating by `-d` option.
