@@ -24,9 +24,8 @@ bedtools v2.2.0
 $wget https://github.com/williamritchie/IRFinder/archive/VERSION.tar.gz
 $tar -zxvf VERSION.tar.gz
 $chmod -R a+x IRFinder-VERSION/bin
-
-***WARNING*** make sure everything under IRFinder folder `bin` and `bin/util` is executable.   
 ````
+***WARNING*** make sure everything under IRFinder folder `bin` and `bin/util` is executable.   
 
 5. Run IRFinder with no parameters to read the available options:  
 ```
