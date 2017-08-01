@@ -17,7 +17,7 @@ $ bin/IRFinder -m BuildRef -r REF/Human-hg19-release75 \
 This will build a reference for IRFinder in REF/Human-hg19-release75, based on GRCh37 (hg19) and the Ensembl release 75 gene annotations.   
 
 * **Build a reference from local files**  
-Otherwise, one can build reference from local files if the genome fasta file and transcriptome gtf file have already been downloaded and unzipped:
+Otherwise, one can build reference from local files if the genome FASTA file and transcriptome GTF file have already been downloaded and unzipped:
 e.g.: for `downloads/Homo_sapiens.GRCh37.75.fasta` and `downloads/Homo_sapiens.GRCh37.75.gtf`
 ````
 $ mkdir REF/Human-hg19-release75                                                         #This must be a new/clean folder
@@ -28,4 +28,4 @@ $ bin/IRFinder -m BuildRefProcess -r REF/Human-hg19-release75 -e ... -b ... -R .
 ````
 
 **WARNING: For genomes with too many contigs/scaffolds**    
-IRFinder reference preparation for (incomplete) genomes with a lot of contigs/scaffolds might fail due to the memory usage issue. Suggestion here is to trim the genome fasta file according to the GTF file annotation. That is, to only keep those contigs/scaffolds which are recorded in the GTF file. This is because IRFinder detects IR in the annotated introns only. Contigs/scaffolds without GTF records contain no information for IRFinder. 
+IRFinder reference preparation for (incomplete) genomes with a lot of contigs/scaffolds might fail due to the memory usage issue. Suggestion here is to trim the genome FASTA file according to the GTF file annotation. That is, to only keep those contigs/scaffolds which are recorded in the GTF file. This is because IRFinder detects IR in the annotated introns only. Contigs/scaffolds without GTF records contain no information for IRFinder. 
