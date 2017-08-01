@@ -27,5 +27,5 @@ $ ln -s /FULL_PATH/downloads/Homo_sapiens.GRCh37.75.fasta REF/Human-hg19-release
 $ bin/IRFinder -m BuildRefProcess -r REF/Human-hg19-release75 -e ... -b ... -R ...       #Build reference under BuildRefProcess mode
 ````
 
-**WARNING: Genomes with too many contigs/scaffolds**    
+**WARNING: For genomes with too many contigs/scaffolds**    
 IRFinder reference preparation for (incomplete) genomes with a lot of contigs/scaffolds can be problematic due to the memory issue. Suggestion here is to trim the genome fasta file according to the GTF file annotation. That is, to only keep those contigs/scaffolds which are recorded in the GTF file. This is because IRFinder detects IR in the annotated introns only. Contigs/scaffolds without GTF records contain no information for IRFinder. 
