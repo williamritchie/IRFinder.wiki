@@ -26,6 +26,8 @@ $ ln -s /FULL_PATH/downloads/Homo_sapiens.GRCh37.75.fasta REF/Human-hg19-release
 # Alternatively, copy the fasta and gtf file into the folder also works. Again, file names must be "genome.fa" and "transcripts.gtf".
 $ bin/IRFinder -m BuildRefProcess -r REF/Human-hg19-release75 -e ... -b ... -R ...       #Build reference under BuildRefProcess mode
 ````
+**WARNING: For non-Ensembl GTF annotation**    
+IRFinder requires attribution tags `transcript_biotype` and `gene_biotype` in the last column of GTF, with **exact word match**. In some GTF files, these two tags are named as `transcript_type` and `gene_type`, which leads to generate empty key files in the IRFinder reference folder. In this case, users MUST replace these tags with the IRFinder preference.
 
 **WARNING: For genomes with too many contigs/scaffolds**    
 IRFinder has been widely tested on common species in various research fields. However, reference preparation for (incomplete) genomes with a lot of contigs/scaffolds might fail due to the memory usage issue.    
