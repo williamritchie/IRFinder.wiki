@@ -55,7 +55,7 @@ DataFrame with 8 rows and 3 columns
 8   Sample4               KO          Splice
 
 # Please note that sample size has been doubled and one additional column "IRFinder" has been added.
-# This is because IRFinder considers each sample has two sets of counts: one for reads inside intronic region and one for the sum of reads in the intronic region and reads at splice site, indicating by "IR" and "Splice" respectively.
+# This is because IRFinder considers each sample has two sets of counts: one for reads inside intronic region and one for reads at splice site, indicating by "IR" and "Splice" respectively.
 # "IRFinder" is considered as an additional variable in the GLM model.
 # Please also be aware that size factors have been set to 1 for all samples. Re-estimation of size factors is NOT recommended and is going to bias the result.
 # More details at the end of the instruction.
@@ -67,19 +67,28 @@ resultsNames(dds)                                 # Check the actual variable na
 [1] "Intercept"                   "Condition_KO_vs_WT"   
 [3] "ConditionWT.IRFinderIR" "ConditionKO.IRFinderIR" 
 
-testIR.WT = results(dds, name = "ConditionWT.IRFinderIR")
-# This tests if the number of IR reads are significantly different from the sum of normal spliced reads and intronic reads, in the WT samples.
+res.WT = results(dds, name = "ConditionWT.IRFinderIR")
+# This tests if the number of IR reads are significantly different from normal spliced reads, in the WT samples.
 # We might only be interested in the "log2FoldChange" column, instead of the significance.
-# This is because "log2FoldChange" represents log2(number of intronic reads/the sum of normal spliced reads and intronic reads).
-# It actually equals log2(IR ratio) in the WT samples.
-# So the IR ratio for each intron in WT samples can be easily extracted by the following line
-IRratio.WT = 2^testIR.WT$log2FoldChange    
+# This is because "log2FoldChange" represents log2(number of intronic reads/number of normal spliced reads).
+# So we the value of (intronic reads/normal spliced reads) by
+    
+WT.IR_vs_Splice=2^res.WT$log2FoldChange
+    
+# As IR ratio is calculated as (intronic reads/(intronic reads+normal spliced reads))
+# We can easily convert the above value to IR ratio by
+    
+IRratio.WT = WT.IR_vs_Splice/(1+WT.IR_vs_Splice)
+    
+# Similarly, we can get IR ratio in the KO samples
+res.KO = results(dds, name = "ConditionKO.IRFinderIR")
+KO.IR_vs_Splice=2^res.KO$log2FoldChange
+IRratio.KO = KO.IR_vs_Splice/(1+KO.IR_vs_Splice)
 
-testIR.KO = results(dds, name = "ConditionKO.IRFinderIR")
-IRratio.KO = 2^testIR.KO$log2FoldChange            # Similarly, we can get IR ratio in the KO samples
-
-res.diff = results(dds, contrast=list("ConditionXDP.IRFinderIR","ConditionControl.IRFinderIR"))     
-# This actually returns the Wald test result of each intron for differential IR analysis.
-# This is because it is testing for if the two log2-transformed fold changes are different from each other of not.
-# It equals to test if the log2(IRratio.WT) is the same as log2(IRratio.KO), which actually compares the IR ratio in two conditions.
+#Finally we can compare if the IR ratio between WT and KO samples are different
+res.diff = results(dds, contrast=list("ConditionXDP.IRFinderIR","ConditionControl.IRFinderIR"))  
+    
+#We can plot the change of IR ratio with p values, here we want IR changes no less than 10% and with adjusted p values less than 0.05
+IR.change = IRratio.KO - IRratio.WT
+plot(IR.change,col=ifelse(res.diff$padj < 0.05 & abs(IR.change)>=0.1, "red", "black"))
 ````
