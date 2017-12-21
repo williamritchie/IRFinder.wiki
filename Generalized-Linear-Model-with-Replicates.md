@@ -85,10 +85,14 @@ res.KO = results(dds, name = "ConditionKO.IRFinderIR")
 KO.IR_vs_Splice=2^res.KO$log2FoldChange
 IRratio.KO = KO.IR_vs_Splice/(1+KO.IR_vs_Splice)
 
-#Finally we can test the significance of IR difference between WT and KO samples
+# Finally we can test the significance of IR difference between WT and KO samples
 res.diff = results(dds, contrast=list("ConditionXDP.IRFinderIR","ConditionControl.IRFinderIR"))  
     
-#We can plot the change of IR ratio with p values, here we want IR changes no less than 10% and with adjusted p values less than 0.05
+# We can plot the changes of IR ratio with p values
+# In this example we defined significant IR changes as
+# 1) IR changes no less than 10% (both direction) and 
+# 2) with adjusted p values less than 0.05
+
 IR.change = IRratio.KO - IRratio.WT
 plot(IR.change,col=ifelse(res.diff$padj < 0.05 & abs(IR.change)>=0.1, "red", "black"))
 ````
