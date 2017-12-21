@@ -85,7 +85,7 @@ res.KO = results(dds, name = "ConditionKO.IRFinderIR")
 KO.IR_vs_Splice=2^res.KO$log2FoldChange
 IRratio.KO = KO.IR_vs_Splice/(1+KO.IR_vs_Splice)
 
-# Finally we can test the significance of IR difference between WT and KO samples
+# Finally we can test the difference of (intronic reads/normal spliced reads) ratio between WT and KO
 res.diff = results(dds, contrast=list("ConditionXDP.IRFinderIR","ConditionControl.IRFinderIR"))  
     
 # We can plot the changes of IR ratio with p values
@@ -95,4 +95,10 @@ res.diff = results(dds, contrast=list("ConditionXDP.IRFinderIR","ConditionContro
 
 IR.change = IRratio.KO - IRratio.WT
 plot(IR.change,col=ifelse(res.diff$padj < 0.05 & abs(IR.change)>=0.1, "red", "black"))
+
+# PLEASE NOTE    
+# You might see dots at the same horizontal level (same IR change) either marked as significant (red) or not (black)
+# This is because the test applied above is testing on fold changes instead of absolute changes
+# For example, both changes from 0.01 to 0.11 and from 0.8 to 0.9 have absolute change of 0.1.
+# But the fold changes for them are 11 folds and 1.1 folds respectively 
 ````
