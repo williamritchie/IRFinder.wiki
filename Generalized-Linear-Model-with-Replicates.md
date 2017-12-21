@@ -100,5 +100,5 @@ plot(IR.change,col=ifelse(res.diff$padj < 0.05 & abs(IR.change)>=0.1, "red", "bl
 # You might see dots at the same horizontal level (same IR change) either marked as significant (red) or not (black)
 # This is because the test applied above is testing on fold changes instead of absolute changes
 # For example, both changes from 0.01 to 0.11 and from 0.8 to 0.9 have absolute changes of 0.1.
-# But the fold changes for them are 11 folds and 1.1 folds respectively 
+# But the fold changes for them are 11 folds and 1.1 folds respectively, and lead to different p values
 ````
