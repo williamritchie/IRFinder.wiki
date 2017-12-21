@@ -85,7 +85,7 @@ res.KO = results(dds, name = "ConditionKO.IRFinderIR")
 KO.IR_vs_Splice=2^res.KO$log2FoldChange
 IRratio.KO = KO.IR_vs_Splice/(1+KO.IR_vs_Splice)
 
-#Finally we can compare if the IR ratio between WT and KO samples are different
+#Finally we can test the significance of IR difference between WT and KO samples
 res.diff = results(dds, contrast=list("ConditionXDP.IRFinderIR","ConditionControl.IRFinderIR"))  
     
 #We can plot the change of IR ratio with p values, here we want IR changes no less than 10% and with adjusted p values less than 0.05
