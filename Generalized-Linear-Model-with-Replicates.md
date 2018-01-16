@@ -86,7 +86,7 @@ KO.IR_vs_Splice=2^res.KO$log2FoldChange
 IRratio.KO = KO.IR_vs_Splice/(1+KO.IR_vs_Splice)
 
 # Finally we can test the difference of (intronic reads/normal spliced reads) ratio between WT and KO
-res.diff = results(dds, contrast=list("ConditionXDP.IRFinderIR","ConditionControl.IRFinderIR"))  
+res.diff = results(dds, contrast=list("ConditionKO.IRFinderIR","ConditionWT.IRFinderIR"))  
     
 # We can plot the changes of IR ratio with p values
 # In this example we defined significant IR changes as
