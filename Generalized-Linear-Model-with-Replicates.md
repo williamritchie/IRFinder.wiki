@@ -28,8 +28,11 @@ source("/SOME_PATH/IRFinder/bin/DESeq2Constructor.R")  #Load IRFinder-related fu
 
 results = read.table("filePaths.txt")
 paths = as.vector(results$V1)                                            # File names must be saved in a vector
-experiment = read.table("experiment.txt",header=T)
+experiment = read.table("experiment.txt",header=T)                       
 experiment$Condition=factor(experiment$Condition,levels=c("WT","KO"))    # Set WT as the baseline in the analysis
+
+# WARNING: make sure the rownames of `experiment` is set to NULL.
+# WARNING: users MUST check if the order of files in the `path` matches the order of samples in `experiment` before continue  
 
 metaList=DESeqDataSetFromIRFinder(filePaths=paths, designMatrix=experiment, designFormula=~1)
 # The above line generate a meta list contains three slots
