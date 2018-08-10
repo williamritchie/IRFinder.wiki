@@ -1,6 +1,6 @@
 The most important columns are the IRratio that measures the ratio of transcripts with retained introns and Warnings. Content of each column is listed below:   
 
-**1st: Chromosome**  
+**1st: Chr**  
 Chromosome of the intron.  
 
 **2nd: Start**  
