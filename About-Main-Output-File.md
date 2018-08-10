@@ -41,13 +41,13 @@ This is the number of reads that overlap the 3' flanking exon and the intron.
 **15-16th: IntronDepthFirst/Last50bp**  
 This is the depth of intron reads in the first and last 50bp of the intron. 
   
-**17th: SplicesLeft**  
+**17th: SpliceLeft**  
 This is the number of reads that map the 5' flanking exon surrounding the intron and to another exon within the same gene.
 
-**18th: SplicesRight**  
+**18th: SpliceRight**  
 This is the number of reads that map the 3' flanking exon surrounding the intron and to another exon within the same gene.
 
-**19th: SplicesExact**    
+**19th: SpliceExact**    
 This is the number of reads that map across the 3' and 5' flanking exons.
 
 **20th: IRratio**  
