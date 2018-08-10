@@ -18,7 +18,7 @@ This column is not used. Retained to maintain the first 6 columns as BED format.
 **6th: Strand**  
 Strand of the intron.  
 
-**7th: ExclBases**  
+**7th: ExcludedBases**  
 This is the number of bases within the intronic region that have been excluded from the calculation of intronic coverage because of overlapping features or mapping issues.
     
 **8th: Coverage**        
