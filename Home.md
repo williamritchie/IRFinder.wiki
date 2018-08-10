@@ -4,7 +4,7 @@
 Without jumping into IRFinder manual, [IRBase](http://mimirna.centenary.org.au/irfinder/database/) is a pre-calculated database for human IR inquiry and visualization, based upon IRFinder results of over 2000 public available human RNA-Seq samples.
 
 ## IRFinder Manual
-Please use the Navigation Panel on the right side of this page to consult manual.    
+Please use the **Navigation Panel** on the right side of this page to consult manual.    
 Please also be aware that **end-to-end analysis** requires at least **48 GB of memory** and depends mainly on STAR runtime. 
 
 ## About IRFinder
