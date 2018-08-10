@@ -1,14 +1,14 @@
 # Intron Retention Assessment Using IRFinder
 
+## Intron Retention Database: IRBase
+[IRBase](http://mimirna.centenary.org.au/irfinder/database/) is a database for human IR inquiry and visualization, built upon IRFinder results of over 2000 public available human RNA-Seq samples.
+
 ## Manual Navigation
 Please use the Navigation Panel on the right side of this page to consult manual.    
 
 ## About IRFinder
 IRFinder, developed at the [Center for Genomic Medicine of Massachusetts General Hospital](https://cgm.massgeneral.org/), the [CNRS](http://www.cnrs.com) and the [Centenary Institute](https://www.centenary.org.au), implements an end-to-end analysis of intron retention (IR) from mRNA sequencing data in multiple species.    
 IRFinder includes alignment via the STAR algorithm, quality controls on the sample analyzed, IR detection, quantification and statistical comparison between multiple samples. IRFinder was capable of estimating IR events with low coverage or low mappability as confirmed by RT-qPCR.   
-
-## Intron Retention Database: IRBase
-[IRBase](http://mimirna.centenary.org.au/irfinder/database/) is a database for human IR inquiry and visualization, built upon IRFinder results of over 2000 public available human RNA-Seq samples.
 
 ## Hardware Requirement and Performance     
 **End-to-end analysis** requires at least **48 GB of memory** and depends mainly on STAR runtime. 
