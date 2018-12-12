@@ -7,7 +7,7 @@ Chromosome of the intron.
 0-indexed start position of the intron.  
 
 **3rd: End**  
-0-indexed coordinate indicating the end of the intronic region. Please note, the range of the intronic region is half-open, e.g.[start,end), follows the same rule of a BED format.  
+0-indexed coordinate indicating the end of an intronic region. Please note, the range of an intronic region is half-open, e.g.[start,end), follows the same rule of a BED format.  
 
 **4th: Gene Symbol/Ensembl ID/Static Warning**  
 In which gene the intron locates. Static warning indicates if an annotated intron is overlapped with other features such as an alternative exon.  
