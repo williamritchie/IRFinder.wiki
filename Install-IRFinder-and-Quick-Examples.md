@@ -21,6 +21,7 @@ cp irfinder ../../bin/util
 ```
 The above steps will compile a new binary `irfinder` and replace the original one coming with the package.    
 IRFinder is ready to go if everything returns no error. Common failure during compiling and their work around are provided below:    
+    
 *Case 1*:
 ```
 ReadBlockProcessor_CoverageBlocks.cpp:234:9: error: ‘NAN’ was not declared in this scope
