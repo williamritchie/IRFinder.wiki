@@ -38,10 +38,12 @@ This is similar to the Case 1. It suggests the compiler cannot find the `math` l
     
 *Case 3*:
 ```
-/usr/bin/ld: cannot find -lm
+clang: error: unsupported option '-fopenmp'
 ```   
 *Resolution*:    
-This is similar to the Case 1. It suggests the compiler cannot find the `math` library which has a file name `libm`. You have to locate the `libm.a` file and add its path to `$LIBRARY_PATH`. Please note, RHEL 6.x distros may put the libs in path not normally searched, which is at `/usr/lib/x86_64-redhat-linux5E/lib64/`. If your `libm.a` is there, you have to add that path to `$LIBRARY_PATH` by `export LIBRARY_PATH=/usr/lib/x86_64-redhat-linux5E/lib64:$LIBRARY_PATH`.
+This is more likely to happen on MacOS. Currently, we don't have enough experience on MacOS. The suggestion would be to use a suitable GCC compiler instead of clang (make sure GCC is used to compile instead of Clang after installing GCC).    
+    
+Please feel free to contact us if you encountered any other compiling issue.
     
 ### Getting Started:  
 For unaligned data, IRFinder requires a minimum 48GB RAM depending on the genome size. IRFinder is optimized for great speed on server-grade machines. Use of IRFinder on low memory machines is possible if analyzing a BAM rather than FastQ files (IRFinder -m BAM). Please note in this BAM mode, an IRFinder reference is required as well.
