@@ -2,7 +2,7 @@
 * STAR for aligning RNA-Seq reads to the genome. Version 2.4.0h or higher.  
 * Bedtools for the initial reference build ([bedtools manual](http://bedtools.readthedocs.org/en/latest/)).  
 * Standard Linux utilities also required: awk, bash, cat, cut, perl, grep, gzip, sort, wget.  
-* Supports on MacOS is not tested and not guaranteed.    
+* Supports on MacOS are not tested and are not guaranteed.    
     
 ### Download ([Releases](https://github.com/williamritchie/IRFinder/releases))
 ````
