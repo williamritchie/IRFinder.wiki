@@ -2,7 +2,7 @@
 * STAR >= 2.4.0h ([STAR releases](https://github.com/alexdobin/STAR/releases)).  
 * bedtools ([bedtools releases](https://github.com/arq5x/bedtools2/releases)).  
 * Standard Linux utilities also required: `awk`, `bash`, `cat`, `cut`, `grep`, `gzip`, `sort`, `wget` and Perl.        
-* Supports on MacOS are not tested and are not guaranteed. Windows is not supported.    
+* Supports on MacOS are not widely tested and are not guaranteed. Windows is not supported.    
     
 ### Download ([Releases](https://github.com/williamritchie/IRFinder/releases))
 ````
