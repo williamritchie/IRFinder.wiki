@@ -36,7 +36,7 @@ $ bedtools --version
 bedtools v2.2.0
 ````
 
-3. Run IRFinder with no parameters to read the available options:  
+3. Run IRFinder with no parameters to see available options:  
 ```
 $ bin/IRFinder
 ```
