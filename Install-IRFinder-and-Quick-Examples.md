@@ -1,11 +1,23 @@
 ### Dependencies:  
-* GCC for C compilation. Version 4.9.0 or higher. 
 * STAR for aligning RNA-Seq reads to the genome. Version 2.4.0h or higher.  
 * Bedtools for the initial reference build ([bedtools manual](http://bedtools.readthedocs.org/en/latest/)).  
 * Standard Linux utilities also required: awk, bash, cat, cut, perl, grep, gzip, sort, wget.  
 
-### Installation:  
+### Installation [optional]:  
+* In most cases, IRFinder can run out of box. No compilation and installation is needed.  
+* Occasionally, a new compilation and installation can be done using the source code coming with IRFinder package. This ensures the compatibility of IRFinder and user's system environment. The source code locates at `src/irfinder` folder inside the IRFinder package. To build from source, a GCC version higher than 4.9.0 with a GLIBC version higher than 2.14 is required.
+*Build:*
+```
+cd src/irfinder
+make
+cp irfinder ../../bin/util
+```
+The above steps will generate a binary `irfinder` and replace the original one coming with the package.    
 
+
+*Build:*
+
+### Getting Started:  
 1. Log in to a suitable bioinformatics server or cluster. On non-aligned data, the minimum RAM is 48GB for the human genome. IRFinder is optimised for great speed on server grade machines. Use of IRFinder on low memory machines is possible if analysing a BAM rather than FastQ files (IRFinder -m BAM). Please note in this BAM mode, an IRFinder reference is required as well.
 
 2. Check GCC version:
