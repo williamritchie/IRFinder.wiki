@@ -1,8 +1,9 @@
 ### Dependencies:  
 * STAR for aligning RNA-Seq reads to the genome. Version 2.4.0h or higher.  
 * Bedtools for the initial reference build ([bedtools manual](http://bedtools.readthedocs.org/en/latest/)).  
-* Standard Linux utilities also required: awk, bash, cat, cut, grep, gzip, sort, wget and Perl.  
+* Standard Linux utilities also required: `awk`, `bash`, `cat`, `cut`, `grep`, `gzip`, `sort`, `wget` and Perl.  
 * Supports on MacOS are not tested and are not guaranteed.    
+* Optional but recommended: `novosort` (license required).
     
 ### Download ([Releases](https://github.com/williamritchie/IRFinder/releases))
 ````
