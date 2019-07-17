@@ -1,9 +1,9 @@
 ### Dependencies:  
 * STAR >= 2.4.0h ([STAR releases](https://github.com/alexdobin/STAR/releases)).  
-* Bedtools ([bedtools manual](http://bedtools.readthedocs.org/en/latest/)).  
-* Standard Linux utilities also required: `awk`, `bash`, `cat`, `cut`, `grep`, `gzip`, `sort`, `wget` and Perl.  
-* Supports on MacOS are not tested and are not guaranteed.    
-* Optional but recommended: `novosort` (license required).
+* bedtools ([bedtools releases](https://github.com/arq5x/bedtools2/releases)).  
+* Standard Linux utilities also required: `awk`, `bash`, `cat`, `cut`, `grep`, `gzip`, `sort`, `wget` and Perl.    
+* Optional but recommended: `novosort` (license required).     
+* Supports on MacOS are not tested and are not guaranteed.  
     
 ### Download ([Releases](https://github.com/williamritchie/IRFinder/releases))
 ````
