@@ -11,7 +11,7 @@ $chmod -R a+x IRFinder-1.2.5/bin
 ````  
 
 ### Installation [optional]:  
-* In most cases, IRFinder can run out of box.    
+* For most machines, IRFinder can run out of box.    
 * Occasionally, a new compilation and installation can be done using the source code coming with IRFinder package. This ensures the compatibility of IRFinder and user's system environment. The source code locates at `src/irfinder` folder inside the IRFinder package. To build from source, a GCC version higher than 4.9.0 with a GLIBC version higher than 2.14 is required. The entire installation process is as simple as the following:    
 
 ```
