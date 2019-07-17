@@ -3,7 +3,7 @@
 * Bedtools for the initial reference build ([bedtools manual](http://bedtools.readthedocs.org/en/latest/)).  
 * Standard Linux utilities also required: awk, bash, cat, cut, perl, grep, gzip, sort, wget.  
 
-### Download (the latest IRFinder can be found [here](https://github.com/williamritchie/IRFinder/releases))
+### Download (the latest version [here](https://github.com/williamritchie/IRFinder/releases))
 ````
 $wget https://github.com/williamritchie/IRFinder/archive/v1.2.3.tar.gz
 $tar -zxvf v1.2.3.tar.gz
