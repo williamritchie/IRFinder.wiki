@@ -2,7 +2,8 @@
 * STAR for aligning RNA-Seq reads to the genome. Version 2.4.0h or higher.  
 * Bedtools for the initial reference build ([bedtools manual](http://bedtools.readthedocs.org/en/latest/)).  
 * Standard Linux utilities also required: awk, bash, cat, cut, perl, grep, gzip, sort, wget.  
-
+* Supports on MacOS is limited.    
+    
 ### Download ([Releases](https://github.com/williamritchie/IRFinder/releases))
 ````
 $wget https://github.com/williamritchie/IRFinder/archive/v1.2.5.tar.gz
@@ -42,8 +43,6 @@ clang: error: unsupported option '-fopenmp'
 ```   
 *Resolution*:    
 This is more likely to happen on MacOS. Currently, we don't have enough experience on MacOS. The suggestion would be to use a suitable GCC compiler instead of clang (make sure GCC is used to compile instead of Clang after installing GCC).    
-    
-Please feel free to contact us if you encountered any other compiling issue.
     
 ### Getting Started:  
 For unaligned data, IRFinder requires a minimum 48GB RAM depending on the genome size. IRFinder is optimized for great speed on server-grade machines. Use of IRFinder on low memory machines is possible if analyzing a BAM rather than FastQ files (IRFinder -m BAM). Please note in this BAM mode, an IRFinder reference is required as well.
