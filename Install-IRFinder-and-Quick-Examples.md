@@ -28,14 +28,14 @@ IRFinder is ready to go if everything returns no error. Common failure during co
 ReadBlockProcessor_CoverageBlocks.cpp:234:9: error: ‘NAN’ was not declared in this scope
 ```   
 *Resolution*:    
-`NAN` value is a built-in feature in C++11. Make sure your GCC compiler has a version at least 4.9.0 so it is compatible with C++11. Also, newer GCC should come with glibc >=2.14 which contains `math` libraries and headers. Make sure your `glibc` is >=2.14 and you can find `libm.a` in your `$LIBRARY_PATH` variable. Please note, RHEL 6.x distros may put the libs in path not normally searched, which is at `/usr/lib/x86_64-redhat-linux5E/lib64/`. If your `libm.a` is there, you have to add that path to `$LIBRARY_PATH` by `export LIBRARY_PATH=/usr/lib/x86_64-redhat-linux5E/lib64:$LIBRARY_PATH`.    
+`NAN` value is a built-in feature in C++11. Make sure your GCC compiler has a version at least 4.9.0 so it is compatible with C++11. Also, newer GCC should come with glibc >=2.14 which contains `math` libraries and headers. Make sure your `glibc` is >=2.14 and you can find `libm.a` in your `$LIBRARY_PATH` variable. Please note, RHEL 6.x distros may put the libs in path not normally searched, which is at `/usr/lib/x86_64-redhat-linux5E/lib64/`. If your `libm.a` can there, you can edit the `Makefile` and change `LDFLAGS_static := -static -static-libgcc` to `LDFLAGS_static := -static -static-libgcc -L/usr/lib/x86_64-redhat-linux5E/lib64`.    
      
 *Case 2*:
 ```
 /usr/bin/ld: cannot find -lm
 ```   
 *Resolution*:    
-This is similar to the Case 1. It suggests the compiler cannot find the `math` library which has a file name `libm`. You have to locate the `libm.a` file and add its path to `$LIBRARY_PATH`. Please note, RHEL 6.x distros may put the libs in path not normally searched, which is at `/usr/lib/x86_64-redhat-linux5E/lib64/`. If your `libm.a` is there, you have to add that path to `$LIBRARY_PATH` by `export LIBRARY_PATH=/usr/lib/x86_64-redhat-linux5E/lib64:$LIBRARY_PATH`.  
+This is similar to the Case 1. It suggests the compiler cannot find the `math` library which has a file name `libm`. You have to locate the `libm.a` file and add its path to `$LIBRARY_PATH`. Please note, RHEL 6.x distros may put the libs in path not normally searched, which is at `/usr/lib/x86_64-redhat-linux5E/lib64/`. If your `libm.a` can there, you can edit the `Makefile` and change `LDFLAGS_static := -static -static-libgcc` to `LDFLAGS_static := -static -static-libgcc -L/usr/lib/x86_64-redhat-linux5E/lib64`.     
     
 *Case 3*:
 ```
