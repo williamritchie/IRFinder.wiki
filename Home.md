@@ -1,7 +1,7 @@
 # Intron Retention Assessment Using IRFinder
 
 ## BEFORE START: Intron Retention Database - [IRBase](http://mimirna.centenary.org.au/irfinder/database/)
-Without jumping into IRFinder manual, [IRBase](http://mimirna.centenary.org.au/irfinder/database/) is a database for human IR inquiry and visualization, based upon pre-calculated IRFinder results on **over 2000** public available human RNA-Seq samples.
+Before jumping into IRFinder manual, [IRBase](http://mimirna.centenary.org.au/irfinder/database/) is a database for human IR inquiry and visualization, based upon pre-calculated IRFinder results on **over 2000** public available human RNA-Seq samples.
 
 ## IRFinder Manual
 Please use the **Navigation Panel** on the right side of this page to consult manual.    
