@@ -35,7 +35,7 @@ ReadBlockProcessor_CoverageBlocks.cpp:234:9: error: ‘NAN’ was not declared i
 /usr/bin/ld: cannot find -lm
 ```   
 *Resolution*:    
-This is similar to the Case 1. It suggests the compiler cannot find the `math` library which has a file name `libm`. You have to locate the `libm.a` file and add its path to `$LIBRARY_PATH`. Please note, RHEL 6.x distros may put the libs in path not normally searched, which is at `/usr/lib/x86_64-redhat-linux5E/lib64/`. If your `libm.a` can there, you can edit the `Makefile` and change `LDFLAGS_static := -static -static-libgcc` to `LDFLAGS_static := -static -static-libgcc -L/usr/lib/x86_64-redhat-linux5E/lib64`.     
+This is similar to the Case 1. It suggests the compiler cannot find the `math` library which has a file name `libm`. You have to locate the `libm.a` file and add its path to `$LIBRARY_PATH`. Please note, RHEL 6.x distros may put the libs in path not normally searched, which is at `/usr/lib/x86_64-redhat-linux5E/lib64/`. If your `libm.a` is there, you can edit the `Makefile` and change `LDFLAGS_static := -static -static-libgcc` to `LDFLAGS_static := -static -static-libgcc -L/usr/lib/x86_64-redhat-linux5E/lib64`.     
     
 *Case 3*:
 ```
