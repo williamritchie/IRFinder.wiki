@@ -42,7 +42,7 @@ This is similar to the Case 1. It suggests the compiler cannot find the `math` l
 clang: error: unsupported option '-fopenmp'
 ```   
 *Resolution*:    
-This is more likely to happen on MacOS. Currently, we don't have enough experience on MacOS. The suggestion would be to use a suitable GCC compiler instead of clang (make sure GCC is used to compile instead of Clang after installing GCC).    
+This is more likely to happen on MacOS. Unfortunately, we don't have much experience on MacOS. The suggestion would be to use a suitable GCC compiler instead of clang (make sure GCC is used to compile instead of Clang after installing GCC).    
     
 ### Getting Started:  
 For unaligned data, IRFinder requires a minimum 48GB RAM depending on the genome size. IRFinder is optimized for great speed on server-grade machines. Use of IRFinder on low memory machines is possible if analyzing a BAM rather than FastQ files (IRFinder -m BAM). Please note in this BAM mode, an IRFinder reference is required as well.
