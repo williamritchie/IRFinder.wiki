@@ -1,4 +1,4 @@
-* [IRFinder Wiki Home](https://github.com/williamritchie/IRFinder/wiki/)   
+* [IRFinder Manual](https://github.com/williamritchie/IRFinder/wiki/)   
 * [Installation and Getting Started](https://github.com/williamritchie/IRFinder/wiki/Install-IRFinder-and-Quick-Examples) 
 * Quantification of IR:
     * [Build IRFinder reference](https://github.com/williamritchie/IRFinder/wiki/Build-IRFinder-Reference)
