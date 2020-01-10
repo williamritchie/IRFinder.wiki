@@ -1,8 +1,11 @@
 ### Dependencies:  
-* STAR >= 2.4.0h ([STAR releases](https://github.com/alexdobin/STAR/releases)).  
-* bedtools ([bedtools releases](https://github.com/arq5x/bedtools2/releases)).  
-* Standard Linux utilities also required: `awk`, `bash`, `cat`, `cut`, `grep`, `gzip`, `sort`, `wget` and Perl.        
-* Supports on MacOS are not widely tested and are not guaranteed. Windows is not supported.    
+* Linux distro (Compatibility on MacOS is NOT guaranteed. Windows is NOT supported)   
+* GCC >= 4.9.0    
+* GLIBC >= 2.14    
+* STAR >= 2.4.0h    
+* bedtools >= 2.16    
+* Perl >= 5.0   
+* Linux utilities: `awk`, `bash`, `cat`, `cut`, `grep`, `gzip`, `sort`, `wget`      
     
 ### Download ([Releases](https://github.com/williamritchie/IRFinder/releases))
 ````
