@@ -11,7 +11,8 @@
     * [No replicates](https://github.com/williamritchie/IRFinder/wiki/No-Replicates-via-Audic-and-Claverie-Test)  
     * [Small replicates via Audic and Claverie test](https://github.com/williamritchie/IRFinder/wiki/Small-Amounts-of-Replicates-via-Audic-and-Claverie-Test)  
     * [Many replicates via t test](https://github.com/williamritchie/IRFinder/wiki/Large-Amounts-of-Replicates-via-t-Test)
-    * [Generalized linear model with replicates](https://github.com/williamritchie/IRFinder/wiki/Generalized-Linear-Model-with-Replicates)     
+    * [Generalized linear model with replicates](https://github.com/williamritchie/IRFinder/wiki/Generalized-Linear-Model-with-Replicates)    
+* Troubleshoot 
 
 
     
