@@ -1,5 +1,5 @@
 ### System Requirements for IRFinder:  
-* Linux distro supported. Compatibility on MacOS is NOT guaranteed. Windows is NOT supported.   
+* Linux distro (Compatibility on MacOS is NOT guaranteed. Windows is NOT supported)   
 * GCC >= 4.9.0    
 * GLIBC >= 2.14    
 * STAR >= 2.4.0h    
