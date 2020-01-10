@@ -2,12 +2,12 @@
 * Linux distro supported. Compatibility on MacOS is NOT guaranteed. Windows is NOT supported.   
 * GCC >= 4.9.0    
 * GLIBC >= 2.14    
-* STAR >= 2.4.0h ([STAR releases](https://github.com/alexdobin/STAR/releases))    
-* bedtools >= 2.16 ([bedtools releases](https://github.com/arq5x/bedtools2/releases))   
+* STAR >= 2.4.0h    
+* bedtools >= 2.16    
 * Perl >= 5.0   
 * Linux utilities: `awk`, `bash`, `cat`, `cut`, `grep`, `gzip`, `sort`, `wget`     
 
-### Please be Aware of the Following:
+### Be Aware of the Following:
 * After building the IR reference, please check the `IRFinder` folder under reference directory. All files inside `IRFinder` should NOT be empty. Otherwise the reference preparation step failed. Please see `Problem 1` below for details.
 * When running the IR quantification step in the BAM mode, make sure your input BAM file is sorted by names instead of by coordinates.     
     
