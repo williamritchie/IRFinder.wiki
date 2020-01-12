@@ -5,7 +5,7 @@ Please make sure the following:
     
 ### Issue 1: Empty reference files in the `IRFinder` folder
 This could be due to the following problem:
-1. If you're using your own GTF that is not derived from Ensembl, 
+1. If you're using your own GTF that is not derived from Ensembl, make sure it contains the attribution tags `transcript_biotype` and `gene_biotype`, or their alternatives (supported since v1.2.3) `transcript_type` and `gene_type`. in the last column. IRFinder needs them to define intronic regions.    
 2. Make sure your bedtools version is above 2.16. Older versions of bedtools miss some key function IRFinder requires and some output formats are differentiated. 
 3. Also check the number of chromosomes in your reference FASTA file. IRFinder opens the temporary files as many as the amounts of chromosomes at the same time during the reference preparation stage. However, there is a limitation of how many files can be opened at once, depending on the system setup (check by `ulimit -n`). If the chromosome number was more than the system allowance, the IRFinder would fail to generate IR reference. You will need root permission to increase the system limit.    
     
