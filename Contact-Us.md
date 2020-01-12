@@ -2,7 +2,7 @@ IRFinder is maintained by Dadi Gao. If you encounter any difficulty when using I
 1) Open an issue on GitHub (**preferred**), or
 2) Send a direct email to: dgao2 at mgh dot harvard dot edu    
 
-When contacting for issues encountered, PLEASE DO INCLUDE the following information:
+When contacting for issues encountered, *PLEASE DO INCLUDE* the following information:
 1. OS distro and version (a solution is not guaranteed for MAC; no support for Windows).
 2. GCC version
 3. GLIBC version. This might or might not be checked by `ldd --versoin` depending on your system setup
