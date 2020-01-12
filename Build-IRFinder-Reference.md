@@ -1,3 +1,4 @@
+### Building the reference
 Before running IR analysis, a IRFinder reference is required. The details of the process is described as following:    
 * All potential introns are extracted from the GTF, being the region between two exons in any transcript. Regions covered by a gtf feature within each intron are then excluded as they are likely to confound accurate measurement of true intron level. 
 * For directional sequencing, only features on the same strand as the intron are excluded. For non-directional sequencing, exclusions are omnidirectional. Regions of poor unique mappability are determined by mapping synthetic reads to the genome. Synthetic reads are 70bp single end, stepped at 10bp across the entire reference genome. 
@@ -32,3 +33,6 @@ In the last column of GTF, IRFinder expects typical Ensembl attribution tags `tr
 **WARNING: For genomes with too many contigs/scaffolds**    
 IRFinder has been widely tested on common species in various research fields. However, reference preparation for (incomplete) genomes with a lot of contigs/scaffolds might fail due to the memory usage issue.    
 Suggestion here is to trim the genome FASTA file according to the GTF annotation. That is, to only keep those contigs/scaffolds which are recorded in the GTF file. This is because IRFinder detects IR in the annotated introns only. Contigs/scaffolds without GTF records contain no information for IRFinder. By doing this in most cases, the total number of contigs/scaffolds to be used in IRFinder reference should be significantly reduced. However, the downside of this approach is that it might bring in false positives of uniquely mapped reads.
+
+### Check If the Reference Building Is Successful
+ 
