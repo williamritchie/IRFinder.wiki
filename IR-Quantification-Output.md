@@ -1,17 +1,17 @@
 ### Files in the Ouput Folder
 
 * `IRFinder-ChrCoverage.txt`    
-Number of reads mapped to each of the chromosomes.
+Number of reads mapped to each of the chromosomes. The last three columns represent total number of reads, number of reads on the positive strand and number of reads on the negative strand, respectivly.
 * `IRFinder-IR-nondir.txt`      
 The main output file listing metrics for all measured introns. This is always an output no matter the input data is directional or non-directional RNA-Seq.
 * `IRFinder-IR-dir.txt`     
 The equivalent main output file, only output for directional RNA-Seq, with analysis completed using strand-specific detail. There is no need to tell IRFinder if your data is non-directional / first-strand / second-strand - it decides automatically and outputs the relevant analysis.    
 * `IRFinder-JuncCount.txt`    
-Number of reads mapped to splice junctions, in IRFinder output format.
+Number of reads mapped to splice junctions, in IRFinder output format. The last three columns represent total number of reads, number of reads on the positive strand and number of reads on the negative strand, respectivly.    
 * `IRFinder-ROI.txt`    
-Number of reads mapped to the regions of interest (ROIs), if ROIs have been provided during IRFinder reference preparation.    
+Number of reads mapped to the regions of interest (ROIs), if ROIs have been provided during IRFinder reference preparation. The last three columns represent total number of reads, number of reads on the positive strand and number of reads on the negative strand, respectivly.   
 * `IRFinder-SpansPoint.txt`    
-Number of reads overhang splice junctions.    
+Number of reads overhang splice junctions. The last three columns represent total number of reads, number of reads on the positive strand and number of reads on the negative strand, respectivly.    
 * `irfinder.stderr`    
 Standard error during IRFinder execution.    
 * `irfinder.stdout`    
@@ -33,7 +33,7 @@ BAM output for STAR alignment, sorted by read names.
 * `unsorted.frag.bam`    
 BAM output for STAR alignment, sorted by read names. Same as `Unsorted.bam` but the CIGAR string column is replaced by `*` to reduce file size. You can keep either this file or the `Unsorted.bam`. But please note, some other packages might need the CIGAR string to correctly read/process BAM file.    
 * `WARNINGS`      
-This file records suspicious issues when quantifying IR using your input file.
+This file records suspicious issues when quantifying IR using your input file.    
 
 ### Column Explanation for IRFinder-IR-dir.txt and IRFinder-IR-nondir.txt
 **1st: Chr**  
