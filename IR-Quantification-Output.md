@@ -11,7 +11,7 @@ Number of reads mapped to splice junctions, in IRFinder output format.
 * `IRFinder-ROI.txt`    
 Number of reads mapped to the regions of interest (ROIs), if ROIs have been provided during IRFinder reference preparation.    
 * `IRFinder-SpansPoint.txt`    
-    
+Number of reads overhang splice junctions.    
 * `irfinder.stderr`    
 Standard error during IRFinder execution.    
 * `irfinder.stdout`    
