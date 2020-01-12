@@ -19,7 +19,7 @@ Please make sure your IR reference and your BAM file using the same format of ch
     
 ### Issue 3: `Broken pipe   gzip -cd "$1" XXXXX Segmentation fault` or `ERROR: IRFinder appears not to have completed. It appears an unknown component crashed.` 
 This is a C error. Make sure your GCC and GLIBC versions meet the requirements. Then try `Step 1` below first:        
-Step 1: You can `cd` into `src/irfinder` in the IRFinder package folder and recompile IRFinder by `make clean; make`. If you encountered any problem, it's an indication of GCC/GLIBC incompatibility. Please first refer to the installation part under [Installation and Getting Started](https://github.com/williamritchie/IRFinder/wiki/Install-IRFinder-and-Quick-Examples) Section to see if it helps. Otherwise, please contact me with the ENTIRE error message.     
+Step 1: You can `cd` into `src/irfinder` in the IRFinder package folder and recompile IRFinder by `make clean; make`. If you encountered any problem, it's an indication of GCC/GLIBC incompatibility. Please first refer to the installation part under [Installation and Getting Started](https://github.com/williamritchie/IRFinder/wiki/Install-IRFinder-and-Quick-Examples) Session to see if it helps. Otherwise, please contact me with the ENTIRE error message.     
 If you can successfully compile without error, it should generate `irfinder` binary file in the folder. You need to type in `cp irfinder ../../bin/util/` and then go to Step 2.
 
 Step 2:  After `Step 1`, `cd` into `bin/util/` under IRFinder package folder. Then make a folder for testing purpose by `mkdir test`.  Make sure your BAM file is sorted by names instead of coordinates. And try to run the following:
