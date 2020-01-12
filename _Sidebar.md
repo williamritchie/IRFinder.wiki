@@ -1,5 +1,4 @@
 * [Introduction](https://github.com/williamritchie/IRFinder/wiki/)   
-* [Contact Us](https://github.com/williamritchie/IRFinder/wiki/Contact-Us)
 * [Installation and Getting Started](https://github.com/williamritchie/IRFinder/wiki/Install-IRFinder-and-Quick-Examples) 
 * Quantification of IR:
     * [Build IRFinder reference](https://github.com/williamritchie/IRFinder/wiki/Build-IRFinder-Reference)
@@ -13,7 +12,7 @@
     * [Many replicates via t test](https://github.com/williamritchie/IRFinder/wiki/Large-Amounts-of-Replicates-via-t-Test)
     * [Generalized linear model with replicates](https://github.com/williamritchie/IRFinder/wiki/Generalized-Linear-Model-with-Replicates)    
 * [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot)    
-
+* [Contact Us](https://github.com/williamritchie/IRFinder/wiki/Contact-Us)
 
     
 
