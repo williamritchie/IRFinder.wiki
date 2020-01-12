@@ -32,11 +32,9 @@ After reference building is done, check the `IRFinder` folder under your referen
 ```
 exclude.directional.bed
 exclude.omnidirectional.bed
-intergenic.ROI.bed
 introns.unique.bed
 ref-cover.bed
 ref-read-continues.ref
-ref-ROI.bed
 ref-sj.ref
 ```
 None of the above files should be empty. Otherwise, it's an indication that the reference building failed. Please refer to [Issue 1](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-1-empty-reference-files-in-the-irfinder-folder) in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session for details. 
