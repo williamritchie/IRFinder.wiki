@@ -1,6 +1,6 @@
 ### Before Reporting to Us:
 Please make sure the following:
-1. After building the IR reference, please check the `IRFinder` folder under reference directory. All files inside `IRFinder` should NOT be empty. Otherwise the reference preparation step failed. Please see `Problem 1` below for details.
+1. After building the IR reference, please check the `IRFinder` folder under reference directory. All files inside `IRFinder` should NOT be empty. Otherwise the reference preparation step failed. Please see `Issue 1` below for details.
 2. When running the IR quantification step in the BAM mode, make sure your input BAM file is sorted by names instead of by coordinates.     
     
 ### Issue 1: Empty reference files in the `IRFinder` folder
