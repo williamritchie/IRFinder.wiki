@@ -1,5 +1,5 @@
 IRFinder is maintained by Dadi Gao. If you encountered any difficulty when using IRFinder, please **FIRST READ** the [troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) section, which provides the solutions to the most common issues that users have reported. If the problem persisted, please either:
-1) Open an issue on GitHub (**preferred**), or
+1) [Open an issue](https://github.com/williamritchie/IRFinder/issues) on GitHub (**preferred**), or
 2) Send a direct email to: dgao2 at mgh dot harvard dot edu    
 
 When contacting for issues encountered, **PLEASE DO INCLUDE** the following information:
