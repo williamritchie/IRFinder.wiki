@@ -5,7 +5,7 @@ IRFinder is maintained by Dadi Gao. If you encountered any difficulty when using
 When contacting for issues, **PLEASE DO INCLUDE** the following information:
 1. OS distro and version (a solution is not guaranteed for MAC; no support for Windows).
 2. GCC version
-3. GLIBC version. This might or might not be checked by `ldd --versoin` depending on your system setup
+3. GLIBC version. This might or might not be examed by `ldd --versoin` depending on your system setup
 4. STAR version
 5. Bedtools version
 6. File list under `IRFinder` folder in the IRFinder reference directory using `ls -lh`
