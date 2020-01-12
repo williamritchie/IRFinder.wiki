@@ -4,7 +4,10 @@ Please make sure the following:
 2. When running the IR quantification step in the BAM mode, make sure your input BAM file is sorted by names instead of by coordinates.     
     
 ### Issue 1: Empty reference files in the `IRFinder` folder
-This could be Make sure your bedtools version is above 2.16. Also check the number of chromosomes in your reference FASTA file. IRFinder opens the temporary files as many as the amounts of chromosomes at the same time during the reference preparation stage. However, there is a limitation of how many files can be opened at once, depending on the system setup (check by `ulimit -n`). If the chromosome number was more than the system allowance, the IRFinder would fail to generate IR reference. You will need root permission to increase the system limit.    
+This could be due to the following problem:
+1. If you're using your own GTF that is not derived from Ensembl, 
+2. Make sure your bedtools version is above 2.16. Older versions of bedtools miss some key function IRFinder requires and some output formats are differentiated. 
+3. Also check the number of chromosomes in your reference FASTA file. IRFinder opens the temporary files as many as the amounts of chromosomes at the same time during the reference preparation stage. However, there is a limitation of how many files can be opened at once, depending on the system setup (check by `ulimit -n`). If the chromosome number was more than the system allowance, the IRFinder would fail to generate IR reference. You will need root permission to increase the system limit.    
     
 ### Issue 2: No Read Mapped in the BAM Mode
 Please make sure your IR reference and your BAM file using the same format of chromosome identifier. Please note, Ensembl labels chromosomes as `1,2,3,....,X,Y` while UCSC labels chromosomes as `chr1,chr2,chr3,...chrX,chrY`. The two are not compatible.
