@@ -27,12 +27,16 @@ $ ln -s /FULL_PATH/downloads/Homo_sapiens.GRCh37.75.fasta REF/Human-hg19-release
 # Alternatively, copy the fasta and gtf file into the folder also works. Again, file names must be "genome.fa" and "transcripts.gtf".
 $ bin/IRFinder -m BuildRefProcess -r REF/Human-hg19-release75 -e ... -b ... -R ...       #Build reference under BuildRefProcess mode
 ````
-**WARNING: For non-Ensembl GTF annotation**    
-In the last column of GTF, IRFinder expects typical Ensembl attribution tags `transcript_biotype` and `gene_biotype`, or their alternatives (supported since v1.2.3) `transcript_type` and `gene_type`. Lacking of these tags leads to empty key files in the IRFinder reference folder. **Always** check for these tags when using a non-Ensembl GTF annotation.
-
-**WARNING: For genomes with too many contigs/scaffolds**    
-IRFinder has been widely tested on common species in various research fields. However, reference preparation for (incomplete) genomes with a lot of contigs/scaffolds might fail due to the memory usage issue.    
-Suggestion here is to trim the genome FASTA file according to the GTF annotation. That is, to only keep those contigs/scaffolds which are recorded in the GTF file. This is because IRFinder detects IR in the annotated introns only. Contigs/scaffolds without GTF records contain no information for IRFinder. By doing this in most cases, the total number of contigs/scaffolds to be used in IRFinder reference should be significantly reduced. However, the downside of this approach is that it might bring in false positives of uniquely mapped reads.
-
 ### Check If the Reference Building Is Successful
- 
+After reference building is done, check the `IRFinder` folder under your reference directory, which includes
+```
+exclude.directional.bed
+exclude.omnidirectional.bed
+intergenic.ROI.bed
+introns.unique.bed
+ref-cover.bed
+ref-read-continues.ref
+ref-ROI.bed
+ref-sj.ref
+```
+None of the above files should be empty. Otherwise, it's an indication that the reference building failed. Please refer to [Issue 1](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-1-empty-reference-files-in-the-irfinder-folder) in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session for details. 
