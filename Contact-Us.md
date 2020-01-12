@@ -1,3 +1,12 @@
 IRFinder is maintained by Dadi Gao. If you encounter any difficulty when using IRFinder, please first read the [troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) section, which provides the solutions to the most common issues that users have reported. If the problem persisted, please either:
 1) Open an issue on GitHub (**preferred**), or
-2) Send a direct email to: dgao2 at mgh dot harvard dot edu
+2) Send a direct email to: dgao2 at mgh dot harvard dot edu    
+
+When contacting for issues encountered, PLEASE DO INCLUDE the following information:
+1. System distro and version (please note Windows is not supported, MAC OS is not guaranteed).
+2. GCC version
+3. GLIBC version. This might or might not be checked by `ldd --versoin` depending on your system setup
+4. STAR version
+5. Bedtools version
+6. The command you run that leads to your problem
+7. The entire error message
