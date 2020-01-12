@@ -27,7 +27,7 @@ $ ln -s /FULL_PATH/downloads/Homo_sapiens.GRCh37.75.fasta REF/Human-hg19-release
 $ bin/IRFinder -m BuildRefProcess -r REF/Human-hg19-release75 -e ... -b ... -R ...       #Build reference under BuildRefProcess mode
 ````
 **WARNING: For non-Ensembl GTF annotation**    
-In the last column of GTF, IRFinder expects typical Ensembl attribution tags `transcript_biotype` and `gene_biotype`, or their alternatives `transcript_type` and `gene_type` (supported since v1.2.3). Lacking of these tags leads to empty key files in the IRFinder reference folder. **Always** check for these tags when using a non-Ensembl GTF annotation.
+In the last column of GTF, IRFinder expects typical Ensembl attribution tags `transcript_biotype` and `gene_biotype`, or their alternatives (supported since v1.2.3) `transcript_type` and `gene_type`. Lacking of these tags leads to empty key files in the IRFinder reference folder. **Always** check for these tags when using a non-Ensembl GTF annotation.
 
 **WARNING: For genomes with too many contigs/scaffolds**    
 IRFinder has been widely tested on common species in various research fields. However, reference preparation for (incomplete) genomes with a lot of contigs/scaffolds might fail due to the memory usage issue.    
