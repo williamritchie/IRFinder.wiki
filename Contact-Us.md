@@ -8,5 +8,6 @@ When contacting for issues, **PLEASE DO INCLUDE** the following information:
 3. GLIBC version. This might or might not be checked by `ldd --versoin` depending on your system setup
 4. STAR version
 5. Bedtools version
-6. The command you run that leads to your problem
-7. The entire error message
+6. File list under `IRFinder` folder in the IRFinder reference directory using `ls -l`
+7. The command you run that leads to your problem
+8. The entire error message
