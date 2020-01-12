@@ -1,38 +1,38 @@
 ### Files in the Ouput Folder
 
-* `IRFinder-ChrCoverage.txt`
+* `IRFinder-ChrCoverage.txt`    
 number of reads mapped to each of the chromosomes.
-* `IRFinder-IR-nondir.txt`  
+* `IRFinder-IR-nondir.txt`      
 the main output file listing metrics for all measured introns. This is always an output no matter the input data is directional or non-directional RNA-Seq.
-* `IRFinder-IR-dir.txt`  
+* `IRFinder-IR-dir.txt`     
 the equivalent main output file, only output for directional RNA-Seq, with analysis completed using strand-specific detail. There is no need to tell IRFinder if your data is non-directional / first-strand / second-strand - it decides automatically and outputs the relevant analysis.    
-* `IRFinder-JuncCount.txt`
+* `IRFinder-JuncCount.txt`    
 number of reads mapped to splice junctions, in IRFinder output format.
-* `IRFinder-ROI.txt`
+* `IRFinder-ROI.txt`    
 number of reads mapped to the regions of interest (ROIs), if ROIs have been provided during IRFinder reference preparation.    
-* `IRFinder-SpansPoint.txt`
+* `IRFinder-SpansPoint.txt`    
     
-* `irfinder.stderr`
+* `irfinder.stderr`    
 standard error during IRFinder execution.    
-* `irfinder.stdout`
+* `irfinder.stdout`    
 standard output during IRFinder execution.    
-* `Log.final.out`
+* `Log.final.out`    
 STAR alignment final output log file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
-* `Log.out`
+* `Log.out`    
 STAR execution log file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
-* `Log.progress.out`
+* `Log.progress.out`    
 STAR execution progress log file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
-* `Log.std.out`
+* `Log.std.out`    
 STAR execution standard output file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
-* `SJ.out.tab`
+* `SJ.out.tab`   
 number of reads mapped to splice junctions, in STAR junction output format. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
-* `trim.log`
+* `trim.log`    
 trimming information implemented by IRFinder.    
-* `Unsorted.bam`
+* `Unsorted.bam`    
 BAM output for STAR alignment, sorted by read names.    
-* `unsorted.frag.bam`
+* `unsorted.frag.bam`    
 BAM output for STAR alignment, sorted by read names. Same as `Unsorted.bam` but the CIGAR column is replaced by `*` to save space.     
-* `WARNINGS`  
+* `WARNINGS`      
 this contains a list of any issues found with your input file: eg - suspected library preparation problems, or if it appears the data was not RNA-Seq at all. While not all issues can be detected, a variety of auto-detections help catch problems early.    
 
 ### Column Explanation for IRFinder-IR-dir.txt and IRFinder-IR-nondir.txt
