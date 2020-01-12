@@ -4,7 +4,7 @@
 * [Trim adaptors (optional)](https://github.com/williamritchie/IRFinder/wiki/Trim-Adaptor)
 * [Run IR quantification](https://github.com/williamritchie/IRFinder/wiki/Run-IR-Quantification)
 * [IR Quantification Output](https://github.com/williamritchie/IRFinder/wiki/IR-Quantification-Output)   
-* Differential IR Analysis:  
+* [Differential IR Analysis](https://github.com/williamritchie/IRFinder/wiki/Differential-IR-Analysis):  
     * [No replicates](https://github.com/williamritchie/IRFinder/wiki/No-Replicates-via-Audic-and-Claverie-Test)  
     * [Small replicates via Audic and Claverie test](https://github.com/williamritchie/IRFinder/wiki/Small-Amounts-of-Replicates-via-Audic-and-Claverie-Test)  
     * [Many replicates via t test](https://github.com/williamritchie/IRFinder/wiki/Large-Amounts-of-Replicates-via-t-Test)
