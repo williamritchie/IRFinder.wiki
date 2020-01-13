@@ -23,13 +23,15 @@ $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \
 If you encountered [this issue](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-2-broken-pipe---gzip--cd-1-xxxxx-segmentation-fault-or-error-irfinder-appears-not-to-have-completed-it-appears-an-unknown-component-crashed) described in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session, please first try the solution provided there. 
 
 ### BAM Mode
+**WARNINGS**     
+* For **paired-end library**, the input BAM file **MUST NOT** be sorted by coordinates. Please use unsorted (name-sorted) BAM instead. 
+* To keep consistency with other analysis results, please make sure IRFinder reference is built on the same genome FASTA and the same GTF annotation that generated the BAM file.    
 ```
 $ bin/IRFinder -m BAM -r REF/Human-hg19-release75 -d SRR900288_irfinder \    
   Unsorted.bam
 ```
 The above results will be saved in the new folder `SRR900288_irfinder`, defined by `-d` option.     
 
-**WARNING for Paired-end Library**     
-The input BAM file **MUST NOT** be sorted by coordinates. Please use unsorted (name-sorted) BAM instead.       
+     
 
 If you found [no read mapped](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-3-no-read-mapped-in-the-bam-mode) during the analysis described in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session, please first try the solution provided there. 
