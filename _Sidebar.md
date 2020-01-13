@@ -6,9 +6,9 @@
 * [IR Quantification Output](https://github.com/williamritchie/IRFinder/wiki/IR-Quantification-Output)   
 * [Differential IR Analysis](https://github.com/williamritchie/IRFinder/wiki/Differential-IR-Analysis)  
     * [No replicates](https://github.com/williamritchie/IRFinder/wiki/No-Replicates-via-Audic-and-Claverie-Test)  
-    * [Small replicates via Audic and Claverie test](https://github.com/williamritchie/IRFinder/wiki/Small-Amounts-of-Replicates-via-Audic-and-Claverie-Test)  
-    * [Many replicates via t test](https://github.com/williamritchie/IRFinder/wiki/Large-Amounts-of-Replicates-via-t-Test)
-    * [Generalized linear model with replicates](https://github.com/williamritchie/IRFinder/wiki/Generalized-Linear-Model-with-Replicates)    
+    * [<=2 replicates via Audic and Claverie test](https://github.com/williamritchie/IRFinder/wiki/Small-Amounts-of-Replicates-via-Audic-and-Claverie-Test)  
+    * [>=3 replicates via Generalized linear model](https://github.com/williamritchie/IRFinder/wiki/Generalized-Linear-Model-with-Replicates)    
+    * [Many replicates via t test](https://github.com/williamritchie/IRFinder/wiki/Large-Amounts-of-Replicates-via-t-Test)    
 * [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot)    
 * [Contact Us](https://github.com/williamritchie/IRFinder/wiki/Contact-Us)
 
