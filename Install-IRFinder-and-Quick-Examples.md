@@ -1,4 +1,5 @@
-### Dependencies:  
+### Dependencies  
+Please make sure your system meet the following minimal requirements:    
 * Linux distro (Compatibility on MacOS is NOT guaranteed. Windows is NOT supported)   
 * GCC >= 4.9.0    
 * GLIBC >= 2.14    
