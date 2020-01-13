@@ -8,11 +8,15 @@
 * Linux utilities: `awk`, `bash`, `cat`, `cut`, `grep`, `gzip`, `sort`, `wget`      
     
 ### Download ([Releases](https://github.com/williamritchie/IRFinder/releases))
-````
+```
 $wget https://github.com/williamritchie/IRFinder/archive/v1.2.5.tar.gz
 $tar -zxvf v1.2.5.tar.gz
+```
+### Assign Execution Permissions to IRFinder scripts
+```
 $chmod -R a+x IRFinder-1.2.5/bin
-````  
+$chmod -R a+x IRFinder-1.2.5/bin/util
+```  
 
 ### Installation [optional]:  
 * For most machines, IRFinder can run out of box. Please skip to the next session.    
