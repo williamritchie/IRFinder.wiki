@@ -20,7 +20,7 @@ $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \
   -a AGATCGGAAG \    
   SRR900288.fastq
 ```
-
+If you encountered [Issue 2](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-2-broken-pipe---gzip--cd-1-xxxxx-segmentation-fault-or-error-irfinder-appears-not-to-have-completed-it-appears-an-unknown-component-crashed) in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session, please first try the solution listed there. 
 
 ### BAM Mode
 ```
