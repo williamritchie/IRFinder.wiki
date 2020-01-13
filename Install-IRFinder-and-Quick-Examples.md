@@ -20,7 +20,7 @@ $chmod -R a+x IRFinder-1.2.5/bin
 ``` 
    
 ### Compilation [optional]   
-* Occasionally, a new compilation and installation can be done using the source code coming with IRFinder package. This ensures the compatibility of IRFinder and user's system environment. The source code locates at `src/irfinder` folder inside the IRFinder package. To build from source, a GCC version at least 4.9.0 with a GLIBC version at least 2.14 is required. The entire installation process is as simple as the following:    
+* Occasionally, a new compilation of IRFinder core binary can be done using the source code coming with IRFinder package. This ensures the compatibility of IRFinder and users' system environment. The source code locates at `src/irfinder` folder inside the IRFinder package. To build from source, a GCC version at least 4.9.0 with a GLIBC version at least 2.14 is required. The entire installation process is as simple as the following:    
 
 ```
 cd src/irfinder
