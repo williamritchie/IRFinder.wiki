@@ -70,10 +70,3 @@ bedtools v2.2.0
 ```
 $ bin/IRFinder
 ```
-
-### Quick Examples for the Impatients
-
-We encourage you reading all the other sessions in the wiki tutorial to fully understand IRFinder. However, if you were impatient and wanted to fire away right now, you're all set to do so with the reference of the following examples.
-
-* [Example 1](http://mimirna.centenary.org.au/irfinder/example1.html): a knock-down experiment with a small number of replicates. IRFinder identifies differential intron retention.
-* [Example 2](http://mimirna.centenary.org.au/irfinder/example2.html): a file incorrectly labelled as RNA-Seq. IRFinder identifies this and warns the user.
