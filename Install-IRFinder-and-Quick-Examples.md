@@ -17,7 +17,6 @@ $tar -zxvf v1.2.5.tar.gz
 * On most machines, IRFinder can run out of box. You only need to give execution permissions to IRFinder scripts and you're ready to go.    
 ```
 $chmod -R a+x IRFinder-1.2.5/bin
-$chmod -R a+x IRFinder-1.2.5/bin/util
 ``` 
    
 ### Compilation [optional]   
