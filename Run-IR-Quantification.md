@@ -28,4 +28,4 @@ $ bin/IRFinder -m BAM -r REF/Human-hg19-release75 -d SRR900288_irfinder \
   Unsorted.bam
 ```
 **WARNING:** the input BAM file under BAM mode **MUST NOT** be sorted by coordinates.    
-The above results will be saved in the new folder `SRR900288_irfinder`, indicating by `-d` option.
+The above results will be saved in the new folder `SRR900288_irfinder`, defined by `-d` option.
