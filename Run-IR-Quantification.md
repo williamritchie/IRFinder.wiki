@@ -20,7 +20,7 @@ $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \
   -a AGATCGGAAG \    
   SRR900288.fastq
 ```
-If you encountered [Issue 2](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-2-broken-pipe---gzip--cd-1-xxxxx-segmentation-fault-or-error-irfinder-appears-not-to-have-completed-it-appears-an-unknown-component-crashed) in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session, please first try the solution listed there. 
+If you encountered [this issue](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-2-broken-pipe---gzip--cd-1-xxxxx-segmentation-fault-or-error-irfinder-appears-not-to-have-completed-it-appears-an-unknown-component-crashed) described in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session, please first try the solution provided there. 
 
 ### BAM Mode
 ```
@@ -28,4 +28,6 @@ $ bin/IRFinder -m BAM -r REF/Human-hg19-release75 -d SRR900288_irfinder \
   Unsorted.bam
 ```
 **WARNING:** the input BAM file under BAM mode **MUST NOT** be sorted by coordinates.    
-The above results will be saved in the new folder `SRR900288_irfinder`, defined by `-d` option.
+The above results will be saved in the new folder `SRR900288_irfinder`, defined by `-d` option.    
+
+If you encountered [this issue](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-3-no-read-mapped-in-the-bam-mode) described in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session, please first try the solution provided there. 
