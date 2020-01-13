@@ -26,11 +26,12 @@ If you encountered [this issue](https://github.com/williamritchie/IRFinder/wiki/
 **WARNINGS for Input BAM**     
 * For **paired-end library**, the input BAM file **MUST NOT** be sorted by coordinates. Please use unsorted (name-sorted) BAM instead. 
 * To keep consistency with other analysis results, please make sure IRFinder reference is built on the same genome FASTA and the same GTF annotation that generated the input BAM file.    
+The following command will implement IR quantification on a BAM file and save the results in the new `SRR900288_irfinder` folder, defined by `-d` option.     
 ```
 $ bin/IRFinder -m BAM -r REF/Human-hg19-release75 -d SRR900288_irfinder \    
   Unsorted.bam
 ```
-The above results will be saved in the new folder `SRR900288_irfinder`, defined by `-d` option.     
+    
 
      
 
