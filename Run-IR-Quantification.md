@@ -25,7 +25,7 @@ If you encountered [this issue](https://github.com/williamritchie/IRFinder/wiki/
 ### BAM Mode (`-m BAM`)
 **WARNINGS for Input BAM**     
 * For **paired-end library**, the input BAM file **MUST NOT** be sorted by coordinates. Please use unsorted (name-sorted) BAM instead. 
-* To keep consistency with other analysis results, please make sure IRFinder reference is built on the same genome FASTA and the same GTF annotation that generated the input BAM file.     
+* To keep the consistency with other analysis results, please make sure IRFinder reference is built on the same genome FASTA and the same GTF annotation that generated the input BAM file.     
 
 The following command will implement IR quantification on a BAM file and save the results in the new `SRR900288_irfinder` folder, defined by `-d` option.     
 ```
