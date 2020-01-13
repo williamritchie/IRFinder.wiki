@@ -12,8 +12,6 @@
 $wget https://github.com/williamritchie/IRFinder/archive/v1.2.5.tar.gz
 $tar -zxvf v1.2.5.tar.gz
 ```
-### Assign Execution Permissions to IRFinder scripts
- 
 
 ### Installation  
 * On most machines, IRFinder can run out of box. You only need to give execution permissions to IRFinder scripts and you're ready to go.    
