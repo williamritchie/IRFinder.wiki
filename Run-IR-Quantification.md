@@ -27,7 +27,7 @@ If you encountered [this issue](https://github.com/williamritchie/IRFinder/wiki/
 $ bin/IRFinder -m BAM -r REF/Human-hg19-release75 -d SRR900288_irfinder \    
   Unsorted.bam
 ```
-**WARNING:** the input BAM file under BAM mode **MUST NOT** be sorted by coordinates.    
+**WARNING for paired-end (PE) libraries:** , the input BAM file **MUST NOT** be sorted by coordinates. Please unsorted (name-sorted) BAM instead.    
 The above results will be saved in the new folder `SRR900288_irfinder`, defined by `-d` option.    
 
 If you found [no read mapped](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-3-no-read-mapped-in-the-bam-mode) during the analysis described in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session, please first try the solution provided there. 
