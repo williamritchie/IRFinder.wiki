@@ -27,8 +27,8 @@ $ ln -s /FULL_PATH/downloads/Homo_sapiens.GRCh37.75.fasta REF/Human-hg19-release
 # Alternatively, copy the fasta and gtf file into the folder also works. Again, file names must be "genome.fa" and "transcripts.gtf".
 $ bin/IRFinder -m BuildRefProcess -r REF/Human-hg19-release75 -e ... -b ... -R ...       #Build reference under BuildRefProcess mode
 ````
-### Check If the Reference Building Is Successful
-After reference building is done, check the `IRFinder` folder under your reference directory, which includes
+     
+If any of the following file is empty, please refer to [Issue 1](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-1-empty-reference-files-in-the-irfinder-folder) in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session for details. 
 ```
 exclude.directional.bed
 exclude.omnidirectional.bed
@@ -37,4 +37,3 @@ ref-cover.bed
 ref-read-continues.ref
 ref-sj.ref
 ```
-None of the above files should be empty. Otherwise, it's an indication that the reference building failed. Please refer to [Issue 1](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-1-empty-reference-files-in-the-irfinder-folder) in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session for details. 
