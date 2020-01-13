@@ -13,13 +13,16 @@ $wget https://github.com/williamritchie/IRFinder/archive/v1.2.5.tar.gz
 $tar -zxvf v1.2.5.tar.gz
 ```
 ### Assign Execution Permissions to IRFinder scripts
+ 
+
+### Installation  
+* On most machines, IRFinder can run out of box. You only need to give execution permissions to IRFinder scripts and you're ready to go.    
 ```
 $chmod -R a+x IRFinder-1.2.5/bin
 $chmod -R a+x IRFinder-1.2.5/bin/util
-```  
-
-### Installation [optional]:  
-* For most machines, IRFinder can run out of box. Please skip to the next session.    
+``` 
+   
+### Compilation [optional]   
 * Occasionally, a new compilation and installation can be done using the source code coming with IRFinder package. This ensures the compatibility of IRFinder and user's system environment. The source code locates at `src/irfinder` folder inside the IRFinder package. To build from source, a GCC version at least 4.9.0 with a GLIBC version at least 2.14 is required. The entire installation process is as simple as the following:    
 
 ```
