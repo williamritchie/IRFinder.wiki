@@ -36,10 +36,11 @@ rownames(experiment)=NULL                                                # Force
 # WARNING: users MUST check if the order of files in the `path` matches the order of samples in `experiment` before continue  
 
 metaList=DESeqDataSetFromIRFinder(filePaths=paths, designMatrix=experiment, designFormula=~1)
-# The above line generate a meta list contains three slots
+# The above line generate a meta list contains four slots
 # First slot is a DESeq2 Object that can be directly pass to DESeq2 analysis.  
 # Second slot is a matrix for trimmed mean of intron depth
 # Third slot  is a matrix for correct splicing depth flanking introns
+# Fourth slot is a matrix for maximum splicing reads at either ends of introns
 # We build a “null” regression model on the interception only. 
 # A “real” model can be assigned either here directly, or in the downstream step. See below
 
