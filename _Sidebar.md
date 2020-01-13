@@ -8,7 +8,7 @@
     * [No replicates](https://github.com/williamritchie/IRFinder/wiki/No-Replicates-via-Audic-and-Claverie-Test)  
     * [<=2 replicates](https://github.com/williamritchie/IRFinder/wiki/Small-Amounts-of-Replicates-via-Audic-and-Claverie-Test)  
     * [>=3 replicates via GLM](https://github.com/williamritchie/IRFinder/wiki/Generalized-Linear-Model-with-Replicates)    
-    * [Many replicates via t test](https://github.com/williamritchie/IRFinder/wiki/Large-Amounts-of-Replicates-via-t-Test)    
+    * [Many replicates via *t-test*](https://github.com/williamritchie/IRFinder/wiki/Large-Amounts-of-Replicates-via-t-Test)    
 * [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot)    
 * [Contact Us](https://github.com/williamritchie/IRFinder/wiki/Contact-Us)
 
