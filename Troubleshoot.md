@@ -1,8 +1,3 @@
-### Before Reporting to Us:
-Please make sure the following:
-1. After building the IR reference, please check the `IRFinder` folder under reference directory. All files inside `IRFinder` should NOT be empty. Otherwise the reference preparation step failed. Please see `Issue 1` below for details.
-2. When running the IR quantification step in the BAM mode, make sure your input BAM file is sorted by names instead of by coordinates.     
-    
 ### Issue 1: Empty reference files in the `IRFinder` folder
 This could be due to the following problem:
 1. If you're using your own GTF that is not derived from Ensembl, make sure it contains the attribution tags `transcript_biotype` and `gene_biotype`, or their alternatives (supported since v1.2.3) `transcript_type` and `gene_type`. in the last column. IRFinder needs them to define intronic regions.    
