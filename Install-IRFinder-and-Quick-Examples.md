@@ -3,7 +3,7 @@
 * GCC >= 4.9.0    
 * GLIBC >= 2.14    
 * STAR >= 2.4.0h    
-* bedtools >= 2.16    
+* bedtools >= 2.20    
 * Perl >= 5.0   
 * Linux utilities: `awk`, `bash`, `cat`, `cut`, `grep`, `gzip`, `sort`, `wget`      
     
@@ -63,7 +63,7 @@ STAR_2.4.0h1
 2. Check bedtools is installed:  
 ````
 $ bedtools --version 
-bedtools v2.2.0
+bedtools v2.20
 ````
 
 3. Run IRFinder with no parameters to see available options:  
