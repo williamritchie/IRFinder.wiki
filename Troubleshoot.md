@@ -5,7 +5,7 @@ This could be due to the following problem:
 3. Also check the number of chromosomes in your reference FASTA file. IRFinder opens the temporary files as many as the amounts of chromosomes at the same time during the reference preparation stage. However, there is a limitation of how many files can be opened at once, depending on the system setup (check by `ulimit -n`). If the chromosome number was more than the system allowance, the IRFinder would fail to generate IR reference. You will need root permission to increase the system limit.    
     
 ### Issue 2: `Broken pipe   gzip -cd "$1" XXXXX Segmentation fault` or `ERROR: IRFinder appears not to have completed. It appears an unknown component crashed.` 
-This is a C error. Make sure your GCC and GLIBC versions meet the requirements. Then try `Step 1` below first:        
+This is a C error. Make sure your GCC and GLIBC versions meet the [minimal system requirements](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install-IRFinder#dependencies). Then try `Step 1` below first:        
 Step 1: You can `cd` into `src/irfinder` in the IRFinder package folder and recompile IRFinder by `make clean; make`. If you can successfully compile without error, it should generate `irfinder` binary file in the folder. You need to replace the older version by `cp irfinder ../../bin/util/` and then go to Step 2.    
 
 If you encountered any problem, it's an indication of GCC/GLIBC incompatibility. Please first refer to the [Installation and Getting Started](https://github.com/williamritchie/IRFinder/wiki/Install-IRFinder-and-Quick-Examples#installation-optional) Session to see if it helps. Otherwise, please see how to [contact us](https://github.com/williamritchie/IRFinder/wiki/Contact-Us).     
