@@ -3,11 +3,11 @@ IRFinder is maintained by Dadi Gao. If you encountered any difficulty when using
 2) Send a direct email to: dgao2 at mgh dot harvard dot edu    
 
 When reporting for issues, **PLEASE DO INCLUDE** the following information:
-1. OS distro and version (a solution is not guaranteed for MAC; no support for Windows).
-2. GCC version
-3. GLIBC version. This might or might not be examed by `ldd --versoin` depending on your system setup
-4. STAR version
-5. Bedtools version
-6. File list under `IRFinder` folder in the IRFinder reference directory using `ls -lh`
-7. The command you run that leads to your problem
+1. IRFinder version
+2. OS distro and version (a solution is not guaranteed for MAC; no support for Windows).
+3. GCC version
+4. GLIBC version. This might or might not be examed by `ldd --versoin` depending on your system setup
+5. STAR version
+6. Bedtools version
+7. The full IRFinder command you run that leads to your problem
 8. The entire error message
