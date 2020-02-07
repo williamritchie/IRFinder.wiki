@@ -4,7 +4,7 @@
 * GLIBC >= 2.14 
 * Perl >= 5.0      
 * STAR >= 2.4.0h (for FASTQ mode)    
-* bedtools >= 2.20    
+* Bedtools >= 2.20    
 * Linux utilities: `bash`, `awk`, `cat`, `cut`, `grep`, `gzip`, `sort`, `wget`      
     
 ### Download ([Releases](https://github.com/williamritchie/IRFinder/releases))
