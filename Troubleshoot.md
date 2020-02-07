@@ -7,7 +7,7 @@ This could be due to the following problem:
 ### Issue 2: Error Message reads like the below ones
 ```
 Broken pipe   gzip -cd "$1" XXXXX Segmentation fault
-....
+[Serveral other lines]
 ERROR: IRFinder appears not to have completed. It appears an unknown component crashed.
 ```
 
