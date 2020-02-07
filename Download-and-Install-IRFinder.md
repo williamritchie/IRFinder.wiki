@@ -3,7 +3,7 @@
 * GCC >= 4.9.0    
 * GLIBC >= 2.14 
 * Perl >= 5.0      
-* STAR >= 2.4.0h (for FASTQ mode)    
+* STAR >= 2.4.0h     
 * Bedtools >= 2.20    
 * Linux utilities: `bash`, `awk`, `cat`, `cut`, `grep`, `gzip`, `sort`, `wget`      
     
