@@ -33,21 +33,21 @@ cp irfinder ../../bin/util
 The above steps will compile a new binary `irfinder` and replace the original one coming with the package.    
 IRFinder is ready to go if everything returns no error. Common failure during compiling and their work around are provided below:    
     
-*Error 1*:
+**Error 1**
 ```
 ReadBlockProcessor_CoverageBlocks.cpp:234:9: error: ‘NAN’ was not declared in this scope
 ```   
 *Solution*:    
 `NAN` value is a built-in feature in C++11. Make sure your GCC compiler has a version at least 4.9.0 so it is compatible with C++11. Also, newer GCC should come with glibc >=2.14 which contains `math` libraries and headers. Make sure your `glibc` is >=2.14 and you can find `libm.a`. Please note, RHEL 6.x distros may put the libs in path not normally searched, which is at `/usr/lib/x86_64-redhat-linux5E/lib64/`. If your `libm.a` is there, you can edit the `Makefile` and change `LDFLAGS_static := -static -static-libgcc` to `LDFLAGS_static := -static -static-libgcc -L/usr/lib/x86_64-redhat-linux5E/lib64`.    
      
-*Error 2*:
+**Error 2**
 ```
 /usr/bin/ld: cannot find -lm
 ```   
 *Solution*:    
 This is similar to the Case 1. It suggests the compiler cannot find the `math` library which has a file name `libm`. You have to locate the `libm.a` file. Please note, RHEL 6.x distros may put the libs in path not normally searched, which is at `/usr/lib/x86_64-redhat-linux5E/lib64/`. If your `libm.a` is there, you can edit the `Makefile` and change `LDFLAGS_static := -static -static-libgcc` to `LDFLAGS_static := -static -static-libgcc -L/usr/lib/x86_64-redhat-linux5E/lib64`.     
     
-*Error 3*:
+**Error 3**
 ```
 clang: error: unsupported option '-fopenmp'
 ```   
