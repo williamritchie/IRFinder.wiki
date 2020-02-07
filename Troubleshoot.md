@@ -8,10 +8,7 @@ This could be due to the following problem:
 ```
 Broken pipe   gzip -cd "$1" XXXXX Segmentation fault
 ```
-**or**
-```
-ERROR: IRFinder appears not to have completed. It appears an unknown component crashed.
-``` 
+
 This is a C error. Check your gcc version by `gcc --version` and GLIBC version by `ldd --version`. Make sure they meet the [minimal system requirements](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install-IRFinder#minimal-system-requirements). Then try `Step 1` below first:        
 Step 1: You can `cd` into `src/irfinder` in the IRFinder package folder and recompile IRFinder by `make clean; make`. If you can successfully compile without error, it should generate `irfinder` binary file in the folder. You need to replace the older version by `cp irfinder ../../bin/util/` and then go to Step 2.    
 
