@@ -7,6 +7,8 @@ This could be due to the following problem:
 ### Issue 2: Error Message reads like the below ones
 ```
 Broken pipe   gzip -cd "$1" XXXXX Segmentation fault
+....
+ERROR: IRFinder appears not to have completed. It appears an unknown component crashed.
 ```
 
 This is a C error. Check your gcc version by `gcc --version` and GLIBC version by `ldd --version`. Make sure they meet the [minimal system requirements](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install-IRFinder#minimal-system-requirements). Then try `Step 1` below first:        
