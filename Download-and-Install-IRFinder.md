@@ -1,10 +1,10 @@
 ### Minimal System Requirements     
-
+**OS Requirements**
 * Linux distro (Compatibility on MacOS is NOT guaranteed. Windows is NOT supported)   
 * GCC >= 4.9.0    
-* GLIBC >= 2.14 
+* GLIBC >= 2.14  
+**Package Dependencies**
 * Perl >= 5.0    
-* Linux utilities: `bash`, `awk`, `cat`, `cut`, `grep`, `gzip`, `sort`, `wget`  
 * STAR >= 2.4.0h     
 * Bedtools >= 2.20    
       
