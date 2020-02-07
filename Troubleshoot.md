@@ -14,7 +14,7 @@ Step 2:  After `Step 1`, `cd` into `bin/util/` under IRFinder package folder. Th
 ```
 gzip -cd $BAMFILE | irfinder test $REF/IRFinder/ref-cover.bed $REF/IRFinder/ref-sj.ref $REF/IRFinder/ref-read-continues.ref $REF/IRFinder/ref-ROI.bed test/unsorted.frag.bam >> test/irfinder.stdout 2>> test/irfinder.stderr
 ```
-This command is supposed to run the quantification directly using the binary core instead of the IRFinder wrapper, which will expose the true error message instead of a vague segamentation fault. And it will save the output under the folder `test`, which you can remove later. The execution might take a while. If you encountered any problem, it's an indication of GLIBC incompatibility and please see how to [contact us](https://github.com/williamritchie/IRFinder/wiki/Contact-Us).     
+You'll need to replace `$BAMFILE` with the full path to your input BAM file (unsorted) and replace `$REF` with the full path to your IRFinder reference folder. This command is supposed to run the quantification directly using the binary core instead of the IRFinder wrapper, which will expose the true error message instead of a vague segamentation fault. And it will save the output under the folder `test`, which you can remove later. The execution might take a while. If you encountered any problem, it's an indication of GLIBC incompatibility and please see how to [contact us](https://github.com/williamritchie/IRFinder/wiki/Contact-Us).     
 
 ### Issue 3: No Read Mapped in the BAM Mode
 Please make sure your IR reference and your BAM file using the same format of chromosome identifier. Please note, Ensembl labels chromosomes as `1,2,3,....,X,Y` while UCSC labels chromosomes as `chr1,chr2,chr3,...chrX,chrY`. The two are not compatible.
