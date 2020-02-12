@@ -45,7 +45,28 @@ Please add a new line `#include <cmath>` at the beginning of `ReadBlockProcessor
 /usr/bin/ld: cannot find -lm
 ```   
 *Solution*:    
-It suggests the compiler cannot find the math library. Please note, RHEL 6.x distros may put the libs in path not normally searched, which is inside `/usr/lib/x86_64-redhat-linux5E/lib64/` folder. For other distros, please use `sudo find / -type f -iname "libm.*"` to find the locate your math library. If your `libm.*` is located inside the `/usr/lib/XXX` folder, you can edit the `Makefile` and change the line of `LDFLAGS_static := -static -static-libgcc` to `LDFLAGS_static := -static -static-libgcc -L/usr/lib/XXX`. Now you should be able to compile IRFinder.     
+It suggests the compiler cannot find the math library.     
+If you're using RHEL 6.x distros, you can check if `libm.a` or `libm.so` is inside `/usr/lib/x86_64-redhat-linux5E/lib64/` folder. If so, please open `Makefile` and change the line of
+```
+LDFLAGS_static := -static -static-libgcc
+``` 
+to
+```
+LDFLAGS_static := -static -static-libgcc -L/usr/lib/x86_64-redhat-linux5E/lib64/
+```
+For other distros, please first use    
+```
+sudo find / -type f -iname "libm.*"
+``` 
+to locate your math library. For example, if your `libm.*` is located inside the `/usr/lib/XXX` folder, please open `Makefile` and change the line of
+```
+LDFLAGS_static := -static -static-libgcc
+``` 
+to
+```
+LDFLAGS_static := -static -static-libgcc -L/usr/lib/XXX
+```
+
     
 **Error 3**
 ```
