@@ -38,14 +38,14 @@ IRFinder is ready to go if everything returns no error. Common failure during co
 ReadBlockProcessor_CoverageBlocks.cpp:234:9: error: ‘NAN’ was not declared in this scope
 ```   
 *Solution*:    
-`NAN` value is a built-in feature in C++11. Make sure your GCC compiler has a version at least 4.9.0 so it is compatible with C++11. Also, newer GCC should come with glibc >=2.14 which contains `math` libraries and headers. Make sure your `glibc` is >=2.14 and you can find `libm.a`. Please note, RHEL 6.x distros may put the libs in path not normally searched, which is at `/usr/lib/x86_64-redhat-linux5E/lib64/`. If your `libm.a` is there, you can edit the `Makefile` and change `LDFLAGS_static := -static -static-libgcc` to `LDFLAGS_static := -static -static-libgcc -L/usr/lib/x86_64-redhat-linux5E/lib64`.    
+You can add a new line `#include <cmath>` at the beginning of `ReadBlockProcessor_CoverageBlocks.cpp`. This forces C++ to load `cmath` library where the value of `NAN` is defined.
      
 **Error 2**
 ```
 /usr/bin/ld: cannot find -lm
 ```   
 *Solution*:    
-This is similar to the Case 1. It suggests the compiler cannot find the `math` library which has a file name `libm`. You have to locate the `libm.a` file. Please note, RHEL 6.x distros may put the libs in path not normally searched, which is at `/usr/lib/x86_64-redhat-linux5E/lib64/`. If your `libm.a` is there, you can edit the `Makefile` and change `LDFLAGS_static := -static -static-libgcc` to `LDFLAGS_static := -static -static-libgcc -L/usr/lib/x86_64-redhat-linux5E/lib64`.     
+It suggests the compiler cannot find the math library. Please note, RHEL 6.x distros may put the libs in path not normally searched, which is inside `/usr/lib/x86_64-redhat-linux5E/lib64/` folder. For other distros, please use `sudo find / -type f -iname "libm.*"` to find the locate your math library. If your `libm.*` is located inside the `/usr/lib/XXX` folder, you can edit the `Makefile` and change `LDFLAGS_static := -static -static-libgcc` to `LDFLAGS_static := -static -static-libgcc -L/usr/lib/XXX`. Now you should be able to compile IRFinder.     
     
 **Error 3**
 ```
