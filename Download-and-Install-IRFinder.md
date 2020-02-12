@@ -49,6 +49,7 @@ make
 cp irfinder ../../bin/util
 ```
      
+    
 **Error 2**
 ```
 /usr/bin/ld: cannot find -lm
@@ -81,8 +82,8 @@ make clean
 make
 cp irfinder ../../bin/util
 ```
-
     
+       
 **Error 3**
 ```
 clang: error: unsupported option '-fopenmp'
