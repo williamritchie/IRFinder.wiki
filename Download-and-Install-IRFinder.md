@@ -38,7 +38,12 @@ IRFinder is ready to go if everything returns no error. Common failure during co
 ReadBlockProcessor_CoverageBlocks.cpp:234:9: error: ‘NAN’ was not declared in this scope
 ```   
 *Solution*:    
-Please add a new line `#include <cmath>` at the beginning of `ReadBlockProcessor_CoverageBlocks.cpp` file. This forces C++ to load `cmath` library where the value of `NAN` is defined.
+Please add a new line `#include <cmath>` at the beginning of `ReadBlockProcessor_CoverageBlocks.cpp` file. This forces C++ to load `cmath` library where the value of `NAN` is defined. Then try to compile IRFinder again by
+```
+make clean
+make
+cp irfinder ../../bin/util
+```
      
 **Error 2**
 ```
@@ -68,6 +73,9 @@ LDFLAGS_static := -static -static-libgcc -L/usr/lib/XXX
 ```
 Then you should be able to compile IRFinder by
 ```
+make clean
+make
+cp irfinder ../../bin/util
 ```
 
     
