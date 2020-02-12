@@ -38,7 +38,7 @@ IRFinder is ready to go if everything returns no error. Common failure during co
 ReadBlockProcessor_CoverageBlocks.cpp:234:9: error: ‘NAN’ was not declared in this scope
 ```   
 *Solution*:    
-You can add a new line `#include <cmath>` at the beginning of `ReadBlockProcessor_CoverageBlocks.cpp`. This forces C++ to load `cmath` library where the value of `NAN` is defined.
+Please add a new line `#include <cmath>` at the beginning of `ReadBlockProcessor_CoverageBlocks.cpp` file. This forces C++ to load `cmath` library where the value of `NAN` is defined.
      
 **Error 2**
 ```
