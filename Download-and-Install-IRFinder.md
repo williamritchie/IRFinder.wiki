@@ -66,6 +66,9 @@ to
 ```
 LDFLAGS_static := -static -static-libgcc -L/usr/lib/XXX
 ```
+Then you should be able to compile IRFinder by
+```
+```
 
     
 **Error 3**
