@@ -42,7 +42,7 @@ Please add a new line of
 ```
 #include <cmath>
 ```
-at the beginning of `ReadBlockProcessor_CoverageBlocks.cpp` file. This forces the script to load `cmath` library where the value of `NAN` is defined. Then try to compile IRFinder again by
+at the beginning of `includedefine.h` file. This forces the script to load `cmath` library where the value of `NAN` is defined. Then try to compile IRFinder again by
 ```
 make clean
 make
