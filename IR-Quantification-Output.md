@@ -97,7 +97,7 @@ Judgement: (Column19 + Column9) < 10
 LowSplicing: not enough reads supporting the correct splicing.
 Judgement: Column19 < 4
  
-MinorIsoform: the event is not the main/most common splicing outcome among all transcripts of this gene.
+MinorIsoform: the event is not the major/most common splicing outcome among all transcripts of this gene.
 Judgement: Column19 * 1.33333333 < max(Column17, Column18)
    
 NonUniformIntronCover: a "dramatic" drop of read depth in the intronic region compared to read depth of the flanking exonic regions around splice junctions.
