@@ -100,7 +100,7 @@ Judgement: Column19 < 4
 MinorIsoform: the event is not the main/most common splicing outcome among all transcripts of this gene.
 Judgement: Column19 * 1.33333333 < max(Column17, Column18)
    
-NonUniformIntronCover: 
+NonUniformIntronCover: the read depth in the intronic region drops compared to the depth of flanking exonic region around splice junctions.
 Judgement: max(Column13, Column14) > 2 + Column9 && max(Column13, Column14) > Column9 * 1.5
 
 -: no warning
