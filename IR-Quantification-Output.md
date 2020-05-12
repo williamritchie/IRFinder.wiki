@@ -102,7 +102,7 @@ MinorIsoform: the event is not the main/most common splicing outcome among all t
 Judgement: Column19 * 1.33333333 < max(Column17, Column18)
    
 NonUniformIntronCover: 
-Judgement: max(Column13, Column14) > Column9 + 2 && max(Column13, Column14) > Column9 * 1.5
+Judgement: max(Column13, Column14) > 2 + Column9 && max(Column13, Column14) > Column9 * 1.5
 
 -: no warning
 Judgement: no warning tag is generated.
