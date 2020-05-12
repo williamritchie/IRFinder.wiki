@@ -90,11 +90,7 @@ This is the number of reads that map across the 3' and 5' flanking exons.
 IRratio = IntronDepth / (max(splices right , splices left) + IntronDepth)
 
 **21st: Warnings**  
-These warn the user of potential biases to the IR calculation. See below for details.
-
-
-### Definition of Warinings in the Last Column of IRFinder-IR-dir.txt and IRFinder-IR-nondir.txt 
-The warining tag in the 21st column is generated from the values of previous columns, and the cutoff is hard coded. Specifically,  
+The warining tag is generated from the values of previous columns, and the cutoff is hard-coded. Specifically,  
 ```
 LowCover: the overall sequencing depth for an event is low. 
 Judgement: (Column19 + Column9) < 10   
