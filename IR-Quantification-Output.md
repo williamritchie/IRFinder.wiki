@@ -105,5 +105,5 @@ NonUniformIntronCover:
 Judgement: max(Column13, Column14) > 2 + Column9 && max(Column13, Column14) > Column9 * 1.5
 
 -: no warning
-Judgement: no warning tag is generated.
+Judgement: no other warning tag is generated.
 ```
