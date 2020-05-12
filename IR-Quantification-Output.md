@@ -90,4 +90,24 @@ This is the number of reads that map across the 3' and 5' flanking exons.
 IRratio = IntronDepth / (max(splices right , splices left) + IntronDepth)
 
 **21st: Warnings**  
-These warn the user of potential biases to the IR calculation. Low coverage, non uniform coverage of the intron...
+These warn the user of potential biases to the IR calculation. See below for details.
+
+
+### Definition of Warinings in the Last Column of IRFinder-IR-dir.txt and IRFinder-IR-nondir.txt 
+The warining tag in the 21st column is generated from the values of previous columns, and the cutoff is hard coded. Specifically,  
+```
+LowCover: the overall sequencing depth for an event is low. 
+Judgement: (Column19 + Column9) < 10   
+
+LowSplicing: not enough reads supporting the correct splicing.
+Judgement: Column19 < 4
+ 
+MinorIsoform: the event is not the main/most common splicing outcome among all transcripts of this gene.
+Judgement: Column19 * 1.33333333 < max(Column17, Column18)
+   
+NonUniformIntronCover: 
+Judgement: max(Column13, Column14) > Column9 + 2 && max(Column13, Column14) > Column9 * 1.5
+
+-: no warning
+Judgement: no warning tag is generated.
+```
