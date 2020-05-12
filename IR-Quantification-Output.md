@@ -36,60 +36,59 @@ BAM output for STAR alignment, sorted by read names. Same as `Unsorted.bam` but 
 This file records suspicious issues when quantifying IR using your input file.    
 
 ### Column Explanation for IRFinder-IR-dir.txt and IRFinder-IR-nondir.txt
-**1st: Chr**  
+**Column1: Chr**  
 Chromosome of the intron.  
 
-**2nd: Start**  
+**Column2: Start**  
 0-indexed start position of the intron.  
 
-**3rd: End**  
+**Column3: End**  
 0-indexed coordinate indicating the end of an intronic region. Please note, the range of an intronic region is half-open, e.g.[start,end), follows the same rule of a BED format.  
 
-**4th: Gene Symbol/Ensembl ID/Static Warning**  
+**Column4: Gene Symbol/Ensembl ID/Static Warning**  
 In which gene the intron locates. Static warning indicates if an annotated intron is overlapped with other features such as an alternative exon.  
 
-**5th: Null**  
+**Column5: Null**  
 This column is not used. Retained to maintain the first 6 columns as BED format.
 
-**6th: Strand**  
+**Column6: Strand**  
 Strand of the intron.  
 
-**7th: ExcludedBases**  
+**Column7: ExcludedBases**  
 This is the number of bases within the intronic region that have been excluded from the calculation of intronic coverage because of overlapping features or mapping issues.
     
-**8th: Coverage**        
+**Column8: Coverage**        
 Ratio of bases with mapped reads.
 
-**9th: IntronDepth**  
+**Column9: IntronDepth**  
 Depth is the number of reads that map over a given bp. IntronDepth is the median depth of the intronic region without the excluded regions. It is used to calculate the IRratio.
 Excluded regions comprise ExclBases and bases with the top and bottom 30% of intronic depth.
-
-
-**10-12th: Intron25/50/75Percentile**  
+    
+**Column10/11/12: Intron25/50/75Percentile**  
 25th/50th/75th percentile of intronic depth.
 
-**13th: ExonToIntronReadsLeft**   
+**Column13: ExonToIntronReadsLeft**   
 This is the number of reads that overlap the 5' flanking exon and the intron.
 
-**14th: ExonToIntronReadsRight**  
+**Column14: ExonToIntronReadsRight**  
 This is the number of reads that overlap the 3' flanking exon and the intron.
 
-**15-16th: IntronDepthFirst/Last50bp**  
+**Column15/16: IntronDepthFirst/Last50bp**  
 This is the depth of intron reads in the first and last 50bp of the intron. 
   
-**17th: SpliceLeft**  
+**Column17: SpliceLeft**  
 This is the number of reads that map the 5' flanking exon surrounding the intron and to another exon within the same gene.
 
-**18th: SpliceRight**  
+**Column18: SpliceRight**  
 This is the number of reads that map the 3' flanking exon surrounding the intron and to another exon within the same gene.
 
-**19th: SpliceExact**    
+**Column19: SpliceExact**    
 This is the number of reads that map across the 3' and 5' flanking exons.
 
-**20th: IRratio**  
+**Column20: IRratio**  
 IRratio = IntronDepth / (max(splices right , splices left) + IntronDepth)
 
-**21st: Warnings**  
+**Column21: Warnings**  
 The warining tag is generated from the values in the previous columns, and the cutoff is hard-coded. There are five possible warning tags, namely `LowCover`, `LowSplicing`, `MinorIsoform`, `NonUniformIntronCover` and `-`. Specifically,  
 ```
 LowCover: the overall sequencing depth for an event is low. 
