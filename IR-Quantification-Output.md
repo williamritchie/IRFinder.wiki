@@ -90,7 +90,7 @@ This is the number of reads that map across the 3' and 5' flanking exons.
 IRratio = IntronDepth / (max(splices right , splices left) + IntronDepth)
 
 **21st: Warnings**  
-The warining tag is generated from the values of previous columns, and the cutoff is hard-coded. There are five possible warning tags, namely `LowCover`, `LowSplicing`, `MinorIsoform`, `NonUniformIntronCover` and `-`. Specifically,  
+The warining tag is generated from the values in the previous columns, and the cutoff is hard-coded. There are five possible warning tags, namely `LowCover`, `LowSplicing`, `MinorIsoform`, `NonUniformIntronCover` and `-`. Specifically,  
 ```
 LowCover: the overall sequencing depth for an event is low. 
 Judgement: (Column19 + Column9) < 10   
