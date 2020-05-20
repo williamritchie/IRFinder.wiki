@@ -31,7 +31,7 @@ $ ln -s /FULL_PATH/downloads/Homo_sapiens.GRCh37.75.gtf REF/Human-hg19-release75
 $ bin/IRFinder -m BuildRefProcess -r REF/Human-hg19-release75 -e ... -b ... -R ...       #Build reference under BuildRefProcess mode
 ````
 * **`BuildRefFromSTARRef` mode: build a reference from local STAR reference**    
-In the above two modes, IRFinder builds reference starting by building a STAR transcriptome reference. If the STAR reference for the transcriptome of interest has already existed, IRFinder can take advantage of it and avoid rebuilding it. This also has the benefit of unifying IR analysis and other RNASeq analysis under the same transcriptome reference. This is done by `BuildRefFromSTARRef` mode.
+In the above two modes, IRFinder builds reference starting by building a STAR transcriptome reference. If the STAR reference for the transcriptome of interest has already existed, IRFinder can take advantage of it by `BuildRefFromSTARRef` mode, which avoids rebuilding the STAR reference and saves a significant amount of total preparation time.  
 ```
 bin/IRFinder -m BuildRefFromSTARRef -r REF/Human-hg19-release75 -x EXISTING_STAR_REFERENCE -e ... -b ... -R ...       #Build reference under BuildRefFromSTARRef mode
 ```  
