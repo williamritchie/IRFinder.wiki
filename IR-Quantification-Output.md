@@ -29,9 +29,7 @@ Number of reads mapped to splice junctions, in STAR junction output format. See 
 * `trim.log`    
 Trimming information implemented by IRFinder.    
 * `Unsorted.bam`    
-BAM output for STAR alignment, sorted by read names.    
-* `unsorted.frag.bam`    
-BAM output for STAR alignment, sorted by read names. Same as `Unsorted.bam` but the CIGAR string column is replaced by `*` to reduce file size. You can keep either this file or the `Unsorted.bam`. But please note, some other packages might need the CIGAR string to correctly read/process BAM file.    
+BAM output for STAR alignment, sorted by read names.       
 * `WARNINGS`      
 This file records suspicious issues when quantifying IR using your input file.    
 
