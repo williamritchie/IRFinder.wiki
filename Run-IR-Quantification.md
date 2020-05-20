@@ -34,7 +34,7 @@ Please note, under `FASTQ` mode, IRFinder uses the following STAR arguments to a
 --readFilesIn
 --readFilesCommand
 ```
-It is possible to parse user-defined additional STAR arguments by `-y` option under `FASTQ` mode, for example the following command will tell STAR alignment only consider reads whose mapping ratio is above 0.8 (so to IR quantification):
+It is possible to parse user-defined additional STAR arguments by `-y` option under `FASTQ` mode. For example the following command will tell STAR alignment only consider reads whose mapping ratio is above 0.8, so IRFinder will only quantify IR on those reads:
 ```
 $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \    
   -a AGATCGGAAG AGATCGGAAG \    
