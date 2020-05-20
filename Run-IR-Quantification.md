@@ -1,7 +1,7 @@
 Either FASTQ files or BAM files can be used by IRFinder to quantify IR.
 
-## FASTQ Mode (default) 
-This mode provides an end-to-end IR measurement. It aligns FASTQ reads against STAR reference while quantifies IR on the fly. This mode generates both an alignment file (unsorted BAM) and IR analysis results. 
+## FastQ Mode (default) 
+This mode provides an end-to-end IR measurement. It aligns FastQ reads against STAR reference while quantifies IR on the fly. This mode generates both an alignment file (unsorted BAM) and IR analysis results. 
 ```
 $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \    
   SRR900288_1.fastq SRR900288_2.fastq
@@ -21,7 +21,7 @@ $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \
   -a AGATCGGAAG \    
   SRR900288.fastq
 ```
-Please note, under `FASTQ` mode, IRFinder uses the following STAR arguments to align the RNASeq reads while calculating IR:
+Please note, under `FastQ` mode, IRFinder uses the following STAR arguments to align the RNASeq reads while calculating IR:
 ```
 --genomeLoad
 --runThreadN
@@ -35,7 +35,7 @@ Please note, under `FASTQ` mode, IRFinder uses the following STAR arguments to a
 --readFilesIn
 --readFilesCommand
 ```
-It is possible to parse user-defined additional STAR arguments by `-y` option under `FASTQ` mode. For example, the following command tells STAR alignment to only consider reads whose mismatch ratio is below 0.2, so that IRFinder will only quantify IR on those reads:
+It is possible to parse user-defined additional STAR arguments by `-y` option under `FastQ` mode. For example, the following command tells STAR alignment to only consider reads whose mismatch ratio is below 0.2, so that IRFinder will only quantify IR on those reads:
 ```
 $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \    
   -a AGATCGGAAG AGATCGGAAG \    
