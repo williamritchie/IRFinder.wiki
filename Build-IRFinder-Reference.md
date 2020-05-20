@@ -45,7 +45,7 @@ bin/IRFinder -m BuildRefFromSTARRef -r REF/Human-hg19-release75 -x EXISTING_STAR
 -f PATH_OF_FASTA \
 -g PATH_OF_GTF
 ```
-
+    
 ## Using Customized GTF    
 IRFinder supports using a customized GTF/GFF/GFF3 file to prepare reference, if it follows the following rules:    
 For a GTF file, it must have the following attributions: `gene_name`, `gene_id`, `transcript_id`, `transcript_biotype` and `gene_biotype`.  
