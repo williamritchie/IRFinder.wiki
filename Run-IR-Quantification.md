@@ -20,6 +20,28 @@ $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \
   -a AGATCGGAAG \    
   SRR900288.fastq
 ```
+Please note, under `FASTQ` mode, IRFinder uses the following STAR arguments to align the RNASeq reads while calculating IR:
+```
+--genomeLoad
+--runThreadN
+--genomeDir
+--outFilterMultimapNmax 1
+--outSAMstrandField intronMotif
+--outFileNamePrefix
+--outSAMunmapped None
+--outSAMtype BAM Unsorted
+--outStd BAM_Unsorted
+--readFilesIn
+--readFilesCommand
+```
+It is possible to parse user-defined additional STAR arguments by `-y` option under `FASTQ` mode, for example the following command will tell STAR alignment only consider reads whose mapping ratio is above 0.8 (so to IR quantification):
+```
+$ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \    
+  -a AGATCGGAAG AGATCGGAAG \    
+  -y "--outFilterMismatchNoverLmax 0.2" \
+  SRR900288_1.fastq SRR900288_2.fastq
+```
+
 If you encountered [this issue](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-2-broken-pipe---gzip--cd-1-xxxxx-segmentation-fault-or-error-irfinder-appears-not-to-have-completed-it-appears-an-unknown-component-crashed) described in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session, please first try the solution provided there. 
 
 ### BAM Mode (`-m BAM`)
