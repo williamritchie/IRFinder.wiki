@@ -46,6 +46,7 @@ If you encountered [this issue](https://github.com/williamritchie/IRFinder/wiki/
 
 ## BAM Mode (`-m BAM`)
 We highly recommend using `BAM` mode if you have already aligned your RNASeq by STAR. In this mode, IRFinder directly quantifies IR without re-align the reads again. This benefits the analysis consistency that all the results, including those from IRFinder and other RNASeq-related analysis, derived from the same alignment. This is because the default STAR call by IRFinder  might be different from the STAR call in your original alignment, as aforementioned.   
+    
 The following command will implement IR quantification on a BAM file and save the results in the new `SRR900288_irfinder` folder, defined by `-d` option.     
 ```
 $ bin/IRFinder -m BAM -r REF/Human-hg19-release75 -d SRR900288_irfinder \    
