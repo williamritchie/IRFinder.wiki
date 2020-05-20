@@ -6,7 +6,8 @@
 
 **Dependencies**
 * Perl >= 5.0    
-* STAR >= 2.4.0h     
+* STAR >= 2.4.0h   
+* Samtools >= 1.0      
 * Bedtools >= 2.20    
       
     
