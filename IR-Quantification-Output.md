@@ -17,19 +17,19 @@ Standard error during IRFinder execution.
 * `irfinder.stdout`    
 Standard output during IRFinder execution.    
 * `Log.final.out`    
-`FASTQ` mode only. STAR alignment final output log file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
+STAR alignment final output log file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details. `FASTQ` mode only.    
 * `Log.out`    
-`FASTQ` mode only. STAR execution log file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
+STAR execution log file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details. `FASTQ` mode only.     
 * `Log.progress.out`    
-`FASTQ` mode only. STAR execution progress log file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
+STAR execution progress log file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details. `FASTQ` mode only.     
 * `Log.std.out`    
-`FASTQ` mode only. STAR execution standard output file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
+STAR execution standard output file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details. `FASTQ` mode only.     
 * `SJ.out.tab`   
-`FASTQ` mode only. Number of reads mapped to splice junctions, in STAR junction output format. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
+Number of reads mapped to splice junctions, in STAR junction output format. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details. `FASTQ` mode only.     
 * `trim.log`    
-`FASTQ` mode only when `-a` is not set to `none`. Trimming information implemented by IRFinder.    
+Trimming information implemented by IRFinder. `FASTQ` mode only when `-a` is not set to `none`.    
 * `Unsorted.bam`    
-`FASTQ` mode only. BAM output for STAR alignment, sorted by read names.       
+BAM output for STAR alignment, sorted by read names. `FASTQ` mode only.        
 * `WARNINGS`      
 This file records suspicious issues when quantifying IR using your input file.    
 
