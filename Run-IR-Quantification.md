@@ -1,6 +1,7 @@
 Either FASTQ files or BAM files can be used by IRFinder to quantify IR.
 
 ## FASTQ Mode (default) 
+This mode provides an end-to-end analysis of IR measurement. It aligns FASTQ reads against STAR reference while quantifies IR on the fly. This mode generates both an alignment file (unsorted BAM) and IR results. 
 ```
 $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \    
   SRR900288_1.fastq SRR900288_2.fastq
