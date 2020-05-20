@@ -17,7 +17,7 @@ $ bin/IRFinder -m BuildRef -r REF/Human-hg19-release75 \
 ``` 
 This will build a reference for IRFinder in REF/Human-hg19-release75, based on GRCh37 (hg19) and the Ensembl release 75 gene annotations.   
 
-* **Build a reference from local files**  
+* **Build a reference from local FASTA and GTF files**  
 Otherwise, one can build reference from local files if the genome FASTA file and transcriptome GTF file have already been downloaded and unzipped:
 e.g.: for `downloads/Homo_sapiens.GRCh37.75.fasta` and `downloads/Homo_sapiens.GRCh37.75.gtf`
 ````
@@ -36,4 +36,17 @@ introns.unique.bed
 ref-cover.bed
 ref-read-continues.ref
 ref-sj.ref
+```
+* **Build a reference from local STAR reference**
+IRFinder builds reference through three phases, namely "STAR reference preparation", "Mapability Calculation" and "IRFinder reference preparation". If the STAR reference for the transcriptome of interest has already been built, IRFinder can take advantage of it and only performs phase 2 and 3. This also has the benefit of unifying IR analysis and other RNASeq analysis under the same transcriptome reference. This is done by `BuildRefFromSTARRef` mode.
+```
+bin/IRFinder -m BuildRefFromSTARRef -r REF/Human-hg19-release75 -x EXISTING_STAR_REFERENCE -e ... -b ... -R ...       #Build reference under BuildRefFromSTARRef mode
+```  
+Please note: by default, `BuildRefFromSTARRef` mode automatically looks for the original FASTA and GTF files used to generate the `EXISTING_STAR_REFERENCE`. Specifically, IRFinder investigates 'genomeParameters.txt' in `EXISTING_STAR_REFERENCE` folder. If both files can be located, IRFinder will continue to generate reference, ignoring '-f' and '-g' options. If either file is missing, IRFinder will quit and you have to re-run it by giving both '-f' and '-g' options:
+```
+#If the original FASTA and GTF files used to generate EXISTING_STAR_REFERENCE can not be found.
+#user has to feed both files manually
+bin/IRFinder -m BuildRefFromSTARRef -r REF/Human-hg19-release75 -x EXISTING_STAR_REFERENCE \
+-f PATH_OF_FASTA \
+-g PATH_OF_GTF
 ```
