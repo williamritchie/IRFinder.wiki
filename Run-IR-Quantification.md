@@ -53,5 +53,5 @@ $ bin/IRFinder -m BAM -r REF/Human-hg19-release75 -d SRR900288_irfinder \
 ```
 **WARNINGS for Input BAM**     
 * For **paired-end library**, the input BAM file **MUST NOT** be sorted by coordinates. Please use unsorted (name-sorted) BAM instead. 
-* To keep the consistency with other analysis results, please make sure IRFinder reference is built on the same genome FASTA and the same GTF annotation that generated the input BAM file. 
+* To keep the consistency with other analysis results, please make sure IRFinder reference is built on the same genome FASTA and the same GTF annotation that generated the input BAM file.      
 If you found [no read mapped](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-3-no-read-mapped-in-the-bam-mode) after the BAM-mode analysis as described in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session, please first try the solution provided there.   
