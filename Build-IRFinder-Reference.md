@@ -6,7 +6,7 @@ Before running IR analysis, a IRFinder reference is required. The details of the
 
 Building IRFinder reference can be done in any of the following mode:  
 
-### `BuildRef` mode: build a reference from Ensembl FTP site**  
+### `BuildRef` mode: build a reference from Ensembl FTP site  
 e.g.: for Human GRCh37 (hg19): [For other species and genomes click [here](http://mimirna.centenary.org.au/irfinder/genomes.html)]  
 ```
 $ bin/IRFinder -m BuildRef -r REF/Human-hg19-release75 \      
@@ -17,7 +17,7 @@ $ bin/IRFinder -m BuildRef -r REF/Human-hg19-release75 \
 ``` 
 This will build a reference for IRFinder in REF/Human-hg19-release75, based on GRCh37 (hg19) and the Ensembl release 75 gene annotations.   
 
-### `BuildRefProcess` mode: build a reference from local FASTA and GTF files**  
+### `BuildRefProcess` mode: build a reference from local FASTA and GTF files  
 Otherwise, one can build reference from local files if the genome FASTA file and transcriptome GTF file have already been downloaded and unzipped:
 e.g.: for `downloads/Homo_sapiens.GRCh37.75.fasta` and `downloads/Homo_sapiens.GRCh37.75.gtf`
 ````
@@ -30,7 +30,7 @@ $ ln -s /FULL_PATH/downloads/Homo_sapiens.GRCh37.75.gtf REF/Human-hg19-release75
 
 $ bin/IRFinder -m BuildRefProcess -r REF/Human-hg19-release75 -e ... -b ... -R ...       #Build reference under BuildRefProcess mode
 ````
-### `BuildRefFromSTARRef` mode: build a reference from local STAR reference**    
+### `BuildRefFromSTARRef` mode: build a reference from local STAR reference    
 In the above two modes, IRFinder builds reference starting by building a STAR transcriptome reference. If the STAR reference for the transcriptome of interest has already existed, IRFinder can take advantage of it by `BuildRefFromSTARRef` mode, which avoids rebuilding the STAR reference and saves a significant amount of total preparation time.  
 ```
 bin/IRFinder -m BuildRefFromSTARRef -r REF/Human-hg19-release75 -x EXISTING_STAR_REFERENCE -e ... -b ... -R ...       #Build reference under BuildRefFromSTARRef mode
