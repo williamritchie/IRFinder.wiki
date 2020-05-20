@@ -24,7 +24,10 @@ e.g.: for `downloads/Homo_sapiens.GRCh37.75.fasta` and `downloads/Homo_sapiens.G
 $ mkdir REF/Human-hg19-release75                                                         #This must be a new/clean folder
 $ ln -s /FULL_PATH/downloads/Homo_sapiens.GRCh37.75.fasta REF/Human-hg19-release75/genome.fa        #File name MUST be "genome.fa". Case-sensitive. FULL PATH of the original file must be given to make link work.
 $ ln -s /FULL_PATH/downloads/Homo_sapiens.GRCh37.75.gtf REF/Human-hg19-release75/transcripts.gtf  #File name MUST be "transcripts.gtf". Case-sensitive. FULL PATH of the original file must be given to make link work. 
-# Alternatively, copy the fasta and gtf file into the folder also works. Again, file names must be "genome.fa" and "transcripts.gtf".
+
+# Alternatively, copy the fasta and gtf file into the folder also works. Again, file names must be "genome.fa" and 
+"transcripts.gtf".
+
 $ bin/IRFinder -m BuildRefProcess -r REF/Human-hg19-release75 -e ... -b ... -R ...       #Build reference under BuildRefProcess mode
 ````
 * **`BuildRefFromSTARRef` mode: build a reference from local STAR reference**    
@@ -37,6 +40,7 @@ Please note: by default, `BuildRefFromSTARRef` mode automatically looks for the 
 # If the original FASTA and GTF files used to generate EXISTING_STAR_REFERENCE can not be found,
 # users can feed both files manually
 # WARNING: users MUST make sure that the manually parsed FASTA and GTF are compatible with EXISTING_STAR_REFERENCE
+
 bin/IRFinder -m BuildRefFromSTARRef -r REF/Human-hg19-release75 -x EXISTING_STAR_REFERENCE \
 -f PATH_OF_FASTA \
 -g PATH_OF_GTF
