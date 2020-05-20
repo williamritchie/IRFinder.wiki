@@ -38,7 +38,7 @@ ref-read-continues.ref
 ref-sj.ref
 ```
 * **`BuildRefFromSTARRef` mode: build a reference from local STAR reference**    
-IRFinder builds reference through three phases, namely "STAR reference preparation", "Mapability Calculation" and "IRFinder reference preparation". If the STAR reference for the transcriptome of interest has already been built, IRFinder can take advantage of it and only performs phase 2 and 3. This also has the benefit of unifying IR analysis and other RNASeq analysis under the same transcriptome reference. This is done by `BuildRefFromSTARRef` mode.
+In the above two modes, IRFinder builds reference starting by building a STAR transcriptome reference. If the STAR reference for the transcriptome of interest has already existed, IRFinder can take advantage of it and avoid rebuilding it. This also has the benefit of unifying IR analysis and other RNASeq analysis under the same transcriptome reference. This is done by `BuildRefFromSTARRef` mode.
 ```
 bin/IRFinder -m BuildRefFromSTARRef -r REF/Human-hg19-release75 -x EXISTING_STAR_REFERENCE -e ... -b ... -R ...       #Build reference under BuildRefFromSTARRef mode
 ```  
