@@ -1,6 +1,6 @@
 Either FASTQ files or BAM files can be used by IRFinder to quantify IR.
 
-### FASTQ Mode (default) 
+## FASTQ Mode (default) 
 ```
 $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \    
   SRR900288_1.fastq SRR900288_2.fastq
@@ -44,7 +44,8 @@ $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \
 
 If you encountered [this issue](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-2-broken-pipe---gzip--cd-1-xxxxx-segmentation-fault-or-error-irfinder-appears-not-to-have-completed-it-appears-an-unknown-component-crashed) described in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session, please first try the solution provided there. 
 
-### BAM Mode (`-m BAM`)
+## BAM Mode (`-m BAM`)
+We highly recommend using `BAM` mode if you have already aligned your RNASeq by STAR. IRFinder will directly quantify IR without re-align the reads again. This benefits the analysis consistency that all the results, including those from IRFinder and other RNASeq-related analysis, derived from the same alignment.  
 **WARNINGS for Input BAM**     
 * For **paired-end library**, the input BAM file **MUST NOT** be sorted by coordinates. Please use unsorted (name-sorted) BAM instead. 
 * To keep the consistency with other analysis results, please make sure IRFinder reference is built on the same genome FASTA and the same GTF annotation that generated the input BAM file.     
@@ -54,4 +55,4 @@ The following command will implement IR quantification on a BAM file and save th
 $ bin/IRFinder -m BAM -r REF/Human-hg19-release75 -d SRR900288_irfinder \    
   Unsorted.bam
 ```
-If you found [no read mapped](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-3-no-read-mapped-in-the-bam-mode) after the BAM-mode analysis as described in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session, please first try the solution provided there. 
+If you found [no read mapped](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-3-no-read-mapped-in-the-bam-mode) after the BAM-mode analysis as described in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session, please first try the solution provided there.   
