@@ -17,19 +17,19 @@ Standard error during IRFinder execution.
 * `irfinder.stdout`    
 Standard output during IRFinder execution.    
 * `Log.final.out`    
-STAR alignment final output log file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
+`FASTQ` mode only. STAR alignment final output log file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
 * `Log.out`    
-STAR execution log file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
+`FASTQ` mode only. STAR execution log file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
 * `Log.progress.out`    
-STAR execution progress log file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
+`FASTQ` mode only. STAR execution progress log file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
 * `Log.std.out`    
-STAR execution standard output file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
+`FASTQ` mode only. STAR execution standard output file. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
 * `SJ.out.tab`   
-Number of reads mapped to splice junctions, in STAR junction output format. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
+`FASTQ` mode only. Number of reads mapped to splice junctions, in STAR junction output format. See [STAR manual](https://github.com/alexdobin/STAR/blob/master/doc/STARmanual.pdf) for details.    
 * `trim.log`    
-Trimming information implemented by IRFinder.    
+`FASTQ` mode only when `-a` is not set to `none`. Trimming information implemented by IRFinder.    
 * `Unsorted.bam`    
-BAM output for STAR alignment, sorted by read names.       
+`FASTQ` mode only. BAM output for STAR alignment, sorted by read names.       
 * `WARNINGS`      
 This file records suspicious issues when quantifying IR using your input file.    
 
