@@ -45,7 +45,7 @@ $ bin/IRFinder -r REF/Human-hg19-release75 -d SRR900288_irfinder \
 If you encountered [this issue](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-2-broken-pipe---gzip--cd-1-xxxxx-segmentation-fault-or-error-irfinder-appears-not-to-have-completed-it-appears-an-unknown-component-crashed) described in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session, please first try the solution provided there. 
 
 ## BAM Mode (`-m BAM`)
-We highly recommend using `BAM` mode if you have already aligned your RNASeq by STAR. IRFinder will directly quantify IR without re-align the reads again. This benefits the analysis consistency that all the results, including those from IRFinder and other RNASeq-related analysis, derived from the same alignment.  
+We highly recommend using `BAM` mode if you have already aligned your RNASeq by STAR. In this mode, IRFinder directly quantifies IR without re-align the reads again. This benefits the analysis consistency (e.g. the default STAR call by IRFinder  might be different from the STAR call in your original alignment) that all the results, including those from IRFinder and other RNASeq-related analysis, derived from the same alignment.  
 **WARNINGS for Input BAM**     
 * For **paired-end library**, the input BAM file **MUST NOT** be sorted by coordinates. Please use unsorted (name-sorted) BAM instead. 
 * To keep the consistency with other analysis results, please make sure IRFinder reference is built on the same genome FASTA and the same GTF annotation that generated the input BAM file.     
