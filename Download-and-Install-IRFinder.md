@@ -13,14 +13,14 @@
     
 ### Download ([Releases](https://github.com/williamritchie/IRFinder/releases))
 ```
-wget https://github.com/williamritchie/IRFinder/archive/v1.2.6.tar.gz
-tar -zxvf v1.2.6.tar.gz
+wget https://github.com/williamritchie/IRFinder/archive/v1.3.0.tar.gz
+tar -zxvf v1.3.0.tar.gz
 ```
 
 ### Installation  
 On most machines, IRFinder can run out of box. You only need to give execution permissions to IRFinder scripts and you're ready to go.    
 ```
-chmod -R a+x IRFinder-1.2.6/bin
+chmod -R a+x IRFinder-1.3.0/bin
 ``` 
    
 ### Compilation [optional]   
