@@ -46,6 +46,10 @@ bin/IRFinder -m BuildRefFromSTARRef -r REF/Human-hg19-release75 -x EXISTING_STAR
 -g PATH_OF_GTF
 ```
 
+### About Customized GTF    
+
+    
+### IRFinder reference files    
 After building the reference, if you found any of the following file (inside `IRFinder` folder in the reference directory) was empty, please refer to [Issue 1](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-1-empty-reference-files-in-the-irfinder-folder) in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session for details. 
 ```
 exclude.directional.bed
