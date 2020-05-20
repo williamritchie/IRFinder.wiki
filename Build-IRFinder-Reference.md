@@ -1,4 +1,4 @@
-### Building reference
+## Building reference
 Before running IR analysis, a IRFinder reference is required. The details of the process is described as following:    
 * All potential introns are extracted from the GTF, being the region between two exons in any transcript. Regions covered by a gtf feature within each intron are then excluded as they are likely to confound accurate measurement of true intron level. 
 * For directional sequencing, only features on the same strand as the intron are excluded. For non-directional sequencing, exclusions are omnidirectional. Regions of poor unique mappability are determined by mapping synthetic reads to the genome. Synthetic reads are 70bp single end, stepped at 10bp across the entire reference genome. 
@@ -46,14 +46,14 @@ bin/IRFinder -m BuildRefFromSTARRef -r REF/Human-hg19-release75 -x EXISTING_STAR
 -g PATH_OF_GTF
 ```
 
-### About Customized GTF    
+## About Customized GTF    
 IRFinder supports using a customized GTF/GFF/GFF3 file to prepare reference, if it follows the following rules:    
 For a GTF file, it must have the following attributions: `gene_name`, `gene_id`, `transcript_id`, `transcript_biotype` and `gene_biotype`.  
 For a GFF (version 2) file, it must have the following attributions: `ID`, `gene_id`, `transcript_id`, `transcript_biotype` and `gene_biotype`.    
 For a GFF3 file, it must have the following attributions: `Name`, `gene_id`, `transcript_id`, `transcript_biotype` and `gene_biotype`.    
 Please also note, only genes with `transcript_biotype` attributes assigned to `protein_coding` or `processed_transcript` are considered for intron retention measurements.    
     
-### IRFinder reference files    
+## IRFinder reference files    
 After building the reference, if you found any of the following file (inside `IRFinder` folder in the reference directory) was empty, please refer to [Issue 1](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-1-empty-reference-files-in-the-irfinder-folder) in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session for details. 
 ```
 exclude.directional.bed
