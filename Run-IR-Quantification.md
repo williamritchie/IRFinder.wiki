@@ -50,9 +50,11 @@ If you encountered [this issue](https://github.com/williamritchie/IRFinder/wiki/
     
 The following command will implement IR quantification on a BAM file and save the results in the new `SRR900288_irfinder` folder, defined by `-d` option.     
 ```
+#WARNING: for paired-end BAM input, it MUST be sorted by name (a.k.a unsorted).  
+
 $ bin/IRFinder -m BAM -r REF/Human-hg19-release75 -d SRR900288_irfinder \    
   Unsorted.bam
 ```
-**Warnings:** for **paired-end library**, the input BAM file **MUST NOT** be sorted by coordinates. Please use unsorted (name-sorted) BAM instead.  
+
      
 If you found [no read mapped](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot#issue-3-no-read-mapped-in-the-bam-mode) after the BAM-mode analysis as described in the [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot) session, please first try the solution provided there.   
