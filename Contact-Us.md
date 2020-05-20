@@ -8,6 +8,7 @@ When reporting for issues, **PLEASE DO INCLUDE** the following information:
 3. GCC version
 4. GLIBC version. This might or might not be examed by `ldd --version` depending on your system setup
 5. STAR version
-6. Bedtools version
-7. The full IRFinder command you run that leads to your problem
-8. The entire error message
+6. Samtools version
+7. Bedtools version
+8. The full IRFinder command you run that leads to your problem
+9. The entire error message
