@@ -8,7 +8,18 @@ Before diving into IRFinder package, users might also consider [IRBase](http://m
 [IRBase](http://mimirna.centenary.org.au/irfinder/database/) allows users to either 1) enquire, visualize and download single-gene IR results in a tissue/cell-type of interest, or 2) download transcriptome-wide IR results of a sample of interest.     
     
 ## IRFinder Manual
-Table of content 
+* [Manual Homepage](https://github.com/williamritchie/IRFinder/wiki/)   
+* [Download and Installation](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install-IRFinder) 
+* [Build Reference](https://github.com/williamritchie/IRFinder/wiki/Build-Reference)
+* [Trim Adaptors (optional)](https://github.com/williamritchie/IRFinder/wiki/Trim-Adaptor)
+* [Quantify IR](https://github.com/williamritchie/IRFinder/wiki/Quantify-IR)
+* [IRFinder Output](https://github.com/williamritchie/IRFinder/wiki/IRFinder-Output)   
+* [Differential IR Analysis](https://github.com/williamritchie/IRFinder/wiki/Differential-IR-Analysis)  
+    * [No replicates](https://github.com/williamritchie/IRFinder/wiki/No-Replicates-via-Audic-and-Claverie-Test)  
+    * [<=2 replicates](https://github.com/williamritchie/IRFinder/wiki/Small-Amounts-of-Replicates-via-Audic-and-Claverie-Test)  
+    * [>=3 replicates via GLM](https://github.com/williamritchie/IRFinder/wiki/Generalized-Linear-Model-with-Replicates)       
+* [Troubleshoot](https://github.com/williamritchie/IRFinder/wiki/Troubleshoot)    
+* [Contact Us](https://github.com/williamritchie/IRFinder/wiki/Contact-Us)
     
 ## Cite IRFinder    
 Middleton R*, Gao D*, Thomas A, Singh B, Au A, Wong JJ, Bomane A, Cosson B, Eyras E, Rasko JE, Ritchie W. **IRFinder: assessing the impact of intron retention on mammalian gene expression**. [Genome Biol. 2017 Mar 15;18(1):51](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-017-1184-4). doi: 10.1186/s13059-017-1184-4. [PubMed PMID: 28298237](https://www-ncbi-nlm-nih-gov.ezp-prod1.hul.harvard.edu/pubmed/28298237).
