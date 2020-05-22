@@ -9,7 +9,7 @@ Before diving into IRFinder package, users might also consider [IRBase](http://m
     
 ## IRFinder Manual
 * [Manual Homepage](https://github.com/williamritchie/IRFinder/wiki/)   
-* [Download and Installation](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install-IRFinder) 
+* [Download and Install](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install) 
 * [Build Reference](https://github.com/williamritchie/IRFinder/wiki/Build-Reference)
 * [Trim Adaptors (optional)](https://github.com/williamritchie/IRFinder/wiki/Trim-Adaptor)
 * [Quantify IR](https://github.com/williamritchie/IRFinder/wiki/Quantify-IR)
