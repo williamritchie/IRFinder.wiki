@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/williamritchie/IRFinder/wiki/)   
+* [Manual Homepage](https://github.com/williamritchie/IRFinder/wiki/)   
 * [Download and Installation](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install-IRFinder) 
 * [Build Reference](https://github.com/williamritchie/IRFinder/wiki/Build-IRFinder-Reference)
 * [Trim Adaptors (optional)](https://github.com/williamritchie/IRFinder/wiki/Trim-Adaptor)
