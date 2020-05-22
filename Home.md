@@ -7,7 +7,8 @@ IRFinder includes alignment via the STAR algorithm, quality controls on the samp
 Before diving into IRFinder package, users might also consider [IRBase](http://mimirna.centenary.org.au/irfinder/database/). It is a database for human IR inquiry and visualization, based upon pre-calculated IRFinder results from **over 2000** public available human RNA-Seq samples.     
 [IRBase](http://mimirna.centenary.org.au/irfinder/database/) allows users to either 1) enquire, visualize and download single-gene IR results in a tissue/cell-type of interest, or 2) download transcriptome-wide IR results of a sample of interest.     
     
-## IRFinder Manual
+## IRFinder Manual    
+Please use the Navigation Panel on the right side to switch between sections.    
 * [Manual Homepage](https://github.com/williamritchie/IRFinder/wiki/)   
 * [Download and Install](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install) 
 * [Build Reference](https://github.com/williamritchie/IRFinder/wiki/Build-Reference)
