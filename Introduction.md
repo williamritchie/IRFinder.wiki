@@ -8,8 +8,7 @@ Before diving into IRFinder package, users might also consider [IRBase](http://m
 [IRBase](http://mimirna.centenary.org.au/irfinder/database/) allows users to either 1) enquire, visualize and download single-gene IR results in a tissue/cell-type of interest, or 2) download transcriptome-wide IR results of a sample of interest.     
     
 ## IRFinder Manual
-Please use the **Navigation Panel** on the right side of this page to consult manual.    
-Please also be aware that **end-to-end analysis** requires at least **48GB of memory**. 
+Table of content 
     
 ## Cite IRFinder    
 Middleton R*, Gao D*, Thomas A, Singh B, Au A, Wong JJ, Bomane A, Cosson B, Eyras E, Rasko JE, Ritchie W. **IRFinder: assessing the impact of intron retention on mammalian gene expression**. [Genome Biol. 2017 Mar 15;18(1):51](https://genomebiology.biomedcentral.com/articles/10.1186/s13059-017-1184-4). doi: 10.1186/s13059-017-1184-4. [PubMed PMID: 28298237](https://www-ncbi-nlm-nih-gov.ezp-prod1.hul.harvard.edu/pubmed/28298237).
