@@ -8,7 +8,7 @@ Before diving into IRFinder package, users might also consider [IRBase](http://m
 [IRBase](http://mimirna.centenary.org.au/irfinder/database/) allows users to either 1) enquire, visualize and download single-gene IR results in a tissue/cell-type of interest, or 2) download transcriptome-wide IR results of a sample of interest.     
     
 ## IRFinder Manual    
-(Users can also use the Navigation Panel on the right side to switch between chapters.)  
+(Users can also use the Navigation Panel on the right side to switch between chapters)  
 * [Download and Install](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install) 
 * [Build Reference](https://github.com/williamritchie/IRFinder/wiki/Build-Reference)
 * [Trim Adaptors (optional)](https://github.com/williamritchie/IRFinder/wiki/Trim-Adaptor)
