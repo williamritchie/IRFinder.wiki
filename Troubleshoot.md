@@ -11,16 +11,16 @@ Broken pipe   gzip -cd "$1" XXXXX Segmentation fault
 ERROR: IRFinder appears not to have completed. It appears an unknown component crashed.
 ```
 
-This is a C error. Check your gcc version by `gcc --version` and GLIBC version by `ldd --version`. Make sure they meet the [minimal system requirements](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install-IRFinder#minimal-system-requirements). Then try `Step 1` below first:        
+This is a C error. Check your gcc version by `gcc --version` and GLIBC version by `ldd --version`. Make sure they meet the [minimal system requirements](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install#minimal-system-requirements). Then try `Step 1` below first:        
 Step 1: You can `cd` into `src/irfinder` in the IRFinder package folder and recompile IRFinder by `make clean; make`. If you can successfully compile without error, it should generate `irfinder` binary file in the folder. You need to replace the older version by `cp irfinder ../../bin/util/` and then go to Step 2.    
 
-If you encountered any problem, it's an indication of GCC/GLIBC incompatibility. Please first refer to the [Installation and Getting Started](https://github.com/williamritchie/IRFinder/wiki/Install-IRFinder-and-Quick-Examples#installation-optional) Session to see if it helps. Otherwise, please see how to [contact us](https://github.com/williamritchie/IRFinder/wiki/Contact-Us).     
+If you encountered any problem, it's an indication of GCC/GLIBC incompatibility. Please first refer to the [Installation and Getting Started](https://github.com/williamritchie/IRFinder/wiki/Install-IRFinder-and-Quick-Examples#installation-optional) Session to see if it helps. Otherwise, please see how to [contact us](https://github.com/williamritchie/IRFinder/wiki/Report-Bugs).     
 
 Step 2:  After `Step 1`, `cd` into `bin/util/` under IRFinder package folder. Then make a folder for testing purpose by `mkdir test`.  Make sure your BAM file is sorted by names instead of coordinates. And try to run the following:
 ```
 gzip -cd $BAMFILE | irfinder test $REF/IRFinder/ref-cover.bed $REF/IRFinder/ref-sj.ref $REF/IRFinder/ref-read-continues.ref $REF/IRFinder/ref-ROI.bed test/unsorted.frag.bam >> test/irfinder.stdout 2>> test/irfinder.stderr
 ```
-You'll need to replace `$BAMFILE` with the full path to your input BAM file (unsorted) and replace `$REF` with the full path to your IRFinder reference folder. This command is supposed to run the quantification directly using the binary core instead of the IRFinder wrapper, which will expose the true error message instead of a vague segamentation fault. And it will save the output under the folder `test`, which you can remove later. The execution might take a while. If you encountered any problem, it's an indication of GLIBC incompatibility and please see how to [contact us](https://github.com/williamritchie/IRFinder/wiki/Contact-Us).     
+You'll need to replace `$BAMFILE` with the full path to your input BAM file (unsorted) and replace `$REF` with the full path to your IRFinder reference folder. This command is supposed to run the quantification directly using the binary core instead of the IRFinder wrapper, which will expose the true error message instead of a vague segamentation fault. And it will save the output under the folder `test`, which you can remove later. The execution might take a while. If you encountered any problem, it's an indication of GLIBC incompatibility and please see how to [contact us](https://github.com/williamritchie/IRFinder/wiki/Report-Bugs).     
 
 ### Issue 3: No Read Mapped in the BAM Mode
 Please make sure your IR reference and your BAM file using the same format of chromosome identifier. Please note, Ensembl labels chromosomes as `1,2,3,....,X,Y` while UCSC labels chromosomes as `chr1,chr2,chr3,...chrX,chrY`. The two are not compatible.
