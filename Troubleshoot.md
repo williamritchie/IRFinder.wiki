@@ -4,11 +4,11 @@ This could be due to the following problem:
 2. Make sure your bedtools version is above 2.20. Older versions of bedtools miss some key functions required by IRFinder and some output formats are differentiated. 
 3. Also check the number of chromosomes in your reference FASTA file. IRFinder opens the temporary files as many as the amounts of chromosomes at the same time during the reference preparation stage. However, there is a limitation of how many files can be opened at once, depending on the system setup (check by `ulimit -n`). If the chromosome number was more than the system allowance, the IRFinder would fail to generate IR reference. You will need root permission to increase the system limit.    
     
-### Issue 2: Error Message reads like the below ones
+### Issue 2: Error Message during the quantification stage
+Your error message might or might not look like the below one: 
 ```
 ... version `GLIBCXX_xxx' not found ....
 ```
-
 Check your gcc version by `gcc --version` and GLIBC version by `ldd --version`. Make sure they meet the [minimal system requirements](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install#minimal-system-requirements). Then try `Step 1` below first:        
 Step 1: You can `cd` into `src/irfinder` in the IRFinder package folder and recompile IRFinder by `make clean; make`. If you can successfully compile without error, it should generate `irfinder` binary file in the folder. You need to replace the older version by `cp irfinder ../../bin/util/` and then go to Step 2.    
 
