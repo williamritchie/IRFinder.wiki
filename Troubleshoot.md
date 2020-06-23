@@ -9,12 +9,13 @@ Your error message might or might not look like the below one:
 ```
 ... version `GLIBCXX_xxx' not found ....
 ```
-To fix this, first check your GCC version by `gcc --version` and GLIBC version by `ldd --version` and make sure they meet the [minimal system requirements](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install#minimal-system-requirements). Then try `Step 1`:        
-Step 1: You can `cd` into `src/irfinder` in the IRFinder package folder and recompile IRFinder by `make clean; make`. If you can successfully compile without error, it should generate `irfinder` binary file in the folder. You need to replace the older version by `cp irfinder ../../bin/util/` and then go to Step 2.    
+To fix this, first check your GCC version by `gcc --version` and GLIBC version by `ldd --version` and make sure they meet the [minimal system requirements](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install#minimal-system-requirements). Then try `Step 1`:    
+         
+`Step 1`: You can `cd` into `src/irfinder` in the IRFinder package folder and recompile IRFinder by `make clean; make`. If you can successfully compile without error, it should generate `irfinder` binary file in the folder. You need to replace the older version by `cp irfinder ../../bin/util/` and then go to `Step 2`.    
 
 If you encountered any problem, it's an indication of GCC/GLIBC incompatibility. Please first refer to the [Compilation](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install#compilation-optional) Session to see if it helps. Otherwise, please see how to [contact us](https://github.com/williamritchie/IRFinder/wiki/Report-Bugs).     
 
-Step 2:  After `Step 1`, `cd` into `bin/util/` under IRFinder package folder. Then make a folder for testing purpose by `mkdir test`.  Make sure your BAM file is sorted by names instead of coordinates. And try to run the following:
+`Step 2`:  After `Step 1`, `cd` into `bin/util/` under IRFinder package folder. Then make a folder for testing purpose by `mkdir test`.  Make sure your BAM file is sorted by names instead of coordinates. And try to run the following:
 ```
 gzip -cd $BAMFILE | irfinder test $REF/IRFinder/ref-cover.bed $REF/IRFinder/ref-sj.ref $REF/IRFinder/ref-read-continues.ref $REF/IRFinder/ref-ROI.bed test/unsorted.frag.bam >> test/irfinder.stdout 2>> test/irfinder.stderr
 ```
