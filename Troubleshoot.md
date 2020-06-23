@@ -6,12 +6,10 @@ This could be due to the following problem:
     
 ### Issue 2: Error Message reads like the below ones
 ```
-Broken pipe   gzip -cd "$1" XXXXX Segmentation fault
-[Serveral other lines]
-ERROR: IRFinder appears not to have completed. It appears an unknown component crashed.
+... version `GLIBCXX_xxx' not found ....
 ```
 
-This is a C error. Check your gcc version by `gcc --version` and GLIBC version by `ldd --version`. Make sure they meet the [minimal system requirements](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install#minimal-system-requirements). Then try `Step 1` below first:        
+Check your gcc version by `gcc --version` and GLIBC version by `ldd --version`. Make sure they meet the [minimal system requirements](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install#minimal-system-requirements). Then try `Step 1` below first:        
 Step 1: You can `cd` into `src/irfinder` in the IRFinder package folder and recompile IRFinder by `make clean; make`. If you can successfully compile without error, it should generate `irfinder` binary file in the folder. You need to replace the older version by `cp irfinder ../../bin/util/` and then go to Step 2.    
 
 If you encountered any problem, it's an indication of GCC/GLIBC incompatibility. Please first refer to the [Compilation](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install#compilation-optional) Session to see if it helps. Otherwise, please see how to [contact us](https://github.com/williamritchie/IRFinder/wiki/Report-Bugs).     
