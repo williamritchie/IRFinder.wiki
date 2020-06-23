@@ -9,7 +9,7 @@ Your error message might or might not look like the below one:
 ```
 ... version `GLIBCXX_xxx' not found ....
 ```
-Check your gcc version by `gcc --version` and GLIBC version by `ldd --version`. Make sure they meet the [minimal system requirements](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install#minimal-system-requirements). Then try `Step 1` below first:        
+To fix this, first check your GCC version by `gcc --version` and GLIBC version by `ldd --version` and make sure they meet the [minimal system requirements](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install#minimal-system-requirements). Then try `Step 1`:        
 Step 1: You can `cd` into `src/irfinder` in the IRFinder package folder and recompile IRFinder by `make clean; make`. If you can successfully compile without error, it should generate `irfinder` binary file in the folder. You need to replace the older version by `cp irfinder ../../bin/util/` and then go to Step 2.    
 
 If you encountered any problem, it's an indication of GCC/GLIBC incompatibility. Please first refer to the [Compilation](https://github.com/williamritchie/IRFinder/wiki/Download-and-Install#compilation-optional) Session to see if it helps. Otherwise, please see how to [contact us](https://github.com/williamritchie/IRFinder/wiki/Report-Bugs).     
