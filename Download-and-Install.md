@@ -28,6 +28,7 @@ A new compilation of IRFinder core binary can be done using the source code comi
 
 ```
 cd src/irfinder
+make clean
 make
 cp irfinder ../../bin/util
 ```
