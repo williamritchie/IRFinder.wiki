@@ -1,8 +1,8 @@
 ### Minimal System Requirements     
 **OS**
-* Linux distro (Compatibility on MacOS is NOT guaranteed. Windows is NOT supported)   
-* GCC >= 4.9.0    
-* GLIBC >= 2.14    
+* Linux distro (Compatibility on MacOS is NOT guaranteed. Windows is NOT supported)    
+* GLIBC >= 2.14
+* GCC >= 4.9.0       
 
 **Dependencies**
 * Perl >= 5.0    
