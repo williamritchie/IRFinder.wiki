@@ -7,7 +7,7 @@ Before running IR analysis, a IRFinder reference is required. The details of the
 Building IRFinder reference can be done in any of the following mode:  
 
 ### 1. `BuildRef` Mode: build a reference from Ensembl FTP site  
-Under this mode, IRFinder requires an Ensembl FTP address to the GTF file of the genome. For example, the following command will build a reference for IRFinder in REF/Human-GRCh38-release100, based on GRCh38 and the Ensembl release 100 gene annotations.
+Under this mode, IRFinder requires an Ensembl FTP address to the GTF file of the genome. For example, the following command will build a reference for IRFinder in `REF/Human-GRCh38-release100`, based on the Ensembl human genome GRCh38 and the Release 100 of gene annotations.
 ```
 $ bin/IRFinder -m BuildRef -r REF/Human-GRCh38-release100 \      
     -e REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz \           
