@@ -11,7 +11,7 @@ Under this mode, IRFinder requires an Ensembl FTP address to the GTF file of the
 ```
 $ bin/IRFinder -m BuildRef -r REF/Human-GRCh38-release100 \      
     -e REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz \           
-    -b REF/extra-input-files/Human_hg38_nonPolyA_ROI.bed     
+    -b REF/extra-input-files/Human_hg38_nonPolyA_ROI.bed \     
     ftp://ftp.ensembl.org/pub/release-100/gtf/homo_sapiens/Homo_sapiens.GRCh38.100.gtf.gz
 ``` 
 Note, the `-e`, `-b` and `-R` arguments are optional. IRFinder provides command ERCC sequences at `REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz`, which can be applied on any genome via `-e` option. IRFinder also provides files for `-b` and `-R` in `REF/extra-input-files` folder, but they are only applicable on Ensembl human genome GRCh37 only.    
