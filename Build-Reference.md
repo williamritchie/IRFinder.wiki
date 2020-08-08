@@ -47,7 +47,9 @@ Please note: by default, `BuildRefFromSTARRef` mode automatically looks for the 
 
 $ bin/IRFinder -m BuildRefFromSTARRef -r REF/Human-GRCh38-release100 -x EXISTING_STAR_REFERENCE \
   -f FULL_PATH_OF_FASTA \
-  -g FULL_PATH_OF_GTF
+  -g FULL_PATH_OF_GTF \    
+  -e REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz \        
+  -b REF/extra-input-files/Human_hg38_nonPolyA_ROI.bed    
 ```
     
 ## Using Customized GTF    
