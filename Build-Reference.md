@@ -14,7 +14,7 @@ $ bin/IRFinder -m BuildRef -r REF/Human-GRCh38-release100 \
     -b REF/extra-input-files/Human_hg38_nonPolyA_ROI.bed \     
     ftp://ftp.ensembl.org/pub/release-100/gtf/homo_sapiens/Homo_sapiens.GRCh38.100.gtf.gz
 ``` 
-Note, the `-e`, `-b` and `-R` arguments are optional. IRFinder provides command ERCC sequences at `REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz`, which can be applied on any genome via `-e` option. IRFinder also provides files for `-b` and `-R` in `REF/extra-input-files` folder, but they are genome-specific.    
+Note, the `-e`, `-b` and `-R` arguments are optional. IRFinder provides command ERCC sequences at `REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz`, which can be applied on any genome via `-e` option. IRFinder also provides BED files for `-b` and `-R` in `REF/extra-input-files` folder, but they are genome-specific.    
     
 ### 2. `BuildRefProcess` Mode: build a reference from local FASTA and GTF files  
 Otherwise, one can build reference from local files if the genome FASTA file and transcriptome GTF file have already been downloaded and unzipped:
@@ -35,7 +35,9 @@ $ bin/IRFinder -m BuildRefProcess -r REF/Human-GRCh37-release75 \
 ### 3. `BuildRefFromSTARRef` Mode: build a reference from local STAR reference    
 In the above two modes, IRFinder builds reference starting by building a STAR transcriptome reference. If the STAR reference for the transcriptome of interest has already existed, IRFinder can take advantage of it by `BuildRefFromSTARRef` mode, which avoids rebuilding the STAR reference and saves a significant amount of total preparation time.  
 ```
-$ bin/IRFinder -m BuildRefFromSTARRef -r REF/Human-hg19-release75 -x EXISTING_STAR_REFERENCE -e ... -b ... -R ...       #Build reference under BuildRefFromSTARRef mode
+$ bin/IRFinder -m BuildRefFromSTARRef -r REF/Human-GRCh38-release100 -x EXISTING_STAR_REFERENCE \    
+  -e REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz \        
+  -b REF/extra-input-files/Human_hg38_nonPolyA_ROI.bed           
 ```  
 Please note: by default, `BuildRefFromSTARRef` mode automatically looks for the original FASTA and GTF files used to generate the `EXISTING_STAR_REFERENCE`. Specifically, IRFinder investigates 'genomeParameters.txt' in `EXISTING_STAR_REFERENCE` folder. If both files can be located, IRFinder will continue to generate reference, ignoring '-f' and '-g' options. If either file is missing, IRFinder will quit and you have to re-run it by giving both '-f' and '-g' options:
 ```
@@ -43,7 +45,7 @@ Please note: by default, `BuildRefFromSTARRef` mode automatically looks for the 
 # users can feed both files manually
 # WARNING: users MUST make sure that the manually parsed FASTA and GTF are compatible with EXISTING_STAR_REFERENCE
 
-$ bin/IRFinder -m BuildRefFromSTARRef -r REF/Human-hg19-release75 -x EXISTING_STAR_REFERENCE \
+$ bin/IRFinder -m BuildRefFromSTARRef -r REF/Human-GRCh38-release100 -x EXISTING_STAR_REFERENCE \
   -f FULL_PATH_OF_FASTA \
   -g FULL_PATH_OF_GTF
 ```
