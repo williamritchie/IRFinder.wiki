@@ -21,14 +21,14 @@ Note: In `BuildRef` mode, IRFinder requires an Ensembl FTP address to the GTF fi
 Otherwise, one can build reference from local files if the genome FASTA file and transcriptome GTF file have already been downloaded and unzipped:
 e.g.: for `downloads/Homo_sapiens.GRCh37.75.fasta` and `downloads/Homo_sapiens.GRCh37.75.gtf`
 ````
-$ mkdir REF/Human-hg19-release75                                                         #This must be a new/clean folder
-$ ln -s /FULL_PATH/downloads/Homo_sapiens.GRCh37.75.fasta REF/Human-hg19-release75/genome.fa        #File name MUST be "genome.fa". Case-sensitive. FULL PATH of the original file must be given to make link work.
-$ ln -s /FULL_PATH/downloads/Homo_sapiens.GRCh37.75.gtf REF/Human-hg19-release75/transcripts.gtf  #File name MUST be "transcripts.gtf". Case-sensitive. FULL PATH of the original file must be given to make link work. 
+$ mkdir REF/Human-GRCh37-release75                                                         #This must be a new/clean folder
+$ ln -s /FULL_PATH/downloads/Homo_sapiens.GRCh37.75.fasta REF/Human-GRCh37-release75/genome.fa        #File name MUST be "genome.fa". Case-sensitive. FULL PATH of the original file must be given to make link work.
+$ ln -s /FULL_PATH/downloads/Homo_sapiens.GRCh37.75.gtf REF/Human-GRCh37-release75/transcripts.gtf  #File name MUST be "transcripts.gtf". Case-sensitive. FULL PATH of the original file must be given to make link work. 
 
 # Alternatively, copy the fasta and gtf file into the folder also works. Again, file names must be "genome.fa" and 
 "transcripts.gtf".
 
-$ bin/IRFinder -m BuildRefProcess -r REF/Human-hg19-release75 -e ... -b ... -R ...       #Build reference under BuildRefProcess mode
+$ bin/IRFinder -m BuildRefProcess -r REF/Human-GRCh37-release75 -e ... -b ... -R ...       #Build reference under BuildRefProcess mode
 ````
 ### 3. `BuildRefFromSTARRef` Mode: build a reference from local STAR reference    
 In the above two modes, IRFinder builds reference starting by building a STAR transcriptome reference. If the STAR reference for the transcriptome of interest has already existed, IRFinder can take advantage of it by `BuildRefFromSTARRef` mode, which avoids rebuilding the STAR reference and saves a significant amount of total preparation time.  
