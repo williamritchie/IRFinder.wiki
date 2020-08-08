@@ -10,9 +10,9 @@ Building IRFinder reference can be done in any of the following mode:
 Under this mode, IRFinder requires an Ensembl FTP address to the GTF file of the genome. For example, the following command will build a reference for IRFinder in `REF/Human-GRCh38-release100`, based on the Ensembl human genome GRCh38 and the Release 100 of gene annotations.
 ```
 $ bin/IRFinder -m BuildRef -r REF/Human-GRCh38-release100 \      
-    -e REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz \           
-    -b REF/extra-input-files/Human_hg38_nonPolyA_ROI.bed \     
-    ftp://ftp.ensembl.org/pub/release-100/gtf/homo_sapiens/Homo_sapiens.GRCh38.100.gtf.gz
+  -e REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz \           
+  -b REF/extra-input-files/Human_hg38_nonPolyA_ROI.bed \     
+  ftp://ftp.ensembl.org/pub/release-100/gtf/homo_sapiens/Homo_sapiens.GRCh38.100.gtf.gz
 ``` 
 Note, the `-e`, `-b` and `-R` arguments are optional. IRFinder provides command ERCC sequences at `REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz`, which can be applied on any genome via `-e` option. IRFinder also provides BED files for `-b` and `-R` in `REF/extra-input-files` folder, but they are genome-specific.    
     
