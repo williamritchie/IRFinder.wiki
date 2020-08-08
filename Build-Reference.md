@@ -42,8 +42,8 @@ Please note: by default, `BuildRefFromSTARRef` mode automatically looks for the 
 # WARNING: users MUST make sure that the manually parsed FASTA and GTF are compatible with EXISTING_STAR_REFERENCE
 
 $ bin/IRFinder -m BuildRefFromSTARRef -r REF/Human-hg19-release75 -x EXISTING_STAR_REFERENCE \
--f PATH_OF_FASTA \
--g PATH_OF_GTF
+  -f FULL_PATH_OF_FASTA \
+  -g FULL_PATH_OF_GTF
 ```
     
 ## Using Customized GTF    
