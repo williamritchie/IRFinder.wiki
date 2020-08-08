@@ -7,7 +7,7 @@ Before running IR analysis, a IRFinder reference is required. The details of the
 Building IRFinder reference can be done in any of the following mode:  
 
 ### 1. `BuildRef` Mode: build a reference from Ensembl FTP site  
-The following command will build a reference for IRFinder in REF/Human-hg19-release75, based on GRCh37 (hg19) and the Ensembl release 75 gene annotations.
+The following command will build a reference for IRFinder in REF/Human-hg19-release75, based on GRCh37 and the Ensembl release 75 gene annotations.
 ```
 $ bin/IRFinder -m BuildRef -r REF/Human-hg19-release75 \      
     -e REF/extra-input-files/RNA.SpikeIn.ERCC.fasta.gz \      
