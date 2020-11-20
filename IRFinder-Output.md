@@ -3,7 +3,7 @@
 * `IRFinder-IR-nondir.txt`      
 The main output file listing metrics for all measured introns. This is always an output no matter the input data is directional or non-directional RNA-Seq.
 * `IRFinder-IR-dir.txt`     
-The equivalent main output file, only output for directional RNA-Seq, with analysis completed using strand-specific detail. There is no need to tell IRFinder if your data is non-directional / first-strand / second-strand - it decides automatically and outputs the relevant analysis.    
+The equivalent main output file, only generated for directional RNA-Seq, with analysis completed using strand-specific detail. There is no need to tell IRFinder if your data is non-directional / first-strand / second-strand - it decides automatically and outputs the relevant analysis.    
 * `IRFinder-ChrCoverage.txt`    
 Number of reads mapped to each of the chromosomes. The last three columns represent total number of reads, number of reads on the positive strand and number of reads on the negative strand, respectivly.    
 * `IRFinder-JuncCount.txt`    
