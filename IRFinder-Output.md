@@ -84,8 +84,11 @@ This is the number of reads that map the 3' flanking exon surrounding the intron
 This is the number of reads that map across the 3' and 5' flanking exons.
 
 **Column20: IRratio**  
-IRratio = IntronDepth / (max(splices right , splices left) + IntronDepth)
-
+When IntronDepth >=1:
+    IRratio = IntronDepth / (max(SplicesRight , SplicesLeft) + IntronDepth)
+When IntronDepth < 1:
+    IRratio = Coverage / (max(SplicesRight , SplicesLeft) + Coverage)    
+    
 **Column21: Warnings**  
 The warining tag is generated from the values in the previous columns, and the cutoff is hard-coded. There are five possible warning tags, namely `LowCover`, `LowSplicing`, `MinorIsoform`, `NonUniformIntronCover` and `-`. Specifically,  
 ```
