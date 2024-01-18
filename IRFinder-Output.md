@@ -84,9 +84,9 @@ This is the number of reads that map the 3' flanking exon surrounding the intron
 This is the number of reads that map across the 3' and 5' flanking exons.
 
 **Column20: IRratio**  
-When IntronDepth >=1:
+_When IntronDepth >=1:_    
     IRratio = IntronDepth / (max(SplicesRight , SplicesLeft) + IntronDepth)
-When IntronDepth < 1:
+_When IntronDepth < 1:_    
     IRratio = Coverage / (max(SplicesRight , SplicesLeft) + Coverage)    
     
 **Column21: Warnings**  
